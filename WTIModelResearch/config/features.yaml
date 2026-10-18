@@ -1,0 +1,13 @@
+{
+  "supply_countries": ["USA","CAN","SAU","RUS","IRQ","ARE","BRA","NOR"],
+  "supply_changes": ["USA","CAN","SAU","RUS"],
+  "us_demand": ["total_petroleum","finished_motor_gasoline","distillate_fuel_oil","kerosene_type_jet_fuel"],
+  "us_stocks": ["WCESTUS1","W_EPC0_SAX_YCUOK_MBBL"],
+  "refinery_measurements": ["crude_inputs_refiner_blender","gross_inputs","utilization","operable_capacity"],
+  "international_demand_countries": ["JP","KR","DE","CN","IN","GB"],
+  "international_stock_countries": ["JP","KR","DE"],
+  "international_demand_series": "TOTPRODS.TOTDEMO.KBD",
+  "international_stock_product": "CRUDEOIL",
+  "price_history": ["price_lag1","price_change_lag1","price_change_lag2"],
+  "prohibited": ["current target price","futures prices","source aliases","alternative unit representations","regional/component summation","annual capacity backfill"]
+}

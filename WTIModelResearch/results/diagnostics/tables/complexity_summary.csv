@@ -1,0 +1,13 @@
+experiment,feature_set,variant,n,mae,rmse,bias,mean_train_mae,mean_train_rmse,interpretation
+A,core,existing,84,12.984338356982388,16.510084766869287,-2.832171465542889,4.72795696971423,6.785084671306112,training aggregates count repeated observations across expanding fits; descriptive only
+A,core,less_restrictive,84,16.77453036164899,20.608681597278338,-4.325800376152541,2.8697727306979983,4.122652387217723,training aggregates count repeated observations across expanding fits; descriptive only
+A,core,simpler,84,17.973444412299067,20.998384114655714,-11.19388069696495,10.388854277432781,13.70858968854062,training aggregates count repeated observations across expanding fits; descriptive only
+A,international,existing,84,12.330936457660693,16.41610921406773,0.35038209825628847,4.488542324188386,6.390889464406862,training aggregates count repeated observations across expanding fits; descriptive only
+A,international,less_restrictive,84,15.328145254754169,19.048537256185135,-1.6233795511025515,2.5355411460329567,3.6617684431694215,training aggregates count repeated observations across expanding fits; descriptive only
+A,international,simpler,84,14.721681417232492,18.698164651287218,-3.7291385813992397,9.285566825714199,12.601294645796946,training aggregates count repeated observations across expanding fits; descriptive only
+B,core,existing,84,4.247847411612729,5.642116102680079,0.5206418534964047,2.8978878384956754,3.9431115865500135,training aggregates count repeated observations across expanding fits; descriptive only
+B,core,less_restrictive,84,4.2207959685947785,5.881458151613272,0.4254388654384307,1.5269366243035634,2.099793722641421,training aggregates count repeated observations across expanding fits; descriptive only
+B,core,simpler,84,4.436989045802336,5.742218387910074,0.12978385694428618,3.62244057588437,5.048299880897621,training aggregates count repeated observations across expanding fits; descriptive only
+B,international,existing,84,4.1214416327191605,5.4968265792673545,0.484893644135595,2.836827682866572,3.8706073965643353,training aggregates count repeated observations across expanding fits; descriptive only
+B,international,less_restrictive,84,4.0685298375246575,5.709733272483851,0.6267797851980874,1.4010990421173413,1.9560726560516137,training aggregates count repeated observations across expanding fits; descriptive only
+B,international,simpler,84,4.483896528821951,5.774500916486299,0.15263106351999356,3.6149634320460473,5.0404701312707,training aggregates count repeated observations across expanding fits; descriptive only

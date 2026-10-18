@@ -1,0 +1,14 @@
+{
+  "downloads_page": "https://www.jodidata.org/oil/database/data-downloads.aspx",
+  "flow": "CLOSTLV",
+  "reported_change_flow": "STOCKCH",
+  "products": {"CRUDEOIL": "Crude oil including lease condensate, excluding NGL", "GASOLINE": "Motor and aviation gasoline", "GASDIES": "Gas/diesel oil for automotive and other purposes"},
+  "canonical_unit": "KBBL",
+  "assessment_codes": {"1":"reasonable_comparability", "2":"consult_metadata_use_with_caution", "3":"not_assessed", "4":"under_verification"},
+  "priority_countries": ["CN", "IN", "JP", "KR", "DE", "FR", "IT", "ES", "NL", "GB", "CA", "US"],
+  "pilot_countries": ["JP", "KR", "CA", "CN", "IN", "US"],
+  "pilot_year": 2025,
+  "start_year": 2000,
+  "verified_name_supplements": {"RS":"Serbia"},
+  "supplement_evidence_url": "https://unstats.un.org/unsd/methodology/m49/"
+}

@@ -1,0 +1,16 @@
+test_actual_lags_preserve_calendar_gaps_and_no_current_price (test_research.ResearchChecks.test_actual_lags_preserve_calendar_gaps_and_no_current_price) ... ok
+test_chronological_splits_and_invalid_targets (test_research.ResearchChecks.test_chronological_splits_and_invalid_targets) ... ok
+test_direction_ties_are_explicit_and_error_is_dollars (test_research.ResearchChecks.test_direction_ties_are_explicit_and_error_is_dollars) ... ok
+test_final_prices_cannot_change_validation_predictions (test_research.ResearchChecks.test_final_prices_cannot_change_validation_predictions) ... ok
+test_frozen_selection_matches_only_validation_and_final_params (test_research.ResearchChecks.test_frozen_selection_matches_only_validation_and_final_params) ... ok
+test_material_incompleteness_and_source_missing_not_zero (test_research.ResearchChecks.test_material_incompleteness_and_source_missing_not_zero) ... ok
+test_monthly_daily_mean_preserves_negative_and_rejects_unfinished (test_research.ResearchChecks.test_monthly_daily_mean_preserves_negative_and_rejects_unfinished) ... ok
+test_overlap_exclusion_country_aliases_and_mass_rates (test_research.ResearchChecks.test_overlap_exclusion_country_aliases_and_mass_rates) ... ok
+test_spacing_and_definition_break_changes (test_research.ResearchChecks.test_spacing_and_definition_break_changes) ... ok
+test_stock_not_flow_next_month_never_used_latest_missing_retained (test_research.ResearchChecks.test_stock_not_flow_next_month_never_used_latest_missing_retained) ... ok
+test_training_only_imputation_scaling_and_sparse_screen (test_research.ResearchChecks.test_training_only_imputation_scaling_and_sparse_screen) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.112s
+
+OK

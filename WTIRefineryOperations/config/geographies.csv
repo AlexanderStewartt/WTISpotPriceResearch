@@ -1,0 +1,7 @@
+geographic_id,geographic_name,geographic_level,boundaries
+US,U.S.,national,All 50 states and District of Columbia
+PADD1,East Coast,PADD,CT DE DC FL GA ME MD MA NH NJ NY NC PA RI SC VT VA WV
+PADD2,Midwest,PADD,IL IN IA KS KY MI MN MO NE ND OH OK SD TN WI
+PADD3,Gulf Coast,PADD,AL AR LA MS NM TX
+PADD4,Rocky Mountain,PADD,CO ID MT UT WY
+PADD5,West Coast,PADD,AK AZ CA HI NV OR WA

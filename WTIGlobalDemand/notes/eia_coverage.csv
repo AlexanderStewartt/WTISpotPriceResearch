@@ -1,0 +1,9 @@
+source,series_id,geography_id,geography_name,measurement,frequency,original_unit,rows,valid,start,end,valid_fraction,expected_periods,missing_periods,calendar_completeness,first_valid_period,last_valid_period,valid_span_expected,valid_span_completeness,full_history_candidate,initial_candidate
+eia,MDIUPUS2,US,United States,distillate_fuel_oil,M,thousand_barrels/day,979,979,1945-01,2026-07,1.0,979,0,1.0,1945-01,2026-07,979,1.0,True,True
+eia,MGFUPUS2,US,United States,finished_motor_gasoline,M,thousand_barrels/day,979,979,1945-01,2026-07,1.0,979,0,1.0,1945-01,2026-07,979,1.0,True,True
+eia,MKJUPUS2,US,United States,kerosene_type_jet_fuel,M,thousand_barrels/day,739,739,1965-01,2026-07,1.0,739,0,1.0,1965-01,2026-07,739,1.0,True,True
+eia,MTTUPUS2,US,United States,total_petroleum,M,thousand_barrels/day,763,763,1963-01,2026-07,1.0,763,0,1.0,1963-01,2026-07,763,1.0,True,True
+eia,WDIUPUS2,US,United States,distillate_fuel_oil,W,thousand_barrels/day,1861,1861,1991-02-08,2026-10-02,1.0,1861,0,1.0,1991-02-08,2026-10-02,1861,1.0,True,True
+eia,WGFUPUS2,US,United States,finished_motor_gasoline,W,thousand_barrels/day,1861,1861,1991-02-08,2026-10-02,1.0,1861,0,1.0,1991-02-08,2026-10-02,1861,1.0,True,True
+eia,WKJUPUS2,US,United States,kerosene_type_jet_fuel,W,thousand_barrels/day,1861,1861,1991-02-08,2026-10-02,1.0,1861,0,1.0,1991-02-08,2026-10-02,1861,1.0,True,True
+eia,WRPUPUS2,US,United States,total_petroleum,W,thousand_barrels/day,1873,1873,1990-11-09,2026-10-02,1.0,1874,1,0.9994663820704376,1990-11-09,2026-10-02,1874,0.9994663820704376,True,True

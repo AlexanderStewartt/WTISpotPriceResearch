@@ -1,0 +1,97 @@
+[
+  {
+    "stem": "baseline_error_differences",
+    "png": "charts\\baseline_error_differences.png",
+    "svg": "charts\\baseline_error_differences.svg"
+  },
+  {
+    "stem": "chronological_learning_curves",
+    "png": "charts\\chronological_learning_curves.png",
+    "svg": "charts\\chronological_learning_curves.svg"
+  },
+  {
+    "stem": "complexity_training_validation",
+    "png": "charts\\complexity_training_validation.png",
+    "svg": "charts\\complexity_training_validation.svg"
+  },
+  {
+    "stem": "error_autocorrelation",
+    "png": "charts\\error_autocorrelation.png",
+    "svg": "charts\\error_autocorrelation.svg"
+  },
+  {
+    "stem": "group_by_year",
+    "png": "charts\\group_by_year.png",
+    "svg": "charts\\group_by_year.svg"
+  },
+  {
+    "stem": "group_removal_performance",
+    "png": "charts\\group_removal_performance.png",
+    "svg": "charts\\group_removal_performance.svg"
+  },
+  {
+    "stem": "initial_training_correlations",
+    "png": "charts\\initial_training_correlations.png",
+    "svg": "charts\\initial_training_correlations.svg"
+  },
+  {
+    "stem": "original_final_descriptive",
+    "png": "charts\\original_final_descriptive.png",
+    "svg": "charts\\original_final_descriptive.svg"
+  },
+  {
+    "stem": "original_training_validation",
+    "png": "charts\\original_training_validation.png",
+    "svg": "charts\\original_training_validation.svg"
+  },
+  {
+    "stem": "prediction_spread",
+    "png": "charts\\prediction_spread.png",
+    "svg": "charts\\prediction_spread.svg"
+  },
+  {
+    "stem": "regime_bias",
+    "png": "charts\\regime_bias.png",
+    "svg": "charts\\regime_bias.svg"
+  },
+  {
+    "stem": "signed_error_heatmaps",
+    "png": "charts\\signed_error_heatmaps.png",
+    "svg": "charts\\signed_error_heatmaps.svg"
+  },
+  {
+    "stem": "signed_errors",
+    "png": "charts\\signed_errors.png",
+    "svg": "charts\\signed_errors.svg"
+  },
+  {
+    "stem": "trailing_errors",
+    "png": "charts\\trailing_errors.png",
+    "svg": "charts\\trailing_errors.svg"
+  },
+  {
+    "stem": "validation_change_paths_scatter",
+    "png": "charts\\validation_change_paths_scatter.png",
+    "svg": "charts\\validation_change_paths_scatter.svg"
+  },
+  {
+    "stem": "validation_price_paths",
+    "png": "charts\\validation_price_paths.png",
+    "svg": "charts\\validation_price_paths.svg"
+  },
+  {
+    "stem": "validation_price_scatter",
+    "png": "charts\\validation_price_scatter.png",
+    "svg": "charts\\validation_price_scatter.svg"
+  },
+  {
+    "stem": "worst_months_annotated",
+    "png": "charts\\worst_months_annotated.png",
+    "svg": "charts\\worst_months_annotated.svg"
+  },
+  {
+    "stem": "yearly_baseline_comparison",
+    "png": "charts\\yearly_baseline_comparison.png",
+    "svg": "charts\\yearly_baseline_comparison.svg"
+  }
+]

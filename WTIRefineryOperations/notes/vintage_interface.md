@@ -1,0 +1,11 @@
+# Report interface for future inventory coordination
+
+No other workspace is edited and no shared dependency is created. The refinery project owns this local archive implementation for now.
+
+`data/processed/vintages/releases.csv` is report-level metadata. A stable `report_id` identifies EIA + report type + verified release date + explicitly labeled current observation period. A release can contain separate delayed reporting periods (notably 2022-06-29 and 2023-11-15); those have separate IDs. `report_vintage_id` adds the raw table SHA prefix to preserve changed versions of the same archived report. Cached identical versions are idempotent; refresh never destroys previous raw files or differently hashed report versions.
+
+Retain `report_url`, `table_url`, raw table file/checksum/retrieval time, release-evidence raw page/checksum, verified release text, timestamp precision and current period. Only date precision has been recovered; release time/timezone fields are empty. Future inventory integration should use the report metadata and download identity, then its own table-specific value extractor; do not join on observation date alone or assume a release schedule. Source-specific manifests live under data/raw/eia_wpsr and data/raw/eia_psm. Full source files may contain other report sections; only refinery observations are extracted here.
+
+`refinery_observations.csv` contains one report snapshot/measurement/geography/period row, separate current and comparative roles. Comparative levels describe what the later report contains. They do not recover the earlier observation's original-release value. Never sum utilization or add US to PADD components. Latest revised core histories remain in their original files with unknown historical availability.
+
+Conservative availability demonstration: `python -m src.collectors.vintages availability-demo --prediction-date 2025-02-01`. Select only verified release civil dates strictly earlier than the prediction civil date. Timezone-aware prediction timestamps are first converted to America/New_York; naive dates refer to that release calendar. No reports are admitted during their release day while the clock time is unknown. This selection proves report-level eligibility, not the correctness of a subsequent forecasting model or vintage selection rule.

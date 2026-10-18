@@ -1,0 +1,271 @@
+phase,experiment,model_id,feature_set,family,baseline_id,section,condition,n,model_mae,baseline_mae,mean_absolute_error_difference,wins,losses,ties
+validation,A,A_core_ridge,core,ridge,A_baseline_persistence,pooled,pooled,84,11.587098999786273,4.689761346162947,6.897337653623324,23,61,0
+validation,A,A_core_ridge,core,ridge,A_baseline_persistence,year,2016,12,5.649719147355434,3.746102453102454,1.90361669425298,5,7,0
+validation,A,A_core_ridge,core,ridge,A_baseline_persistence,year,2017,12,7.5709613131830364,2.163150985583192,5.407810327599843,3,9,0
+validation,A,A_core_ridge,core,ridge,A_baseline_persistence,year,2018,12,5.90145785996664,3.924379898334992,1.9770779616316485,4,8,0
+validation,A,A_core_ridge,core,ridge,A_baseline_persistence,year,2019,12,5.601961258305285,3.3146613442917787,2.287299914013507,4,8,0
+validation,A,A_core_ridge,core,ridge,A_baseline_persistence,year,2020,12,20.386665302851103,6.636058802308803,13.750606500542297,3,9,0
+validation,A,A_core_ridge,core,ridge,A_baseline_persistence,year,2021,12,20.348165422672523,4.579902989522557,15.768262433149971,0,12,0
+validation,A,A_core_ridge,core,ridge,A_baseline_persistence,year,2022,12,15.650762694169885,8.464072949996856,7.1866897441730275,4,8,0
+validation,A,A_core_ridge,core,ridge,A_baseline_persistence,price_bin,high >70,21,16.451035745405356,6.580800610362717,9.870235135042638,4,17,0
+validation,A,A_core_ridge,core,ridge,A_baseline_persistence,price_bin,low <=40,9,26.558948056621688,8.08742274879117,18.471525307830518,1,8,0
+validation,A,A_core_ridge,core,ridge,A_baseline_persistence,price_bin,middle 40–70,54,7.200259867017393,3.388080287425,3.812179579592393,18,36,0
+validation,A,A_core_ridge,core,ridge,A_baseline_persistence,change_bin,large fall <=-5,13,19.267188306141428,9.734254966365945,9.532933339775484,5,8,0
+validation,A,A_core_ridge,core,ridge,A_baseline_persistence,change_bin,large rise >=5,17,15.360849368444565,8.050215861380956,7.310633507063611,6,11,0
+validation,A,A_core_ridge,core,ridge,A_baseline_persistence,change_bin,small fall,19,10.001446341159204,2.673705722596486,7.327740618562718,4,15,0
+validation,A,A_core_ridge,core,ridge,A_baseline_persistence,change_bin,small rise,35,7.762312807332163,2.2783017183463077,5.484011088985857,8,27,0
+validation,A,A_core_ridge,core,ridge,A_baseline_training_mean,pooled,pooled,84,11.587098999786273,16.237546497126488,-4.650447497340217,54,30,0
+validation,A,A_core_ridge,core,ridge,A_baseline_training_mean,year,2016,12,5.649719147355434,23.137099790050353,-17.487380642694927,12,0,0
+validation,A,A_core_ridge,core,ridge,A_baseline_training_mean,year,2017,12,7.5709613131830364,13.856306708032932,-6.285345394849898,10,2,0
+validation,A,A_core_ridge,core,ridge,A_baseline_training_mean,year,2018,12,5.90145785996664,5.10304351215823,0.7984143478084101,4,8,0
+validation,A,A_core_ridge,core,ridge,A_baseline_training_mean,year,2019,12,5.601961258305285,6.9557438310851865,-1.3537825727799007,6,6,0
+validation,A,A_core_ridge,core,ridge,A_baseline_training_mean,year,2020,12,20.386665302851103,24.322595038200166,-3.935929735349067,9,3,0
+validation,A,A_core_ridge,core,ridge,A_baseline_training_mean,year,2021,12,20.348165422672523,8.05733393261695,12.290831490055576,1,11,0
+validation,A,A_core_ridge,core,ridge,A_baseline_training_mean,year,2022,12,15.650762694169885,32.23070266774159,-16.5799399735717,12,0,0
+validation,A,A_core_ridge,core,ridge,A_baseline_training_mean,price_bin,high >70,21,16.451035745405356,22.92074643256918,-6.4697106871638255,13,8,0
+validation,A,A_core_ridge,core,ridge,A_baseline_training_mean,price_bin,low <=40,9,26.558948056621688,32.104338135711245,-5.545390079089564,6,3,0
+validation,A,A_core_ridge,core,ridge,A_baseline_training_mean,price_bin,middle 40–70,54,7.200259867017393,10.994059026912426,-3.793799159895031,35,19,0
+validation,A,A_core_ridge,core,ridge,A_baseline_training_mean,change_bin,large fall <=-5,13,19.267188306141428,24.1470455154446,-4.8798572093031725,10,3,0
+validation,A,A_core_ridge,core,ridge,A_baseline_training_mean,change_bin,large rise >=5,17,15.360849368444565,22.01403150950277,-6.653182141058204,11,6,0
+validation,A,A_core_ridge,core,ridge,A_baseline_training_mean,change_bin,small fall,19,10.001446341159204,13.699742640387246,-3.6982962992280433,11,8,0
+validation,A,A_core_ridge,core,ridge,A_baseline_training_mean,change_bin,small rise,35,7.762312807332163,11.871676235112579,-4.109363427780416,22,13,0
+validation,A,A_core_xgb,core,xgb,A_baseline_persistence,pooled,pooled,84,12.984338356982388,4.689761346162947,8.294577010819443,14,70,0
+validation,A,A_core_xgb,core,xgb,A_baseline_persistence,year,2016,12,12.64636523397592,3.746102453102454,8.900262780873467,2,10,0
+validation,A,A_core_xgb,core,xgb,A_baseline_persistence,year,2017,12,4.573089531997022,2.163150985583192,2.40993854641383,5,7,0
+validation,A,A_core_xgb,core,xgb,A_baseline_persistence,year,2018,12,10.705991730267625,3.924379898334992,6.781611831932632,0,12,0
+validation,A,A_core_xgb,core,xgb,A_baseline_persistence,year,2019,12,5.878776645992578,3.3146613442917787,2.5641153017007987,3,9,0
+validation,A,A_core_xgb,core,xgb,A_baseline_persistence,year,2020,12,20.255307124744757,6.636058802308803,13.619248322435958,0,12,0
+validation,A,A_core_xgb,core,xgb,A_baseline_persistence,year,2021,12,11.21157737819763,4.579902989522557,6.631674388675073,3,9,0
+validation,A,A_core_xgb,core,xgb,A_baseline_persistence,year,2022,12,25.619260853701192,8.464072949996856,17.15518790370434,1,11,0
+validation,A,A_core_xgb,core,xgb,A_baseline_persistence,price_bin,high >70,21,18.934667721395886,6.580800610362717,12.353867111033171,2,19,0
+validation,A,A_core_xgb,core,xgb,A_baseline_persistence,price_bin,low <=40,9,24.684631856756916,8.08742274879117,16.597209107965746,0,9,0
+validation,A,A_core_xgb,core,xgb,A_baseline_persistence,price_bin,middle 40–70,54,8.720272465303607,3.388080287425,5.332192177878607,12,42,0
+validation,A,A_core_xgb,core,xgb,A_baseline_persistence,change_bin,large fall <=-5,13,21.31437972469348,9.734254966365945,11.580124758327532,1,12,0
+validation,A,A_core_xgb,core,xgb,A_baseline_persistence,change_bin,large rise >=5,17,18.242928997713094,8.050215861380956,10.192713136332134,3,14,0
+validation,A,A_core_xgb,core,xgb,A_baseline_persistence,change_bin,small fall,19,10.463874634401183,2.673705722596486,7.790168911804696,5,14,0
+validation,A,A_core_xgb,core,xgb,A_baseline_persistence,change_bin,small rise,35,8.704402130021728,2.2783017183463077,6.426100411675421,5,30,0
+validation,A,A_core_xgb,core,xgb,A_baseline_training_mean,pooled,pooled,84,12.984338356982388,16.237546497126488,-3.2532081401440975,55,29,0
+validation,A,A_core_xgb,core,xgb,A_baseline_training_mean,year,2016,12,12.64636523397592,23.137099790050353,-10.490734556074438,12,0,0
+validation,A,A_core_xgb,core,xgb,A_baseline_training_mean,year,2017,12,4.573089531997022,13.856306708032932,-9.283217176035912,10,2,0
+validation,A,A_core_xgb,core,xgb,A_baseline_training_mean,year,2018,12,10.705991730267625,5.10304351215823,5.602948218109394,2,10,0
+validation,A,A_core_xgb,core,xgb,A_baseline_training_mean,year,2019,12,5.878776645992578,6.9557438310851865,-1.0769671850926088,8,4,0
+validation,A,A_core_xgb,core,xgb,A_baseline_training_mean,year,2020,12,20.255307124744757,24.322595038200166,-4.067287913455407,8,4,0
+validation,A,A_core_xgb,core,xgb,A_baseline_training_mean,year,2021,12,11.21157737819763,8.05733393261695,3.1542434455806787,3,9,0
+validation,A,A_core_xgb,core,xgb,A_baseline_training_mean,year,2022,12,25.619260853701192,32.23070266774159,-6.61144181404039,12,0,0
+validation,A,A_core_xgb,core,xgb,A_baseline_training_mean,price_bin,high >70,21,18.934667721395886,22.92074643256918,-3.9860787111732905,15,6,0
+validation,A,A_core_xgb,core,xgb,A_baseline_training_mean,price_bin,low <=40,9,24.684631856756916,32.104338135711245,-7.419706278954338,7,2,0
+validation,A,A_core_xgb,core,xgb,A_baseline_training_mean,price_bin,middle 40–70,54,8.720272465303607,10.994059026912426,-2.2737865616088153,33,21,0
+validation,A,A_core_xgb,core,xgb,A_baseline_training_mean,change_bin,large fall <=-5,13,21.31437972469348,24.1470455154446,-2.832665790751125,9,4,0
+validation,A,A_core_xgb,core,xgb,A_baseline_training_mean,change_bin,large rise >=5,17,18.242928997713094,22.01403150950277,-3.77110251178968,11,6,0
+validation,A,A_core_xgb,core,xgb,A_baseline_training_mean,change_bin,small fall,19,10.463874634401183,13.699742640387246,-3.2358680059860645,12,7,0
+validation,A,A_core_xgb,core,xgb,A_baseline_training_mean,change_bin,small rise,35,8.704402130021728,11.871676235112579,-3.167274105090852,23,12,0
+validation,A,A_international_ridge,international,ridge,A_baseline_persistence,pooled,pooled,84,13.352673862844885,4.689761346162947,8.662912516681939,15,69,0
+validation,A,A_international_ridge,international,ridge,A_baseline_persistence,year,2016,12,6.161997212794926,3.746102453102454,2.4158947596924722,4,8,0
+validation,A,A_international_ridge,international,ridge,A_baseline_persistence,year,2017,12,7.7677588061683975,2.163150985583192,5.604607820585206,3,9,0
+validation,A,A_international_ridge,international,ridge,A_baseline_persistence,year,2018,12,5.9087335283278835,3.924379898334992,1.9843536299928928,2,10,0
+validation,A,A_international_ridge,international,ridge,A_baseline_persistence,year,2019,12,6.01849875747505,3.3146613442917787,2.7038374131832708,2,10,0
+validation,A,A_international_ridge,international,ridge,A_baseline_persistence,year,2020,12,37.86518528606562,6.636058802308803,31.229126483756815,1,11,0
+validation,A,A_international_ridge,international,ridge,A_baseline_persistence,year,2021,12,15.701036225989517,4.579902989522557,11.12113323646696,0,12,0
+validation,A,A_international_ridge,international,ridge,A_baseline_persistence,year,2022,12,14.045507223092812,8.464072949996856,5.581434273095957,3,9,0
+validation,A,A_international_ridge,international,ridge,A_baseline_persistence,price_bin,high >70,21,14.24676336382959,6.580800610362717,7.665962753466878,3,18,0
+validation,A,A_international_ridge,international,ridge,A_baseline_persistence,price_bin,low <=40,9,41.371406001585264,8.08742274879117,33.2839832527941,1,8,0
+validation,A,A_international_ridge,international,ridge,A_baseline_persistence,price_bin,middle 40–70,54,8.335183700449658,3.388080287425,4.947103413024657,11,43,0
+validation,A,A_international_ridge,international,ridge,A_baseline_persistence,change_bin,large fall <=-5,13,22.011640135356377,9.734254966365945,12.277385168990435,3,10,0
+validation,A,A_international_ridge,international,ridge,A_baseline_persistence,change_bin,large rise >=5,17,19.86876573088554,8.050215861380956,11.818549869504581,5,12,0
+validation,A,A_international_ridge,international,ridge,A_baseline_persistence,change_bin,small fall,19,10.11743581690207,2.673705722596486,7.4437300943055815,3,16,0
+validation,A,A_international_ridge,international,ridge,A_baseline_persistence,change_bin,small rise,35,8.727799564946974,2.2783017183463077,6.449497846600666,4,31,0
+validation,A,A_international_ridge,international,ridge,A_baseline_training_mean,pooled,pooled,84,13.352673862844885,16.237546497126488,-2.884872634281601,51,33,0
+validation,A,A_international_ridge,international,ridge,A_baseline_training_mean,year,2016,12,6.161997212794926,23.137099790050353,-16.97510257725543,12,0,0
+validation,A,A_international_ridge,international,ridge,A_baseline_training_mean,year,2017,12,7.7677588061683975,13.856306708032932,-6.088547901864534,8,4,0
+validation,A,A_international_ridge,international,ridge,A_baseline_training_mean,year,2018,12,5.9087335283278835,5.10304351215823,0.8056900161696543,7,5,0
+validation,A,A_international_ridge,international,ridge,A_baseline_training_mean,year,2019,12,6.01849875747505,6.9557438310851865,-0.9372450736101369,7,5,0
+validation,A,A_international_ridge,international,ridge,A_baseline_training_mean,year,2020,12,37.86518528606562,24.322595038200166,13.542590247865448,3,9,0
+validation,A,A_international_ridge,international,ridge,A_baseline_training_mean,year,2021,12,15.701036225989517,8.05733393261695,7.6437022933725665,2,10,0
+validation,A,A_international_ridge,international,ridge,A_baseline_training_mean,year,2022,12,14.045507223092812,32.23070266774159,-18.185195444648773,12,0,0
+validation,A,A_international_ridge,international,ridge,A_baseline_training_mean,price_bin,high >70,21,14.24676336382959,22.92074643256918,-8.673983068739588,15,6,0
+validation,A,A_international_ridge,international,ridge,A_baseline_training_mean,price_bin,low <=40,9,41.371406001585264,32.104338135711245,9.26706786587402,4,5,0
+validation,A,A_international_ridge,international,ridge,A_baseline_training_mean,price_bin,middle 40–70,54,8.335183700449658,10.994059026912426,-2.6588753264627654,32,22,0
+validation,A,A_international_ridge,international,ridge,A_baseline_training_mean,change_bin,large fall <=-5,13,22.011640135356377,24.1470455154446,-2.1354053800882236,10,3,0
+validation,A,A_international_ridge,international,ridge,A_baseline_training_mean,change_bin,large rise >=5,17,19.86876573088554,22.01403150950277,-2.1452657786172353,9,8,0
+validation,A,A_international_ridge,international,ridge,A_baseline_training_mean,change_bin,small fall,19,10.11743581690207,13.699742640387246,-3.5823068234851774,11,8,0
+validation,A,A_international_ridge,international,ridge,A_baseline_training_mean,change_bin,small rise,35,8.727799564946974,11.871676235112579,-3.1438766701656067,21,14,0
+validation,A,A_international_xgb,international,xgb,A_baseline_persistence,pooled,pooled,84,12.330936457660693,4.689761346162947,7.641175111497745,17,67,0
+validation,A,A_international_xgb,international,xgb,A_baseline_persistence,year,2016,12,10.532869407254731,3.746102453102454,6.786766954152276,1,11,0
+validation,A,A_international_xgb,international,xgb,A_baseline_persistence,year,2017,12,5.088396322666782,2.163150985583192,2.92524533708359,4,8,0
+validation,A,A_international_xgb,international,xgb,A_baseline_persistence,year,2018,12,4.286154044533592,3.924379898334992,0.36177414619859977,6,6,0
+validation,A,A_international_xgb,international,xgb,A_baseline_persistence,year,2019,12,7.034220791195213,3.3146613442917787,3.719559446903435,3,9,0
+validation,A,A_international_xgb,international,xgb,A_baseline_persistence,year,2020,12,20.115128444324835,6.636058802308803,13.479069642016036,0,12,0
+validation,A,A_international_xgb,international,xgb,A_baseline_persistence,year,2021,12,12.58161242694394,4.579902989522557,8.00170943742138,2,10,0
+validation,A,A_international_xgb,international,xgb,A_baseline_persistence,year,2022,12,26.67817376670575,8.464072949996856,18.214100816708896,1,11,0
+validation,A,A_international_xgb,international,xgb,A_baseline_persistence,price_bin,high >70,21,21.030694981795595,6.580800610362717,14.44989437143288,2,19,0
+validation,A,A_international_xgb,international,xgb,A_baseline_persistence,price_bin,low <=40,9,24.811242930568763,8.08742274879117,16.723820181777594,0,9,0
+validation,A,A_international_xgb,international,xgb,A_baseline_persistence,price_bin,middle 40–70,54,6.867645952790219,3.388080287425,3.4795656653652185,15,39,0
+validation,A,A_international_xgb,international,xgb,A_baseline_persistence,change_bin,large fall <=-5,13,20.88098345863654,9.734254966365945,11.14672849227059,2,11,0
+validation,A,A_international_xgb,international,xgb,A_baseline_persistence,change_bin,large rise >=5,17,18.19198457126216,8.050215861380956,10.141768709881198,4,13,0
+validation,A,A_international_xgb,international,xgb,A_baseline_persistence,change_bin,small fall,19,9.664408144454168,2.673705722596486,6.990702421857682,6,13,0
+validation,A,A_international_xgb,international,xgb,A_baseline_persistence,change_bin,small rise,35,7.7559538578610665,2.2783017183463077,5.477652139514758,5,30,0
+validation,A,A_international_xgb,international,xgb,A_baseline_training_mean,pooled,pooled,84,12.330936457660693,16.237546497126488,-3.9066100394657948,58,26,0
+validation,A,A_international_xgb,international,xgb,A_baseline_training_mean,year,2016,12,10.532869407254731,23.137099790050353,-12.60423038279563,12,0,0
+validation,A,A_international_xgb,international,xgb,A_baseline_training_mean,year,2017,12,5.088396322666782,13.856306708032932,-8.767910385366152,10,2,0
+validation,A,A_international_xgb,international,xgb,A_baseline_training_mean,year,2018,12,4.286154044533592,5.10304351215823,-0.8168894676246387,6,6,0
+validation,A,A_international_xgb,international,xgb,A_baseline_training_mean,year,2019,12,7.034220791195213,6.9557438310851865,0.07847696011002725,6,6,0
+validation,A,A_international_xgb,international,xgb,A_baseline_training_mean,year,2020,12,20.115128444324835,24.322595038200166,-4.207466593875329,8,4,0
+validation,A,A_international_xgb,international,xgb,A_baseline_training_mean,year,2021,12,12.58161242694394,8.05733393261695,4.524278494326988,4,8,0
+validation,A,A_international_xgb,international,xgb,A_baseline_training_mean,year,2022,12,26.67817376670575,32.23070266774159,-5.552528901035835,12,0,0
+validation,A,A_international_xgb,international,xgb,A_baseline_training_mean,price_bin,high >70,21,21.030694981795595,22.92074643256918,-1.8900514507735868,17,4,0
+validation,A,A_international_xgb,international,xgb,A_baseline_training_mean,price_bin,low <=40,9,24.811242930568763,32.104338135711245,-7.293095205142489,7,2,0
+validation,A,A_international_xgb,international,xgb,A_baseline_training_mean,price_bin,middle 40–70,54,6.867645952790219,10.994059026912426,-4.126413074122206,34,20,0
+validation,A,A_international_xgb,international,xgb,A_baseline_training_mean,change_bin,large fall <=-5,13,20.88098345863654,24.1470455154446,-3.2660620568080665,9,4,0
+validation,A,A_international_xgb,international,xgb,A_baseline_training_mean,change_bin,large rise >=5,17,18.19198457126216,22.01403150950277,-3.8220469382406144,11,6,0
+validation,A,A_international_xgb,international,xgb,A_baseline_training_mean,change_bin,small fall,19,9.664408144454168,13.699742640387246,-4.035334495933078,13,6,0
+validation,A,A_international_xgb,international,xgb,A_baseline_training_mean,change_bin,small rise,35,7.7559538578610665,11.871676235112579,-4.115722377251515,25,10,0
+validation,B,B_core_ridge,core,ridge,B_baseline_persistence,pooled,pooled,84,4.005468545216799,4.689761346162947,-0.6842928009461479,47,37,0
+validation,B,B_core_ridge,core,ridge,B_baseline_persistence,year,2016,12,3.099348836639836,3.746102453102454,-0.6467536164626176,8,4,0
+validation,B,B_core_ridge,core,ridge,B_baseline_persistence,year,2017,12,2.665749932721726,2.163150985583192,0.5025989471385343,5,7,0
+validation,B,B_core_ridge,core,ridge,B_baseline_persistence,year,2018,12,3.4568618580317723,3.924379898334992,-0.46751804030321925,6,6,0
+validation,B,B_core_ridge,core,ridge,B_baseline_persistence,year,2019,12,3.545722707646661,3.3146613442917787,0.231061363354882,7,5,0
+validation,B,B_core_ridge,core,ridge,B_baseline_persistence,year,2020,12,4.436223010431589,6.636058802308803,-2.1998357918772133,8,4,0
+validation,B,B_core_ridge,core,ridge,B_baseline_persistence,year,2021,12,3.7015831693599623,4.579902989522557,-0.8783198201625945,6,6,0
+validation,B,B_core_ridge,core,ridge,B_baseline_persistence,year,2022,12,7.132790301686049,8.464072949996856,-1.3312826483108064,7,5,0
+validation,B,B_core_ridge,core,ridge,B_baseline_persistence,price_bin,high >70,21,6.110440283125453,6.580800610362717,-0.470360327237263,9,12,0
+validation,B,B_core_ridge,core,ridge,B_baseline_persistence,price_bin,low <=40,9,4.95719927792571,8.08742274879117,-3.13022347086546,7,2,0
+validation,B,B_core_ridge,core,ridge,B_baseline_persistence,price_bin,middle 40–70,54,3.028246636134172,3.388080287425,-0.3598336512908287,31,23,0
+validation,B,B_core_ridge,core,ridge,B_baseline_persistence,change_bin,large fall <=-5,13,6.304553279433121,9.734254966365945,-3.429701686932825,12,1,0
+validation,B,B_core_ridge,core,ridge,B_baseline_persistence,change_bin,large rise >=5,17,5.873666537455524,8.050215861380956,-2.176549323925433,11,6,0
+validation,B,B_core_ridge,core,ridge,B_baseline_persistence,change_bin,small fall,19,3.1089887081975895,2.673705722596486,0.43528298560110334,7,12,0
+validation,B,B_core_ridge,core,ridge,B_baseline_persistence,change_bin,small rise,35,2.730772816373785,2.2783017183463077,0.45247109802747737,17,18,0
+validation,B,B_core_ridge,core,ridge,B_price_only_ridge,pooled,pooled,84,4.005468545216799,4.500647578202553,-0.4951790329857545,46,38,0
+validation,B,B_core_ridge,core,ridge,B_price_only_ridge,year,2016,12,3.099348836639836,3.290549823132657,-0.19120098649282044,5,7,0
+validation,B,B_core_ridge,core,ridge,B_price_only_ridge,year,2017,12,2.665749932721726,1.96301445940456,0.7027354733171661,5,7,0
+validation,B,B_core_ridge,core,ridge,B_price_only_ridge,year,2018,12,3.4568618580317723,3.7762361489136436,-0.3193742908818713,5,7,0
+validation,B,B_core_ridge,core,ridge,B_price_only_ridge,year,2019,12,3.545722707646661,3.6716925945095,-0.1259698868628393,7,5,0
+validation,B,B_core_ridge,core,ridge,B_price_only_ridge,year,2020,12,4.436223010431589,6.22533037215436,-1.789107361722772,9,3,0
+validation,B,B_core_ridge,core,ridge,B_price_only_ridge,year,2021,12,3.7015831693599623,4.29152139733615,-0.5899382279761879,6,6,0
+validation,B,B_core_ridge,core,ridge,B_price_only_ridge,year,2022,12,7.132790301686049,8.286188251967006,-1.1533979502809568,9,3,0
+validation,B,B_core_ridge,core,ridge,B_price_only_ridge,price_bin,high >70,21,6.110440283125453,6.553591039382378,-0.4431507562569245,12,9,0
+validation,B,B_core_ridge,core,ridge,B_price_only_ridge,price_bin,low <=40,9,4.95719927792571,7.444227674415698,-2.4870283964899875,7,2,0
+validation,B,B_core_ridge,core,ridge,B_price_only_ridge,price_bin,middle 40–70,54,3.028246636134172,3.211683993930432,-0.18343735779626066,27,27,0
+validation,B,B_core_ridge,core,ridge,B_price_only_ridge,change_bin,large fall <=-5,13,6.304553279433121,8.575376049414977,-2.2708227699818555,13,0,0
+validation,B,B_core_ridge,core,ridge,B_price_only_ridge,change_bin,large rise >=5,17,5.873666537455524,7.456105486445238,-1.582438948989716,11,6,0
+validation,B,B_core_ridge,core,ridge,B_price_only_ridge,change_bin,small fall,19,3.1089887081975895,3.544229362692353,-0.435240654494764,11,8,0
+validation,B,B_core_ridge,core,ridge,B_price_only_ridge,change_bin,small rise,35,2.730772816373785,2.070867336168459,0.6599054802053266,11,24,0
+validation,B,B_core_xgb,core,xgb,B_baseline_persistence,pooled,pooled,84,4.247847411612729,4.689761346162947,-0.4419139345502191,49,35,0
+validation,B,B_core_xgb,core,xgb,B_baseline_persistence,year,2016,12,3.0819032143454392,3.746102453102454,-0.6641992387570147,7,5,0
+validation,B,B_core_xgb,core,xgb,B_baseline_persistence,year,2017,12,2.663663714582612,2.163150985583192,0.5005127289994201,5,7,0
+validation,B,B_core_xgb,core,xgb,B_baseline_persistence,year,2018,12,3.5500509944810967,3.924379898334992,-0.37432890385389506,7,5,0
+validation,B,B_core_xgb,core,xgb,B_baseline_persistence,year,2019,12,3.193713824353626,3.3146613442917787,-0.12094751993815282,8,4,0
+validation,B,B_core_xgb,core,xgb,B_baseline_persistence,year,2020,12,6.044813022826195,6.636058802308803,-0.5912457794826063,7,5,0
+validation,B,B_core_xgb,core,xgb,B_baseline_persistence,year,2021,12,3.509125739348578,4.579902989522557,-1.070777250173979,8,4,0
+validation,B,B_core_xgb,core,xgb,B_baseline_persistence,year,2022,12,7.691661371351549,8.464072949996856,-0.7724115786453064,7,5,0
+validation,B,B_core_xgb,core,xgb,B_baseline_persistence,price_bin,high >70,21,6.031468393785817,6.580800610362717,-0.5493322165768995,12,9,0
+validation,B,B_core_xgb,core,xgb,B_baseline_persistence,price_bin,low <=40,9,7.282863017969984,8.08742274879117,-0.804559730821186,5,4,0
+validation,B,B_core_xgb,core,xgb,B_baseline_persistence,price_bin,middle 40–70,54,3.0483810952636503,3.388080287425,-0.33969919216134903,32,22,0
+validation,B,B_core_xgb,core,xgb,B_baseline_persistence,change_bin,large fall <=-5,13,6.9327622317686695,9.734254966365945,-2.8014927345972773,12,1,0
+validation,B,B_core_xgb,core,xgb,B_baseline_persistence,change_bin,large rise >=5,17,7.258905033859239,8.050215861380956,-0.7913108275217181,10,7,0
+validation,B,B_core_xgb,core,xgb,B_baseline_persistence,change_bin,small fall,19,3.152557139774086,2.673705722596486,0.4788514171776,6,13,0
+validation,B,B_core_xgb,core,xgb,B_baseline_persistence,change_bin,small rise,35,2.3826657808903366,2.2783017183463077,0.10436406254402857,21,14,0
+validation,B,B_core_xgb,core,xgb,B_price_only_xgb,pooled,pooled,84,4.247847411612729,4.466500163360213,-0.21865275174748464,43,41,0
+validation,B,B_core_xgb,core,xgb,B_price_only_xgb,year,2016,12,3.0819032143454392,3.422167456891114,-0.34026424254567517,6,6,0
+validation,B,B_core_xgb,core,xgb,B_price_only_xgb,year,2017,12,2.663663714582612,1.9098778183935796,0.7537858961890324,4,8,0
+validation,B,B_core_xgb,core,xgb,B_price_only_xgb,year,2018,12,3.5500509944810967,3.330441880465082,0.21960911401601457,5,7,0
+validation,B,B_core_xgb,core,xgb,B_price_only_xgb,year,2019,12,3.193713824353626,3.274777482352666,-0.08106365799903988,6,6,0
+validation,B,B_core_xgb,core,xgb,B_price_only_xgb,year,2020,12,6.044813022826195,6.319347073187751,-0.27453405036155526,6,6,0
+validation,B,B_core_xgb,core,xgb,B_price_only_xgb,year,2021,12,3.509125739348578,4.412930602250934,-0.9038048629023555,8,4,0
+validation,B,B_core_xgb,core,xgb,B_price_only_xgb,year,2022,12,7.691661371351549,8.595958829980363,-0.9042974586288134,8,4,0
+validation,B,B_core_xgb,core,xgb,B_price_only_xgb,price_bin,high >70,21,6.031468393785817,6.600435687346514,-0.5689672935606961,13,8,0
+validation,B,B_core_xgb,core,xgb,B_price_only_xgb,price_bin,low <=40,9,7.282863017969984,7.916641794529547,-0.6337787765595636,6,3,0
+validation,B,B_core_xgb,core,xgb,B_price_only_xgb,price_bin,middle 40–70,54,3.0483810952636503,3.061612743281762,-0.013231648018111452,24,30,0
+validation,B,B_core_xgb,core,xgb,B_price_only_xgb,change_bin,large fall <=-5,13,6.9327622317686695,7.993177252697602,-1.060415020928932,9,4,0
+validation,B,B_core_xgb,core,xgb,B_price_only_xgb,change_bin,large rise >=5,17,7.258905033859239,7.852076285030013,-0.5931712511707758,10,7,0
+validation,B,B_core_xgb,core,xgb,B_price_only_xgb,change_bin,small fall,19,3.152557139774086,3.8888994146030478,-0.7363422748289615,12,7,0
+validation,B,B_core_xgb,core,xgb,B_price_only_xgb,change_bin,small rise,35,2.3826657808903366,1.825723534692026,0.5569422461983105,12,23,0
+validation,B,B_international_ridge,international,ridge,B_baseline_persistence,pooled,pooled,84,4.078180915970178,4.689761346162947,-0.61158043019277,49,34,1
+validation,B,B_international_ridge,international,ridge,B_baseline_persistence,year,2016,12,3.0640464079674845,3.746102453102454,-0.6820560451349694,6,5,1
+validation,B,B_international_ridge,international,ridge,B_baseline_persistence,year,2017,12,2.6217511993762126,2.163150985583192,0.4586002137930206,5,7,0
+validation,B,B_international_ridge,international,ridge,B_baseline_persistence,year,2018,12,3.6443942589172824,3.924379898334992,-0.2799856394177092,6,6,0
+validation,B,B_international_ridge,international,ridge,B_baseline_persistence,year,2019,12,3.5074921970884394,3.3146613442917787,0.19283085279666068,7,5,0
+validation,B,B_international_ridge,international,ridge,B_baseline_persistence,year,2020,12,4.444104105906845,6.636058802308803,-2.1919546964019565,10,2,0
+validation,B,B_international_ridge,international,ridge,B_baseline_persistence,year,2021,12,3.944856076914142,4.579902989522557,-0.6350469126084152,7,5,0
+validation,B,B_international_ridge,international,ridge,B_baseline_persistence,year,2022,12,7.3206221656208355,8.464072949996856,-1.1434507843760204,8,4,0
+validation,B,B_international_ridge,international,ridge,B_baseline_persistence,price_bin,high >70,21,6.079719316970651,6.580800610362717,-0.5010812933920652,11,10,0
+validation,B,B_international_ridge,international,ridge,B_baseline_persistence,price_bin,low <=40,9,5.038116348890444,8.08742274879117,-3.0493063999007255,8,1,0
+validation,B,B_international_ridge,international,ridge,B_baseline_persistence,price_bin,middle 40–70,54,3.139815632316616,3.388080287425,-0.24826465510838472,30,23,1
+validation,B,B_international_ridge,international,ridge,B_baseline_persistence,change_bin,large fall <=-5,13,6.543267055524007,9.734254966365945,-3.1909879108419394,12,1,0
+validation,B,B_international_ridge,international,ridge,B_baseline_persistence,change_bin,large rise >=5,17,6.129882212093695,8.050215861380956,-1.9203336492872614,12,5,0
+validation,B,B_international_ridge,international,ridge,B_baseline_persistence,change_bin,small fall,19,3.0508118056626787,2.673705722596486,0.37710608306619237,10,9,0
+validation,B,B_international_ridge,international,ridge,B_baseline_persistence,change_bin,small rise,35,2.7237515230428313,2.2783017183463077,0.44544980469652357,15,19,1
+validation,B,B_international_ridge,international,ridge,B_price_only_ridge,pooled,pooled,84,4.078180915970178,4.500647578202553,-0.4224666622323766,47,36,1
+validation,B,B_international_ridge,international,ridge,B_price_only_ridge,year,2016,12,3.0640464079674845,3.290549823132657,-0.22650341516517228,5,7,0
+validation,B,B_international_ridge,international,ridge,B_price_only_ridge,year,2017,12,2.6217511993762126,1.96301445940456,0.6587367399716525,4,8,0
+validation,B,B_international_ridge,international,ridge,B_price_only_ridge,year,2018,12,3.6443942589172824,3.7762361489136436,-0.1318418899963613,6,6,0
+validation,B,B_international_ridge,international,ridge,B_price_only_ridge,year,2019,12,3.5074921970884394,3.6716925945095,-0.16420039742106063,9,3,0
+validation,B,B_international_ridge,international,ridge,B_price_only_ridge,year,2020,12,4.444104105906845,6.22533037215436,-1.7812262662475151,9,2,1
+validation,B,B_international_ridge,international,ridge,B_price_only_ridge,year,2021,12,3.944856076914142,4.29152139733615,-0.3466653204220087,5,7,0
+validation,B,B_international_ridge,international,ridge,B_price_only_ridge,year,2022,12,7.3206221656208355,8.286188251967006,-0.9655660863461707,9,3,0
+validation,B,B_international_ridge,international,ridge,B_price_only_ridge,price_bin,high >70,21,6.079719316970651,6.553591039382378,-0.47387172241172676,13,8,0
+validation,B,B_international_ridge,international,ridge,B_price_only_ridge,price_bin,low <=40,9,5.038116348890444,7.444227674415698,-2.406111325525253,8,1,0
+validation,B,B_international_ridge,international,ridge,B_price_only_ridge,price_bin,middle 40–70,54,3.139815632316616,3.211683993930432,-0.07186836161381661,26,27,1
+validation,B,B_international_ridge,international,ridge,B_price_only_ridge,change_bin,large fall <=-5,13,6.543267055524007,8.575376049414977,-2.0321089938909704,13,0,0
+validation,B,B_international_ridge,international,ridge,B_price_only_ridge,change_bin,large rise >=5,17,6.129882212093695,7.456105486445238,-1.3262232743515439,11,6,0
+validation,B,B_international_ridge,international,ridge,B_price_only_ridge,change_bin,small fall,19,3.0508118056626787,3.544229362692353,-0.49341755702967494,12,7,0
+validation,B,B_international_ridge,international,ridge,B_price_only_ridge,change_bin,small rise,35,2.7237515230428313,2.070867336168459,0.6528841868743728,11,23,1
+validation,B,B_international_xgb,international,xgb,B_baseline_persistence,pooled,pooled,84,4.1214416327191605,4.689761346162947,-0.5683197134437876,48,36,0
+validation,B,B_international_xgb,international,xgb,B_baseline_persistence,year,2016,12,2.9832788272103294,3.746102453102454,-0.7628236258921243,9,3,0
+validation,B,B_international_xgb,international,xgb,B_baseline_persistence,year,2017,12,2.4293339298325445,2.163150985583192,0.26618294424935246,3,9,0
+validation,B,B_international_xgb,international,xgb,B_baseline_persistence,year,2018,12,3.6276142012486723,3.924379898334992,-0.29676569708631934,6,6,0
+validation,B,B_international_xgb,international,xgb,B_baseline_persistence,year,2019,12,2.911760930000493,3.3146613442917787,-0.4029004142912858,7,5,0
+validation,B,B_international_xgb,international,xgb,B_baseline_persistence,year,2020,12,6.081163920615876,6.636058802308803,-0.5548948816929267,7,5,0
+validation,B,B_international_xgb,international,xgb,B_baseline_persistence,year,2021,12,3.4946089293933382,4.579902989522557,-1.085294060129219,8,4,0
+validation,B,B_international_xgb,international,xgb,B_baseline_persistence,year,2022,12,7.322330690732865,8.464072949996856,-1.1417422592639912,8,4,0
+validation,B,B_international_xgb,international,xgb,B_baseline_persistence,price_bin,high >70,21,5.625429663513591,6.580800610362717,-0.955370946849125,13,8,0
+validation,B,B_international_xgb,international,xgb,B_baseline_persistence,price_bin,low <=40,9,7.140307803012054,8.08742274879117,-0.947114945779114,6,3,0
+validation,B,B_international_xgb,international,xgb,B_baseline_persistence,price_bin,middle 40–70,54,3.0334130368058423,3.388080287425,-0.3546672506191576,29,25,0
+validation,B,B_international_xgb,international,xgb,B_baseline_persistence,change_bin,large fall <=-5,13,7.418239276373959,9.734254966365945,-2.316015689991987,11,2,0
+validation,B,B_international_xgb,international,xgb,B_baseline_persistence,change_bin,large rise >=5,17,7.114468464084387,8.050215861380956,-0.9357473972965693,11,6,0
+validation,B,B_international_xgb,international,xgb,B_baseline_persistence,change_bin,small fall,19,2.828291955719422,2.673705722596486,0.1545862331229359,6,13,0
+validation,B,B_international_xgb,international,xgb,B_baseline_persistence,change_bin,small rise,35,2.1451564430698387,2.2783017183463077,-0.13314527527646963,20,15,0
+validation,B,B_international_xgb,international,xgb,B_price_only_xgb,pooled,pooled,84,4.1214416327191605,4.466500163360213,-0.34505853064105313,48,35,1
+validation,B,B_international_xgb,international,xgb,B_price_only_xgb,year,2016,12,2.9832788272103294,3.422167456891114,-0.4388886296807846,6,6,0
+validation,B,B_international_xgb,international,xgb,B_price_only_xgb,year,2017,12,2.4293339298325445,1.9098778183935796,0.5194561114389646,5,7,0
+validation,B,B_international_xgb,international,xgb,B_price_only_xgb,year,2018,12,3.6276142012486723,3.330441880465082,0.2971723207835903,6,6,0
+validation,B,B_international_xgb,international,xgb,B_price_only_xgb,year,2019,12,2.911760930000493,3.274777482352666,-0.3630165523521729,8,4,0
+validation,B,B_international_xgb,international,xgb,B_price_only_xgb,year,2020,12,6.081163920615876,6.319347073187751,-0.2381831525718757,7,5,0
+validation,B,B_international_xgb,international,xgb,B_price_only_xgb,year,2021,12,3.4946089293933382,4.412930602250934,-0.9183216728575955,8,3,1
+validation,B,B_international_xgb,international,xgb,B_price_only_xgb,year,2022,12,7.322330690732865,8.595958829980363,-1.2736281392474982,8,4,0
+validation,B,B_international_xgb,international,xgb,B_price_only_xgb,price_bin,high >70,21,5.625429663513591,6.600435687346514,-0.9750060238329217,13,7,1
+validation,B,B_international_xgb,international,xgb,B_price_only_xgb,price_bin,low <=40,9,7.140307803012054,7.916641794529547,-0.7763339915174916,6,3,0
+validation,B,B_international_xgb,international,xgb,B_price_only_xgb,price_bin,middle 40–70,54,3.0334130368058423,3.061612743281762,-0.02819970647592003,29,25,0
+validation,B,B_international_xgb,international,xgb,B_price_only_xgb,change_bin,large fall <=-5,13,7.418239276373959,7.993177252697602,-0.5749379763236419,9,4,0
+validation,B,B_international_xgb,international,xgb,B_price_only_xgb,change_bin,large rise >=5,17,7.114468464084387,7.852076285030013,-0.7376078209456272,10,7,0
+validation,B,B_international_xgb,international,xgb,B_price_only_xgb,change_bin,small fall,19,2.828291955719422,3.8888994146030478,-1.0606074588836256,13,6,0
+validation,B,B_international_xgb,international,xgb,B_price_only_xgb,change_bin,small rise,35,2.1451564430698387,1.825723534692026,0.3194329083778123,16,18,1
+validation,B,B_price_only_ridge,price_only,ridge,B_baseline_persistence,pooled,pooled,84,4.500647578202553,4.689761346162947,-0.1891137679603933,43,40,1
+validation,B,B_price_only_ridge,price_only,ridge,B_baseline_persistence,year,2016,12,3.290549823132657,3.746102453102454,-0.4555526299697972,7,5,0
+validation,B,B_price_only_ridge,price_only,ridge,B_baseline_persistence,year,2017,12,1.96301445940456,2.163150985583192,-0.20013652617863187,6,6,0
+validation,B,B_price_only_ridge,price_only,ridge,B_baseline_persistence,year,2018,12,3.7762361489136436,3.924379898334992,-0.14814374942134792,6,6,0
+validation,B,B_price_only_ridge,price_only,ridge,B_baseline_persistence,year,2019,12,3.6716925945095,3.3146613442917787,0.3570312502177213,3,9,0
+validation,B,B_price_only_ridge,price_only,ridge,B_baseline_persistence,year,2020,12,6.22533037215436,6.636058802308803,-0.4107284301544413,7,4,1
+validation,B,B_price_only_ridge,price_only,ridge,B_baseline_persistence,year,2021,12,4.29152139733615,4.579902989522557,-0.2883815921864065,8,4,0
+validation,B,B_price_only_ridge,price_only,ridge,B_baseline_persistence,year,2022,12,8.286188251967006,8.464072949996856,-0.17788469802984963,6,6,0
+validation,B,B_price_only_ridge,price_only,ridge,B_baseline_persistence,price_bin,high >70,21,6.553591039382378,6.580800610362717,-0.027209570980338476,11,10,0
+validation,B,B_price_only_ridge,price_only,ridge,B_baseline_persistence,price_bin,low <=40,9,7.444227674415698,8.08742274879117,-0.6431950743754725,5,4,0
+validation,B,B_price_only_ridge,price_only,ridge,B_baseline_persistence,price_bin,middle 40–70,54,3.211683993930432,3.388080287425,-0.1763962934945681,27,26,1
+validation,B,B_price_only_ridge,price_only,ridge,B_baseline_persistence,change_bin,large fall <=-5,13,8.575376049414977,9.734254966365945,-1.158878916950969,8,4,1
+validation,B,B_price_only_ridge,price_only,ridge,B_baseline_persistence,change_bin,large rise >=5,17,7.456105486445238,8.050215861380956,-0.5941103749357175,12,5,0
+validation,B,B_price_only_ridge,price_only,ridge,B_baseline_persistence,change_bin,small fall,19,3.544229362692353,2.673705722596486,0.8705236400958674,1,18,0
+validation,B,B_price_only_ridge,price_only,ridge,B_baseline_persistence,change_bin,small rise,35,2.070867336168459,2.2783017183463077,-0.20743438217784924,22,13,0
+validation,B,B_price_only_xgb,price_only,xgb,B_baseline_persistence,pooled,pooled,84,4.466500163360213,4.689761346162947,-0.22326118280273452,48,36,0
+validation,B,B_price_only_xgb,price_only,xgb,B_baseline_persistence,year,2016,12,3.422167456891114,3.746102453102454,-0.3239349962113396,8,4,0
+validation,B,B_price_only_xgb,price_only,xgb,B_baseline_persistence,year,2017,12,1.9098778183935796,2.163150985583192,-0.2532731671896122,7,5,0
+validation,B,B_price_only_xgb,price_only,xgb,B_baseline_persistence,year,2018,12,3.330441880465082,3.924379898334992,-0.5939380178699096,7,5,0
+validation,B,B_price_only_xgb,price_only,xgb,B_baseline_persistence,year,2019,12,3.274777482352666,3.3146613442917787,-0.03988386193911294,6,6,0
+validation,B,B_price_only_xgb,price_only,xgb,B_baseline_persistence,year,2020,12,6.319347073187751,6.636058802308803,-0.316711729121051,6,6,0
+validation,B,B_price_only_xgb,price_only,xgb,B_baseline_persistence,year,2021,12,4.412930602250934,4.579902989522557,-0.16697238727162342,7,5,0
+validation,B,B_price_only_xgb,price_only,xgb,B_baseline_persistence,year,2022,12,8.595958829980363,8.464072949996856,0.13188587998350698,7,5,0
+validation,B,B_price_only_xgb,price_only,xgb,B_baseline_persistence,price_bin,high >70,21,6.600435687346514,6.580800610362717,0.019635076983796636,12,9,0
+validation,B,B_price_only_xgb,price_only,xgb,B_baseline_persistence,price_bin,low <=40,9,7.916641794529547,8.08742274879117,-0.17078095426162243,5,4,0
+validation,B,B_price_only_xgb,price_only,xgb,B_baseline_persistence,price_bin,middle 40–70,54,3.061612743281762,3.388080287425,-0.3264675441432376,31,23,0
+validation,B,B_price_only_xgb,price_only,xgb,B_baseline_persistence,change_bin,large fall <=-5,13,7.993177252697602,9.734254966365945,-1.741077713668345,7,6,0
+validation,B,B_price_only_xgb,price_only,xgb,B_baseline_persistence,change_bin,large rise >=5,17,7.852076285030013,8.050215861380956,-0.1981395763509422,14,3,0
+validation,B,B_price_only_xgb,price_only,xgb,B_baseline_persistence,change_bin,small fall,19,3.8888994146030478,2.673705722596486,1.2151936920065616,1,18,0
+validation,B,B_price_only_xgb,price_only,xgb,B_baseline_persistence,change_bin,small rise,35,1.825723534692026,2.2783017183463077,-0.45257818365428193,26,9,0

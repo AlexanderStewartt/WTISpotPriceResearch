@@ -1,0 +1,8 @@
+{
+  "workspace": "C:\\Users\\admin\\Desktop\\WTIModelResearch",
+  "started_at": "2026-10-11T17:41:09.244815+00:00",
+  "new_datasets": false,
+  "original_models_overwritten": false,
+  "original_error_sign": "prediction minus actual",
+  "diagnostic_error_sign": "actual minus prediction"
+}

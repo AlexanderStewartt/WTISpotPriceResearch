@@ -1,0 +1,30 @@
+{
+  "input_sha256": {
+    "data/processed/features/monthly_model_matrix.csv": "8b4e3e8f0ba051bd7c49af45f8173e70cc60f42b30f000ac878a47cbda3ca33d",
+    "data/processed/features/all_source_context_and_features.csv": "412e7664b3566e9454777c1372175ff96d2071dc578117ba5b97f7e16d196931",
+    "data/processed/features/feature_quality_flags.csv": "4b0b8c15bcf424643d431cf493a3c09ce3b120f82e3c07a39e90044feee0e349",
+    "data/snapshots/supply.csv": "572dab3e8fd73509bce319e0312af7f4a0bedcec0ef9f56fc0e8225213d270fa",
+    "data/snapshots/demand_us.csv": "478ff6aa7c5dbd43a67c3fd103a69b43a4b784e4bbe73b2c115d246e9671847f",
+    "data/snapshots/refinery.csv": "a008535e371818750213e93861ed88c2859d1dd38442a22a820c20a9015916f9",
+    "data/snapshots/inventory_us.csv": "3e90c395de4b4aad058f3a4f3e5106a0965473b37e4930cf3dfc2902b49670b3",
+    "data/raw/WTI_spot_monthly.xls": "6387b6404192ba6a6e9d2d98ec6c2f0ed940fb54aeb6dbc3358ade03177497da",
+    "data/raw/external_signals/MCESTUS1.xls": "548bf08f32f48967e0e67bdce29c8f4681b1de62eb8da46c01da68879101fce1",
+    "data/raw/external_signals/MGTSTUS1.xls": "cfbe60594dc09749c5ccfaa15b8fd5b169180cac7399376b83c0f84dc2840f2c",
+    "data/raw/external_signals/MDISTUS1.xls": "586c84e8f9840d8c0ba8763cfe0a515862329596abd25ef063d698d5eed23ffa",
+    "results/frozen_specification.json": "b577a758f6e929d9ca88c323ae492d81d18846f85e246d3c85de880424d09bdf",
+    "results/tables/feature_manifest.csv": "ffbd04fba64e941a43edd5e685bf4be1035016eedbd2760a0f8ac4ca4a641659",
+    "config/features.yaml": "d10ace100e5573fe5e63ee8def8f28d3999630037bfbf64d27ebb6a7ffbd87f8",
+    "config/experiment.yaml": "b55f11444a2e71c8f68dd0018e153585d8251d27a9d011fd35a1ac50d1f00bc3",
+    "results/feature_experiments/tables/predictions.csv": "b5fbdbf26974dfe8ec91f98ac4a9c5f65da3c9cb0e80a03d795bfb93272841e6"
+  },
+  "dependency_versions": {
+    "numpy": "2.4.6",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.2.0",
+    "matplotlib": "3.11.2",
+    "joblib": "1.6.0",
+    "xlrd": "2.0.2"
+  },
+  "offline": true
+}

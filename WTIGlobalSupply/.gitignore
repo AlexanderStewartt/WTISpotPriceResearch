@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+# Untouched API responses may echo keys; never commit raw responses.
+data/raw/
+logs/

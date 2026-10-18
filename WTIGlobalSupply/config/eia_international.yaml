@@ -1,0 +1,15 @@
+# Candidate IDs, not yet verified with the authenticated API.
+# `python -m src.collectors.eia metadata --prepare-config` replaces this
+# with exact live facet names after semantic validation, for U.S./Canada only.
+metadata_verified: false
+start: '2000-01'
+product_definition: crude_plus_lease_condensate
+unit: thousand_barrels_per_day
+facets:
+  productId: [{id: '57', name: null}]
+  activityId: [{id: '1', name: null}]
+  unit: [{id: TBPD, name: null}]
+  countryRegionId: [{id: USA, name: null}, {id: CAN, name: null}]
+countries:
+  USA: {iso3: USA, name: United States}
+  CAN: {iso3: CAN, name: Canada}

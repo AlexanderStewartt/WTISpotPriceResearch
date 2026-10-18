@@ -1,0 +1,18 @@
+{
+  "completed_at": "2026-10-11T18:52:25.139828+00:00",
+  "protected_original_files": 253,
+  "changed_original_files": [],
+  "requested_features_implemented": 21,
+  "features_with_numeric_data": 21,
+  "validation_months": 84,
+  "fold_records": 582,
+  "new_model_artifacts": 414,
+  "original_xgboost_specifications_reproduced": 4,
+  "no_future_local_feature_observations": true,
+  "fold_preprocessing_verified": true,
+  "common_calendars_verified": true,
+  "raw_cache_hashes_verified": true,
+  "target_imputation": false,
+  "external_forecast_values_excluded": true,
+  "final_period_pristine": false
+}

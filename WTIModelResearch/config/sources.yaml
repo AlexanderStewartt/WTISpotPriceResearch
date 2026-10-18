@@ -1,0 +1,12 @@
+{
+  "desktop_root": "C:/Users/admin/Desktop",
+  "sources": {
+    "supply": {"module": "WTIGlobalSupply", "file": "data/processed/global_country_month.csv"},
+    "inventory_us": {"module": "WTIGlobalInventory", "file": "data/processed/inventory_weekly.csv"},
+    "inventory_intl": {"module": "WTIGlobalInventory", "file": "data/processed/international/inventory_monthly.csv"},
+    "refinery": {"module": "WTIRefineryOperations", "file": "data/processed/latest_history.csv"},
+    "demand_us": {"module": "WTIGlobalDemand", "file": "data/processed/us/eia_monthly_latest.csv"},
+    "demand_intl": {"module": "WTIGlobalDemand", "file": "data/processed/international/jodi_rates_latest.csv"}
+  },
+  "target": {"daily_url": "https://www.eia.gov/dnav/pet/hist_xls/RWTCd.xls", "monthly_url": "https://www.eia.gov/dnav/pet/hist_xls/RWTCm.xls", "definition_url": "https://www.eia.gov/dnav/pet/hist/RWTCD.htm", "series": "RWTC", "definition": "Cushing, OK WTI Spot Price FOB (Dollars per Barrel)"}
+}

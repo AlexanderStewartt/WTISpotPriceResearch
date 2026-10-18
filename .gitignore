@@ -1,0 +1,26 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+# Local environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+Thumbs.db
+# Source archives, data caches, logs, and trained binaries
+**/data/
+**/models/
+**/logs/
+*.log
+*.pkl
+*.pickle
+*.joblib
+*.ubj
+*.bin

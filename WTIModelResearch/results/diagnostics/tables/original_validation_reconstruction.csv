@@ -1,0 +1,11 @@
+model_id,n,maximum_prediction_difference
+A_core_xgb,84,7.105427357601002e-15
+A_core_ridge,84,3.126388037344441e-13
+A_international_xgb,84,7.105427357601002e-15
+A_international_ridge,84,5.684341886080802e-14
+B_core_xgb,84,2.842170943040401e-14
+B_core_ridge,84,2.842170943040401e-14
+B_international_xgb,84,1.4210854715202004e-14
+B_international_ridge,84,1.4210854715202004e-14
+B_price_only_xgb,84,2.842170943040401e-14
+B_price_only_ridge,84,1.4210854715202004e-14

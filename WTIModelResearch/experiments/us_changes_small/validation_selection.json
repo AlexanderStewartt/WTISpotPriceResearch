@@ -1,0 +1,9 @@
+{
+  "selection_cutoff": "2022-12",
+  "selected_compact": {
+    "xgb": "both",
+    "ridge": "adjusted_history"
+  },
+  "all_parameters_predefined": true,
+  "no_tuning": true
+}

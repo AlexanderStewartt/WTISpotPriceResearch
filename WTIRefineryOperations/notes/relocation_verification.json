@@ -1,0 +1,53 @@
+﻿{
+    "source":  "C:\\Users\\admin\\Projects\\WTIRefineryOperations",
+    "destination":  "C:\\Users\\admin\\Desktop\\WTIRefineryOperations",
+    "copied_files":  2413,
+    "copied_bytes":  266982582,
+    "copy_sha256_mismatches":  0,
+    "network_disabled_rebuild":  true,
+    "commands":  [
+                     {
+                         "command":  "src.pipeline rebuild",
+                         "exit_code":  0
+                     },
+                     {
+                         "command":  "src.analysis.utilization_review rebuild",
+                         "exit_code":  0
+                     },
+                     {
+                         "command":  "src.collectors.vintages rebuild",
+                         "exit_code":  0
+                     },
+                     {
+                         "command":  "src.collectors.jodi_pilot rebuild",
+                         "exit_code":  0
+                     },
+                     {
+                         "command":  "src.collectors.vintages validate",
+                         "exit_code":  0
+                     },
+                     {
+                         "command":  "src.collectors.jodi_pilot validate",
+                         "exit_code":  0
+                     },
+                     {
+                         "command":  "src.collectors.vintages availability-demo --prediction-date 2025-02-01",
+                         "exit_code":  0
+                     }
+                 ],
+    "tests_exit_code":  0,
+    "processed_hash_changes":  [
+
+                               ],
+    "original_removed":  false,
+    "source_unchanged":  true,
+    "raw_manifest_entries_verified":  2322,
+    "destination_changes_after_rebuild":  [
+                                              "charts\\capacity.png",
+                                              "charts\\national_inputs.png",
+                                              "charts\\regional_crude_inputs.png",
+                                              "charts\\utilization.png"
+                                          ],
+    "tests_passed":  24,
+    "removal_attempt":  "Recycle Bin removal blocked by Windows: source folder in use by another process; all 2413 source files remain."
+}

@@ -1,0 +1,4 @@
+source,series_id,geography_id,geography_name,measurement,frequency,original_unit,rows,valid,start,end,valid_fraction,expected_periods,missing_periods,calendar_completeness,first_valid_period,last_valid_period,valid_span_expected,valid_span_completeness,full_history_candidate,initial_candidate
+bts,P12A.all_carriers.all_service.domestic,US_CARRIERS,Reporting U.S. air carriers,airline_fuel_consumption_domestic,M,million_US_gallons,320,320,2000-01,2026-08,1.0,320,0,1.0,2000-01,2026-08,320,1.0,True,True
+bts,P12A.all_carriers.all_service.international,US_CARRIERS,Reporting U.S. air carriers,airline_fuel_consumption_international,M,million_US_gallons,320,320,2000-01,2026-08,1.0,320,0,1.0,2000-01,2026-08,320,1.0,True,True
+bts,P12A.all_carriers.all_service.total,US_CARRIERS,Reporting U.S. air carriers,airline_fuel_consumption_total,M,million_US_gallons,320,320,2000-01,2026-08,1.0,320,0,1.0,2000-01,2026-08,320,1.0,True,True

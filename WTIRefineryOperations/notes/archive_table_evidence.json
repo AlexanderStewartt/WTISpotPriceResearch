@@ -1,0 +1,9 @@
+[
+  {
+    "url": "https://www.eia.gov/petroleum/supply/monthly/archive/2025/2025_01/pdf/table30.pdf",
+    "raw_file": "data/raw/eia_archives/20261010T190943_78b0a138fccc.pdf",
+    "sha256": "a86d3c39a801e55bfac6c8b30375bae677fcd8cd5cb8cf2ae2c7fff8616e8b72",
+    "title_and_units_evidence": "Table 30. Refinery Net Input of Crude Oil and Petroleum Products by PAD and Refining Districts, November 2024 (Thousand Barrels, Except Where Noted) Commodity PAD District 1 - East Coast P",
+    "definition_evidence": "Gross input divided by operable calendar day capacity; independent rounding footnotes verified"
+  }
+]

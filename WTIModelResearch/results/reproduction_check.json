@@ -1,0 +1,16 @@
+{
+  "checked_at": "2026-10-11T03:19:06.575842+00:00",
+  "network_prohibited": true,
+  "sibling_csv_reads_prohibited": true,
+  "before": {
+    "results/tables/predictions.csv": "088e378c8e751655b38e3083c824c98f64e223b36cc8a5e5688a097089f433e9",
+    "results/tables/metrics.csv": "9f9e3bf15e9ea78810b3b3ea35c3370ac41363d48d220e2303259f267ca9ec7a",
+    "data/processed/monthly_features_target.csv": "33eb553f11d252092fee4d647116cfbe079f59f2fb37223814f4680669f68caf"
+  },
+  "after": {
+    "results/tables/predictions.csv": "088e378c8e751655b38e3083c824c98f64e223b36cc8a5e5688a097089f433e9",
+    "results/tables/metrics.csv": "9f9e3bf15e9ea78810b3b3ea35c3370ac41363d48d220e2303259f267ca9ec7a",
+    "data/processed/monthly_features_target.csv": "33eb553f11d252092fee4d647116cfbe079f59f2fb37223814f4680669f68caf"
+  },
+  "identical": true
+}

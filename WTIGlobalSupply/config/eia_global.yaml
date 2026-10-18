@@ -1,0 +1,334 @@
+api_root: https://api.eia.gov/v2/international/
+start: 2000-01
+product_id: '57'
+activity_id: '1'
+unit_id: TBPD
+product_definition: crude_plus_lease_condensate
+page_size: 5000
+priority_iso3:
+- USA
+- CAN
+- SAU
+- RUS
+- IRQ
+- ARE
+- KWT
+- IRN
+- BRA
+- GUY
+- NOR
+- KAZ
+- MEX
+- CHN
+- NGA
+- LBY
+- DZA
+- AGO
+- VEN
+- OMN
+unusual_absolute_change_mbd: 0.25
+unusual_relative_change: 0.25
+relative_change_minimum_prior_mbd: 0.05
+world_reconciliation_tolerance_mbd: 0.02
+entity_overrides:
+  CSK:
+    entity_type: historical_entity
+    note: Official EIA country metadata; all returned months carry flag 3 (entity
+      does not exist). Excluded; no successor splice.
+    geography_kind: historical_country
+  DDR:
+    entity_type: historical_entity
+    note: Official EIA country metadata; all returned months carry flag 3 (entity
+      does not exist). Excluded; no successor splice.
+    geography_kind: historical_country
+  DEUW:
+    entity_type: historical_entity
+    note: Official EIA country metadata; all returned months carry flag 3 (entity
+      does not exist). Excluded; no successor splice.
+    geography_kind: historical_country
+  SUN:
+    entity_type: historical_entity
+    note: Official EIA country metadata; all returned months carry flag 3 (entity
+      does not exist). Excluded; no successor splice.
+    geography_kind: historical_country
+  YUG:
+    entity_type: historical_entity
+    note: Official EIA country metadata; all returned months carry flag 3 (entity
+      does not exist). Excluded; no successor splice.
+    geography_kind: historical_country
+  HITZ:
+    entity_type: historical_entity
+    note: Official EIA country metadata; all returned months carry flag 3 (entity
+      does not exist). Excluded; no successor splice.
+    geography_kind: historical_statistical_trade_zone
+  DEUO:
+    entity_type: initialization_placeholder
+    note: Official EIA offshore load-only country metadata; 2020 null rows carry flag
+      11 (initialized). Never additional offshore production.
+  GBRO:
+    entity_type: initialization_placeholder
+    note: Official EIA offshore load-only country metadata; 2020 null rows carry flag
+      11 (initialized). Never additional offshore production.
+  NLDO:
+    entity_type: initialization_placeholder
+    note: Official EIA offshore load-only country metadata; 2020 null rows carry flag
+      11 (initialized). Never additional offshore production.
+  PERG:
+    entity_type: group
+    note: Official raw countryRegionTypeId r / Region. Persian Gulf and Australia/New
+      Zealand aggregates excluded.
+  WP11:
+    entity_type: group
+    note: Official raw countryRegionTypeId r / Region. Persian Gulf and Australia/New
+      Zealand aggregates excluded.
+  WP13:
+    entity_type: duplicate_country_alias
+    canonical_entity: BRA
+    note: Official EIA Region metadata; all 318 months exactly equal BRA. Canonical
+      ISO series only; never add alias.
+  WP14:
+    entity_type: duplicate_country_alias
+    canonical_entity: CAN
+    note: Official EIA Region metadata; all 318 months exactly equal CAN. Canonical
+      ISO series only; never add alias.
+  WP15:
+    entity_type: duplicate_country_alias
+    canonical_entity: CHN
+    note: Official EIA Region metadata; all 318 months exactly equal CHN. Canonical
+      ISO series only; never add alias.
+  WP16:
+    entity_type: duplicate_country_alias
+    canonical_entity: IND
+    note: Official EIA Region metadata; all 318 months exactly equal IND. Canonical
+      ISO series only; never add alias.
+  WP17:
+    entity_type: duplicate_country_alias
+    canonical_entity: JPN
+    note: Official EIA Region metadata; all 318 months exactly equal JPN. Canonical
+      ISO series only; never add alias.
+  WP18:
+    entity_type: duplicate_country_alias
+    canonical_entity: MEX
+    note: Official EIA Region metadata; all 318 months exactly equal MEX. Canonical
+      ISO series only; never add alias.
+  WP25:
+    entity_type: duplicate_country_alias
+    canonical_entity: RUS
+    note: Official EIA Region metadata; all 318 months exactly equal RUS. Canonical
+      ISO series only; never add alias.
+  WP27:
+    entity_type: duplicate_country_alias
+    canonical_entity: USA
+    note: Official EIA Region metadata; all 318 months exactly equal USA. Canonical
+      ISO series only; never add alias.
+  NLDA:
+    entity_type: territory_excluded
+    note: Former Netherlands Antilles, dissolved 2010-10-10; EIA retains zero rows
+      through 2026. Overlap with constituent/successor territories ambiguous. Keep
+      separately, not forced into canonical panel.
+    geography_kind: historical_territory
+    valid_to: 2010-10
+  USIQ:
+    entity_type: territory_excluded
+    note: EIA U.S. territorial/legacy island codes; no positive values. Potential
+      overlap with ISO territories/UMI unresolved; retain separately, never add to
+      ISO components.
+    geography_kind: territory
+  WAK:
+    entity_type: territory_excluded
+    note: EIA U.S. territorial/legacy island codes; no positive values. Potential
+      overlap with ISO territories/UMI unresolved; retain separately, never add to
+      ISO components.
+    geography_kind: territory
+  USOH:
+    entity_type: territory_excluded
+    note: EIA U.S. territorial/legacy island codes; no positive values. Potential
+      overlap with ISO territories/UMI unresolved; retain separately, never add to
+      ISO components.
+    geography_kind: territory
+  XKS:
+    entity_type: historical_entity
+    note: Kosovo non-ISO EIA country identifier; only 2000-2007 nulls flagged 3, no
+      valid production observations. No zeros inferred. Separate territory/status
+      issue from numeric coverage.
+    geography_kind: country_status_sensitive
+    valid_from: 2008-02
+    legal_boundary_month: 2008-02
+  SCG:
+    entity_type: country
+    note: 'Former Serbia and Montenegro statistical predecessor: EIA numeric Jan 2000-Dec
+      2005, flags 3 thereafter; SRB/MNE flag 3 through 2005. Include only predecessor
+      valid statistical months; political dissolution was June 2006.'
+    stable_id: EIA:SCG
+    iso3: ''
+    geography_kind: historical_country
+    valid_to: 2005-12
+    legal_dissolution_month: 2006-06
+  SRB:
+    entity_type: country
+    note: EIA flag 3 before 2006-01; statistical coverage boundary distinct from legal
+      independence. Keep nulls as outside statistical entity lifetime.
+    valid_from: 2006-01
+    geography_kind: country
+    legal_boundary_month: 2006-06
+  MNE:
+    entity_type: country
+    note: EIA flag 3 before 2006-01; statistical coverage boundary distinct from legal
+      independence. Keep nulls as outside statistical entity lifetime.
+    valid_from: 2006-01
+    geography_kind: country
+    legal_boundary_month: 2006-06
+  SSD:
+    entity_type: country
+    note: EIA flag 3 before 2012-01; statistical coverage boundary distinct from legal
+      independence. Keep nulls as outside statistical entity lifetime.
+    valid_from: 2012-01
+    geography_kind: country
+    legal_boundary_month: 2011-07
+  TLS:
+    entity_type: country
+    note: EIA flag 3 before 2003-01; statistical coverage boundary distinct from legal
+      independence. Keep nulls as outside statistical entity lifetime.
+    valid_from: 2003-01
+    geography_kind: country
+    legal_boundary_month: 2002-05
+  ABW:
+    entity_type: country
+    geography_kind: territory
+    note: ISO-coded territory/dependency or special geographic area; distinct extraction
+      geography, not a sovereign-country count. No mainland quantities added again.
+  TCA:
+    entity_type: country
+    geography_kind: territory
+    note: ISO-coded territory/dependency or special geographic area; distinct extraction
+      geography, not a sovereign-country count. No mainland quantities added again.
+  MSR:
+    entity_type: country
+    geography_kind: territory
+    note: ISO-coded territory/dependency or special geographic area; distinct extraction
+      geography, not a sovereign-country count. No mainland quantities added again.
+  CYM:
+    entity_type: country
+    geography_kind: territory
+    note: ISO-coded territory/dependency or special geographic area; distinct extraction
+      geography, not a sovereign-country count. No mainland quantities added again.
+  NIU:
+    entity_type: country
+    geography_kind: territory
+    note: ISO-coded territory/dependency or special geographic area; distinct extraction
+      geography, not a sovereign-country count. No mainland quantities added again.
+  FRO:
+    entity_type: country
+    geography_kind: territory
+    note: ISO-coded territory/dependency or special geographic area; distinct extraction
+      geography, not a sovereign-country count. No mainland quantities added again.
+  ATA:
+    entity_type: country
+    geography_kind: territory
+    note: ISO-coded territory/dependency or special geographic area; distinct extraction
+      geography, not a sovereign-country count. No mainland quantities added again.
+  BMU:
+    entity_type: country
+    geography_kind: territory
+    note: ISO-coded territory/dependency or special geographic area; distinct extraction
+      geography, not a sovereign-country count. No mainland quantities added again.
+  ASM:
+    entity_type: country
+    geography_kind: territory
+    note: ISO-coded territory/dependency or special geographic area; distinct extraction
+      geography, not a sovereign-country count. No mainland quantities added again.
+  FLK:
+    entity_type: country
+    geography_kind: territory
+    note: ISO-coded territory/dependency or special geographic area; distinct extraction
+      geography, not a sovereign-country count. No mainland quantities added again.
+  PRI:
+    entity_type: country
+    geography_kind: territory
+    note: ISO-coded territory/dependency or special geographic area; distinct extraction
+      geography, not a sovereign-country count. No mainland quantities added again.
+  REU:
+    entity_type: country
+    geography_kind: territory
+    note: ISO-coded territory/dependency or special geographic area; distinct extraction
+      geography, not a sovereign-country count. No mainland quantities added again.
+  MNP:
+    entity_type: country
+    geography_kind: territory
+    note: ISO-coded territory/dependency or special geographic area; distinct extraction
+      geography, not a sovereign-country count. No mainland quantities added again.
+  PYF:
+    entity_type: country
+    geography_kind: territory
+    note: ISO-coded territory/dependency or special geographic area; distinct extraction
+      geography, not a sovereign-country count. No mainland quantities added again.
+  COK:
+    entity_type: country
+    geography_kind: territory
+    note: ISO-coded territory/dependency or special geographic area; distinct extraction
+      geography, not a sovereign-country count. No mainland quantities added again.
+  SHN:
+    entity_type: country
+    geography_kind: territory
+    note: ISO-coded territory/dependency or special geographic area; distinct extraction
+      geography, not a sovereign-country count. No mainland quantities added again.
+  GRL:
+    entity_type: country
+    geography_kind: territory
+    note: ISO-coded territory/dependency or special geographic area; distinct extraction
+      geography, not a sovereign-country count. No mainland quantities added again.
+  GUM:
+    entity_type: country
+    geography_kind: territory
+    note: ISO-coded territory/dependency or special geographic area; distinct extraction
+      geography, not a sovereign-country count. No mainland quantities added again.
+  SPM:
+    entity_type: country
+    geography_kind: territory
+    note: ISO-coded territory/dependency or special geographic area; distinct extraction
+      geography, not a sovereign-country count. No mainland quantities added again.
+  ESH:
+    entity_type: country
+    geography_kind: territory
+    note: ISO-coded territory/dependency or special geographic area; distinct extraction
+      geography, not a sovereign-country count. No mainland quantities added again.
+  VIR:
+    entity_type: country
+    geography_kind: territory
+    note: ISO-coded territory/dependency or special geographic area; distinct extraction
+      geography, not a sovereign-country count. No mainland quantities added again.
+  GLP:
+    entity_type: country
+    geography_kind: territory
+    note: ISO-coded territory/dependency or special geographic area; distinct extraction
+      geography, not a sovereign-country count. No mainland quantities added again.
+  MTQ:
+    entity_type: country
+    geography_kind: territory
+    note: ISO-coded territory/dependency or special geographic area; distinct extraction
+      geography, not a sovereign-country count. No mainland quantities added again.
+  GIB:
+    entity_type: country
+    geography_kind: territory
+    note: ISO-coded territory/dependency or special geographic area; distinct extraction
+      geography, not a sovereign-country count. No mainland quantities added again.
+  VGB:
+    entity_type: country
+    geography_kind: territory
+    note: ISO-coded territory/dependency or special geographic area; distinct extraction
+      geography, not a sovereign-country count. No mainland quantities added again.
+  NCL:
+    entity_type: country
+    geography_kind: territory
+    note: ISO-coded territory/dependency or special geographic area; distinct extraction
+      geography, not a sovereign-country count. No mainland quantities added again.
+  MAC:
+    entity_type: country
+    geography_kind: territory
+    note: ISO-coded territory/dependency or special geographic area; distinct extraction
+      geography, not a sovereign-country count. No mainland quantities added again.
+  HKG:
+    entity_type: country
+    geography_kind: territory
+    note: ISO-coded territory/dependency or special geographic area; distinct extraction
+      geography, not a sovereign-country count. No mainland quantities added again.

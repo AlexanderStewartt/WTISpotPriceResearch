@@ -1,0 +1,64 @@
+{
+  "reloaded_models": 176,
+  "reload_max_absolute_difference": 0.0,
+  "paired_calendars_identical": true,
+  "controls_reproduced_max_prediction_differences": {
+    "B_canonical_full_original_xgb": 1.4210854715202004e-14,
+    "B_canonical_full_price_only_xgb": 1.4210854715202004e-14,
+    "B_canonical_full_original_ridge": 1.4210854715202004e-14,
+    "B_canonical_full_price_only_ridge": 1.4210854715202004e-14,
+    "B_canonical_full_persistence": 0.0
+  },
+  "retained_feature_count_ranges": {
+    "raw": [
+      6,
+      6
+    ],
+    "adjusted": [
+      6,
+      6
+    ],
+    "both": [
+      12,
+      12
+    ],
+    "raw_history": [
+      9,
+      9
+    ],
+    "adjusted_history": [
+      9,
+      9
+    ],
+    "both_history": [
+      15,
+      15
+    ],
+    "price_only": [
+      3,
+      3
+    ],
+    "original_core": [
+      30,
+      30
+    ]
+  },
+  "entirely_unavailable_training_features": [],
+  "valid_target_months": 318,
+  "validation_months": 84,
+  "exploratory_months": 42,
+  "initial_train_months": 192,
+  "no_predictor_complete_case_deletions": true,
+  "training_preprocessing_verified": true,
+  "reconstruction_verified": true,
+  "validation_record_unchanged_by_exploratory": true,
+  "unchanged_preexisting_project_files": 1197,
+  "focused_tests": {
+    "tests_run": 11,
+    "failures": 0,
+    "errors": 0,
+    "passed": true
+  },
+  "deterministic_csv_rerun_verified": true,
+  "matching_deterministic_csv_count": 9
+}

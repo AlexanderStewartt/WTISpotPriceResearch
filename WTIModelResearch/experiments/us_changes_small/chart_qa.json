@@ -1,0 +1,34 @@
+{
+  "errors_and_large_moves.png": {
+    "dimensions": [
+      2191,
+      1341
+    ],
+    "visually_inspected": true,
+    "major_and_minor_gridlines": true
+  },
+  "monthly_changes.png": {
+    "dimensions": [
+      2021,
+      1171
+    ],
+    "visually_inspected": true,
+    "major_and_minor_gridlines": true
+  },
+  "prices.png": {
+    "dimensions": [
+      2021,
+      1171
+    ],
+    "visually_inspected": true,
+    "major_and_minor_gridlines": true
+  },
+  "validation_mae.png": {
+    "dimensions": [
+      1852,
+      832
+    ],
+    "visually_inspected": true,
+    "major_and_minor_gridlines": true
+  }
+}

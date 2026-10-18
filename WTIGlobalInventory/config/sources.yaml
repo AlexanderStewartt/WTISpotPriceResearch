@@ -1,0 +1,11 @@
+{
+  "weekly": [
+    {"series_id":"WCESTUS1","monthly_id":"MCESTUS1","geography_id":"US","geography_name":"United States","definition":"Commercial crude oil excluding SPR; refinery, tank farm, pipeline and in-transit primary stocks; excludes lease stocks from January 2005","category":"commercial","title_fragment":"Ending Stocks excluding SPR of Crude Oil","archive_label":"Commercial (Excluding SPR)"},
+    {"series_id":"W_EPC0_SAX_YCUOK_MBBL","monthly_id":"M_EPC0_SAX_YCUOK_MBBL","geography_id":"US-OK-CUSHING","geography_name":"Cushing, Oklahoma","definition":"Cushing commercial crude oil excluding SPR; component of PADD 2 and U.S. commercial crude stocks","category":"commercial","parent_series_id":"WCESTUS1","title_fragment":"Cushing, OK Ending Stocks excluding SPR of Crude Oil","archive_label":"Cushing"},
+    {"series_id":"WGTSTUS1","monthly_id":"MGTSTUS1","geography_id":"US","geography_name":"United States","definition":"Total motor gasoline primary stocks including finished gasoline and motor gasoline blending components; separate fuel ethanol stocks excluded","category":"commercial","title_fragment":"Ending Stocks of Total Gasoline","archive_label":"Total Motor Gasoline"},
+    {"series_id":"WDISTUS1","monthly_id":"MDISTUS1","geography_id":"US","geography_name":"United States","definition":"Distillate fuel oil primary stocks, all sulfur grades; excludes regional federal/state product reserves","category":"commercial","title_fragment":"Ending Stocks of Distillate Fuel Oil","archive_label":"Distillate Fuel Oil"},
+    {"series_id":"WCSSTUS1","monthly_id":"MCSSTUS1","geography_id":"US","geography_name":"United States","definition":"Strategic Petroleum Reserve crude oil stocks; separate from commercial crude","category":"strategic","title_fragment":"Ending Stocks of Crude Oil in SPR","archive_label":"SPR"}
+  ],
+  "archive_pilot": ["2025_01_02","2025_01_08","2025_01_15"],
+  "api_assessment": {"metadata_url":"https://api.eia.gov/v2/petroleum/stoc/wstk/","data_url":"https://api.eia.gov/v2/petroleum/stoc/wstk/data/","weekly_frequency":"weekly","data_field":"value","access":"EIA_API_KEY required; not the transport used by this implementation","pagination":"API JSON max 5000 rows; offset/length and response.total required if implemented"}
+}

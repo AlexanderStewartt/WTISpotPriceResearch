@@ -1,0 +1,44 @@
+{
+  "inspected_at": "2026-10-11T17:41:39.736343+00:00",
+  "figures_inspected": 19,
+  "formats": [
+    "PNG",
+    "SVG"
+  ],
+  "figures": [
+    "baseline_error_differences",
+    "chronological_learning_curves",
+    "complexity_training_validation",
+    "error_autocorrelation",
+    "group_by_year",
+    "group_removal_performance",
+    "initial_training_correlations",
+    "original_final_descriptive",
+    "original_training_validation",
+    "prediction_spread",
+    "regime_bias",
+    "signed_error_heatmaps",
+    "signed_errors",
+    "trailing_errors",
+    "validation_change_paths_scatter",
+    "validation_price_paths",
+    "validation_price_scatter",
+    "worst_months_annotated",
+    "yearly_baseline_comparison"
+  ],
+  "method": "All original 18 PNG figures inspected through three contact sheets; final revised price scatter and B change layout, new training/validation plot and correlation heatmap inspected individually. SVGs generated from the same Matplotlib figures.",
+  "checks": [
+    "titles and labels readable",
+    "no visible clipping",
+    "legends and consistent family colors",
+    "equal scatter axes and identity lines",
+    "units, sample counts and error sign",
+    "calendar gaps and annual refit boundaries"
+  ],
+  "revisions": [
+    "B change plot enlarged into time path above two square scatter panels",
+    "price scatter colors made consistent with model families",
+    "original training versus validation figure added"
+  ],
+  "remaining_layout_issues": []
+}

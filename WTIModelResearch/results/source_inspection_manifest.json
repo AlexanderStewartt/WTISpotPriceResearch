@@ -1,0 +1,572 @@
+{
+  "inspected_at": "2026-10-11T03:16:13.688580+00:00",
+  "read_only": true,
+  "files": [
+    {
+      "module": "WTIGlobalSupply",
+      "path": "C:\\Users\\admin\\Desktop\\WTIGlobalSupply\\AGENTS.md",
+      "sha256": "5a672ed2278dc33e73e5c47ddb01b248e743da7377076a41b7f897d7f8db0042",
+      "bytes": 12606,
+      "lines": 148,
+      "sections": [
+        "# WTIGlobalSupply project instructions",
+        "## Global historical production stage",
+        "## Authorized subsequent stage: published supply expectations"
+      ]
+    },
+    {
+      "module": "WTIGlobalSupply",
+      "path": "C:\\Users\\admin\\Desktop\\WTIGlobalSupply\\README.md",
+      "sha256": "0e17e99728317f6fa61064a877670e3aa5b052360b60c814b5282faedf794500",
+      "bytes": 15826,
+      "lines": 128,
+      "sections": [
+        "# WTIGlobalSupply",
+        "## Global stage status and one-command rerun",
+        "## Completed coverage",
+        "## Artifacts",
+        "## Run locally (PowerShell, from this workspace)",
+        "## EIA key setup and next collection gate",
+        "## Remaining limitations and continuation"
+      ]
+    },
+    {
+      "module": "WTIGlobalSupply",
+      "path": "C:\\Users\\admin\\Desktop\\WTIGlobalSupply\\notes\\handoff.md",
+      "sha256": "0be6f8462ca714e9775991caacbfb2d181ccc8323f5da2931927efe0fe0b24f1",
+      "bytes": 20539,
+      "lines": 153,
+      "sections": [
+        "# WTIGlobalSupply handoff",
+        "## Purpose, scope and resume order",
+        "## Workspace, structure and relocation",
+        "## Actual datasets and completed work",
+        "## Key code, outputs and provenance",
+        "## Important fixes, unresolved quality and vintage limits",
+        "## Verification actually completed before this handoff",
+        "## Exact commands (PowerShell, from destination project root)",
+        "# Live refresh produces NEW vintages; omit --refresh to reuse cache.",
+        "# Reproduce saved runs without network/key; STEO requires full AND pilot raw runs.",
+        "## Recommended next task"
+      ]
+    },
+    {
+      "module": "WTIGlobalSupply",
+      "path": "C:\\Users\\admin\\Desktop\\WTIGlobalSupply\\notes\\data_dictionary.md",
+      "sha256": "b17c01148f7149fb353b3196e6d2fa003be2946f42f9e3640643a0dc75228c6e",
+      "bytes": 14113,
+      "lines": 90,
+      "sections": [
+        "# Data dictionary",
+        "## Products and comparability",
+        "## Conversion rules",
+        "## Canonical global panel (global stage)",
+        "## Quality-review amendments (2026-10-10; supersede earlier pending classifications)",
+        "# Separate archived supply-expectations module"
+      ]
+    },
+    {
+      "module": "WTIGlobalSupply",
+      "path": "C:\\Users\\admin\\Desktop\\WTIGlobalSupply\\notes\\global_quality_review.md",
+      "sha256": "1f631a5df95935a3095d711010ca6ce38eb2e0b71f8776f222ee8853cc2eb5ff",
+      "bytes": 21511,
+      "lines": 115,
+      "sections": [
+        "# Global historical supply quality review — 2026-10-10",
+        "## Verified source and integrity",
+        "## Geographic classification and historical boundaries",
+        "## World reconciliation",
+        "## Missingness and coverage",
+        "## Unusual changes",
+        "## U.S. and Canada comparisons",
+        "## Implemented fixes, tests and reproduction"
+      ]
+    },
+    {
+      "module": "WTIGlobalSupply",
+      "path": "C:\\Users\\admin\\Desktop\\WTIGlobalSupply\\data\\processed\\global_country_coverage.csv",
+      "sha256": "a824b18ddd918ca4e18affa772bd57d2e32bd26b9c838ec79d419dc602effec6",
+      "bytes": 31896,
+      "lines": 220,
+      "rows": 219,
+      "columns": [
+        "country_id",
+        "iso3",
+        "country_name",
+        "eia_entity_id",
+        "priority",
+        "start",
+        "end",
+        "first_nonmissing",
+        "last_nonmissing",
+        "source_rows",
+        "nonmissing_observations",
+        "panel_rows",
+        "target_start",
+        "target_end",
+        "source_missing_values",
+        "outside_entity_lifetime_months",
+        "unresolved_source_missing_values",
+        "internal_missing_months",
+        "leading_missing_months",
+        "trailing_missing_months",
+        "has_positive_production",
+        "status",
+        "product_definition"
+      ]
+    },
+    {
+      "module": "WTIGlobalSupply",
+      "path": "C:\\Users\\admin\\Desktop\\WTIGlobalSupply\\data\\processed\\global_quality_summary.json",
+      "sha256": "d7d4d012c7a0c8a8f2b4d1482e95af678ff032e84f7ea05457e09607142fc1fd",
+      "bytes": 1375,
+      "lines": 31,
+      "sections": []
+    },
+    {
+      "module": "WTIGlobalSupply",
+      "path": "C:\\Users\\admin\\Desktop\\WTIGlobalSupply\\src\\cleaning\\global_panel.py",
+      "sha256": "2ef7c3557f4de5251bcb2c86b4f546344f9c35b6ea0f8b7620257b8255444717",
+      "bytes": 20608,
+      "lines": 286,
+      "sections": []
+    },
+    {
+      "module": "WTIGlobalInventory",
+      "path": "C:\\Users\\admin\\Desktop\\WTIGlobalInventory\\AGENTS.md",
+      "sha256": "6a992dcc70f2f51d4d4cdebc8c931865b302f17aca3b59f6849c81ca48f8cddf",
+      "bytes": 11196,
+      "lines": 198,
+      "sections": [
+        "## Authorized continuation: official JODI international inventories"
+      ]
+    },
+    {
+      "module": "WTIGlobalInventory",
+      "path": "C:\\Users\\admin\\Desktop\\WTIGlobalInventory\\README.md",
+      "sha256": "d86a090e3484ebe1212d252b753085bfbc73c615a82cf9a766dcabae0c49267f",
+      "bytes": 6077,
+      "lines": 61,
+      "sections": [
+        "# WTIGlobalInventory",
+        "## Commands (PowerShell, from this folder)",
+        "## Access and secrets",
+        "## Verified live results",
+        "## International JODI commands",
+        "## Limits"
+      ]
+    },
+    {
+      "module": "WTIGlobalInventory",
+      "path": "C:\\Users\\admin\\Desktop\\WTIGlobalInventory\\notes\\handoff.md",
+      "sha256": "589b5663dc66223cc0f460e7837a1262465602093361da2ed26489b658b97200",
+      "bytes": 18866,
+      "lines": 138,
+      "sections": [
+        "# WTIGlobalInventory handoff",
+        "## Current location: Desktop relocation",
+        "## Purpose and boundaries",
+        "## Workspace and relocation",
+        "## Implemented collection and actual data",
+        "## Availability, decisions and unresolved issues",
+        "## Verification already run",
+        "## Commands and credentials",
+        "# EIA assessment, pilot, collection; cached by default",
+        "# JODI assessment, pilot, full collection; cached by default",
+        "# New dated retrievals: only when a refresh is intended",
+        "# Offline rebuilds: write processed outputs/charts; no network",
+        "# Validation: includes live-file tests and rebuilds that write outputs",
+        "## Recommended next task"
+      ]
+    },
+    {
+      "module": "WTIGlobalInventory",
+      "path": "C:\\Users\\admin\\Desktop\\WTIGlobalInventory\\notes\\data_dictionary.md",
+      "sha256": "c4d22b297b84d56febaf940895e609ae822f7f8cb1d4c268faafb879d64385a9",
+      "bytes": 3808,
+      "lines": 32,
+      "sections": [
+        "# Output contract, version 1"
+      ]
+    },
+    {
+      "module": "WTIGlobalInventory",
+      "path": "C:\\Users\\admin\\Desktop\\WTIGlobalInventory\\notes\\coverage.md",
+      "sha256": "895381d364b20b79d0bb18f3e9307c368f7b8c3cdfab412d4fc457131d7da6a7",
+      "bytes": 408,
+      "lines": 16,
+      "sections": [
+        "# Live collection coverage"
+      ]
+    },
+    {
+      "module": "WTIGlobalInventory",
+      "path": "C:\\Users\\admin\\Desktop\\WTIGlobalInventory\\notes\\jodi_data_dictionary.md",
+      "sha256": "d9c23496ee7e0b4c8cfae5efe17b7abef73ff99a7fe07290a741316973aa6720",
+      "bytes": 7072,
+      "lines": 45,
+      "sections": [
+        "# International output contract",
+        "## Primary country-month table: inventory_monthly.csv",
+        "## Separate tables"
+      ]
+    },
+    {
+      "module": "WTIGlobalInventory",
+      "path": "C:\\Users\\admin\\Desktop\\WTIGlobalInventory\\notes\\jodi_validation.md",
+      "sha256": "5f91d99ccc86ddaf22e6cb3942050f05bd379b2788805aceb6a492bbedf0ab75",
+      "bytes": 4160,
+      "lines": 43,
+      "sections": [
+        "# JODI live coverage and validation",
+        "## Priority crude coverage",
+        "## Material checks and limits"
+      ]
+    },
+    {
+      "module": "WTIGlobalInventory",
+      "path": "C:\\Users\\admin\\Desktop\\WTIGlobalInventory\\data\\processed\\coverage.csv",
+      "sha256": "f0ddc0fbd5fda3da3f35042fbfc8b0e3a0c936eab829518fb222fe548f754ba9",
+      "bytes": 300,
+      "lines": 6,
+      "rows": 5,
+      "columns": [
+        "series_id",
+        "first",
+        "last",
+        "observations",
+        "missing",
+        "observations_since_2000"
+      ]
+    },
+    {
+      "module": "WTIGlobalInventory",
+      "path": "C:\\Users\\admin\\Desktop\\WTIGlobalInventory\\data\\processed\\international\\coverage.csv",
+      "sha256": "0909ff35ef7f547645639ef41f13a3ad360e2978e90e1d88c5b4ac31f349a325",
+      "bytes": 48710,
+      "lines": 355,
+      "rows": 354,
+      "columns": [
+        "country_id",
+        "country_name",
+        "product_code",
+        "first_numeric_month",
+        "last_numeric_month",
+        "source_rows",
+        "numeric_observations",
+        "source_missing_rows",
+        "absent_source_months",
+        "dataset_window_months",
+        "missing_share_dataset_window",
+        "missing_inside_numeric_span",
+        "longest_consecutive_numeric_months",
+        "trailing_months_without_numeric_in_dataset_window",
+        "months_from_last_numeric_to_retrieval_month",
+        "assessment_1_numeric",
+        "assessment_2_numeric",
+        "assessment_3_numeric",
+        "assessment_4_numeric",
+        "zero_numeric_observations",
+        "positive_numeric_observations",
+        "negative_numeric_observations",
+        "government_stock_coverage"
+      ]
+    },
+    {
+      "module": "WTIGlobalInventory",
+      "path": "C:\\Users\\admin\\Desktop\\WTIGlobalInventory\\data\\processed\\international\\methodology_events.csv",
+      "sha256": "ab8be1f4730108e31299b009dcae8a0fd8c4814a2628f53dbdce2b04f0b968c1",
+      "bytes": 11324,
+      "lines": 51,
+      "rows": 50,
+      "columns": [
+        "country_id",
+        "country_name",
+        "product_code",
+        "observation_month",
+        "methodology_change_flag",
+        "country_note_refs",
+        "raw_file",
+        "raw_sha256"
+      ]
+    },
+    {
+      "module": "WTIGlobalInventory",
+      "path": "C:\\Users\\admin\\Desktop\\WTIGlobalInventory\\src\\cleaning\\inventory.py",
+      "sha256": "abfcbdc8b3eb0ec6a6eee91786d78cf619a62476aee6b266bb61ee4d9d39ea35",
+      "bytes": 3394,
+      "lines": 64,
+      "sections": []
+    },
+    {
+      "module": "WTIGlobalInventory",
+      "path": "C:\\Users\\admin\\Desktop\\WTIGlobalInventory\\src\\cleaning\\jodi.py",
+      "sha256": "c9ec3e649ea12b447702f1b5c4cf08a628100c3a0d38b03e3165c7a7311c9c5f",
+      "bytes": 13904,
+      "lines": 212,
+      "sections": []
+    },
+    {
+      "module": "WTIRefineryOperations",
+      "path": "C:\\Users\\admin\\Desktop\\WTIRefineryOperations\\AGENTS.md",
+      "sha256": "9cfc843db571fd9b5afc99241f85c599143fd238273d5b96b0ea82424363351c",
+      "bytes": 10228,
+      "lines": 216,
+      "sections": [
+        "# Project requirements"
+      ]
+    },
+    {
+      "module": "WTIRefineryOperations",
+      "path": "C:\\Users\\admin\\Desktop\\WTIRefineryOperations\\README.md",
+      "sha256": "d4c45c1ea7d6bf726a4a8783b1d680a56e61201106b3ab8f1573765f8ab11f01",
+      "bytes": 6577,
+      "lines": 90,
+      "sections": [
+        "# WTI refinery operations",
+        "## Run",
+        "## Credentials",
+        "## Outputs",
+        "## Research limits",
+        "## Follow-up: review, archives and JODI pilot",
+        "# Cached collection; append --refresh only when new source snapshots are wanted",
+        "# Offline rebuilds of the new outputs; original core rebuild remains above",
+        "# Read-only live-output validation and availability demonstration"
+      ]
+    },
+    {
+      "module": "WTIRefineryOperations",
+      "path": "C:\\Users\\admin\\Desktop\\WTIRefineryOperations\\notes\\handoff.md",
+      "sha256": "49d457a013def949da6c7662bf1d1743feefeeb76890f38ba2fe906461fb9403",
+      "bytes": 18719,
+      "lines": 148,
+      "sections": [
+        "# WTIRefineryOperations handoff",
+        "## Purpose and boundaries",
+        "## Structure and implementation",
+        "## Actual core datasets",
+        "## Release dates and vintages actually recovered",
+        "## Separate JODI pilot",
+        "## Recorded checks, fixes and material limitations",
+        "## Setup, credentials and exact commands",
+        "## Relocation and recommended continuation",
+        "## Desktop copy verified (2026-10-10)"
+      ]
+    },
+    {
+      "module": "WTIRefineryOperations",
+      "path": "C:\\Users\\admin\\Desktop\\WTIRefineryOperations\\notes\\data_dictionary.md",
+      "sha256": "f92f5ffcf4a091c03e4091f0e692e33281c1457020e3fb6965eb7d40e41fc2d8",
+      "bytes": 5083,
+      "lines": 48,
+      "sections": [
+        "# Data dictionary and integration contract",
+        "## Integration keys",
+        "## Derived tables",
+        "## Provenance and validation",
+        "## Archive and international pilot additions"
+      ]
+    },
+    {
+      "module": "WTIRefineryOperations",
+      "path": "C:\\Users\\admin\\Desktop\\WTIRefineryOperations\\notes\\targeted_utilization_review.md",
+      "sha256": "219d0378e3431902c21f6ea34c45727dd0c82e0b0b0e0d4e606cf21c3f87bfdd",
+      "bytes": 2507,
+      "lines": 19,
+      "sections": [
+        "# Targeted utilization review — 2026-10-10"
+      ]
+    },
+    {
+      "module": "WTIRefineryOperations",
+      "path": "C:\\Users\\admin\\Desktop\\WTIRefineryOperations\\data\\processed\\coverage.csv",
+      "sha256": "77527da0cb6f3c9a842ea360112bbb28b274b11604402ae9fb9bc7c3287bf55e",
+      "bytes": 6309,
+      "lines": 67,
+      "rows": 66,
+      "columns": [
+        "source_series_id",
+        "geographic_id",
+        "measurement_id",
+        "frequency",
+        "original_units",
+        "start",
+        "end",
+        "observations",
+        "numeric_observations"
+      ]
+    },
+    {
+      "module": "WTIRefineryOperations",
+      "path": "C:\\Users\\admin\\Desktop\\WTIRefineryOperations\\notes\\validation_summary.json",
+      "sha256": "bbf69121f82c6a7d4771c5e3e318bb1b01341e8e0e8eb1a8478e7a45c1d285a0",
+      "bytes": 255,
+      "lines": 11,
+      "sections": []
+    },
+    {
+      "module": "WTIRefineryOperations",
+      "path": "C:\\Users\\admin\\Desktop\\WTIRefineryOperations\\src\\cleaning\\normalize.py",
+      "sha256": "450a49cbf6adb2b16c1c0c50c645edcecfe576c3c01cf9e64fa048fb83a70c38",
+      "bytes": 3672,
+      "lines": 42,
+      "sections": []
+    },
+    {
+      "module": "WTIGlobalDemand",
+      "path": "C:\\Users\\admin\\Desktop\\WTIGlobalDemand\\AGENTS.md",
+      "sha256": "138795b12478416aae492808be574eba9701e18d15abb5fcd0ccc31963caed63",
+      "bytes": 7397,
+      "lines": 31,
+      "sections": [
+        "# WTIGlobalDemand requirements"
+      ]
+    },
+    {
+      "module": "WTIGlobalDemand",
+      "path": "C:\\Users\\admin\\Desktop\\WTIGlobalDemand\\README.md",
+      "sha256": "ce6a3f620af1eb3d7e1ec6da019322463560379f1aa6f9d1f200feefc3d8415f",
+      "bytes": 5595,
+      "lines": 61,
+      "sections": [
+        "# WTIGlobalDemand",
+        "## Run from this folder",
+        "## Fully offline rebuild",
+        "## Outputs",
+        "## Material limitations"
+      ]
+    },
+    {
+      "module": "WTIGlobalDemand",
+      "path": "C:\\Users\\admin\\Desktop\\WTIGlobalDemand\\notes\\data_dictionary.md",
+      "sha256": "3e662c99d911768b36e225665ab3910bcfe43b984436aa455a98ff805d75d6c6",
+      "bytes": 4449,
+      "lines": 34,
+      "sections": [
+        "# Long-format interface"
+      ]
+    },
+    {
+      "module": "WTIGlobalDemand",
+      "path": "C:\\Users\\admin\\Desktop\\WTIGlobalDemand\\notes\\finishing_report.md",
+      "sha256": "9d1da8d012b6347f6629ce90b2bee17ed9b4e6ea4c3be83686519eceba344a0e",
+      "bytes": 8711,
+      "lines": 98,
+      "sections": [
+        "# Finishing report",
+        "## Verified live collection",
+        "## Release and vintage evidence",
+        "## Validation actually performed",
+        "## Gaps, source flags and fixes",
+        "## Exact commands"
+      ]
+    },
+    {
+      "module": "WTIGlobalDemand",
+      "path": "C:\\Users\\admin\\Desktop\\WTIGlobalDemand\\notes\\priority_country_definitions.md",
+      "sha256": "9a70647357cd94849d76bd9b042c312ecf65c178e281dc99a3d2239eff32c3e9",
+      "bytes": 6798,
+      "lines": 97,
+      "sections": [
+        "# Priority economy definition review",
+        "## CN",
+        "## IN",
+        "## DE",
+        "## FR",
+        "## GB",
+        "## IT",
+        "## ES",
+        "## JP",
+        "## KR",
+        "## CA",
+        "## US"
+      ]
+    },
+    {
+      "module": "WTIGlobalDemand",
+      "path": "C:\\Users\\admin\\Desktop\\WTIGlobalDemand\\notes\\jodi_priority_coverage.csv",
+      "sha256": "0fbf8e6572f005ed2542509fc09f90f39e061a3feb0fc3ad5fc2f4f1a497ce1e",
+      "bytes": 17187,
+      "lines": 111,
+      "rows": 110,
+      "columns": [
+        "source",
+        "series_id",
+        "geography_id",
+        "geography_name",
+        "measurement",
+        "frequency",
+        "original_unit",
+        "rows",
+        "valid",
+        "start",
+        "end",
+        "valid_fraction",
+        "expected_periods",
+        "missing_periods",
+        "calendar_completeness",
+        "first_valid_period",
+        "last_valid_period",
+        "valid_span_expected",
+        "valid_span_completeness",
+        "full_history_candidate",
+        "initial_candidate"
+      ]
+    },
+    {
+      "module": "WTIGlobalDemand",
+      "path": "C:\\Users\\admin\\Desktop\\WTIGlobalDemand\\notes\\jodi_research_screen.csv",
+      "sha256": "467f31e5f481e803b65cf2119a292e72c38377d50cef5bf8c4b64c59a99acfa2",
+      "bytes": 217037,
+      "lines": 1181,
+      "rows": 1180,
+      "columns": [
+        "source",
+        "series_id",
+        "geography_id",
+        "geography_name",
+        "measurement",
+        "frequency",
+        "original_unit",
+        "rows",
+        "valid",
+        "start",
+        "end",
+        "valid_fraction",
+        "expected_periods",
+        "missing_periods",
+        "calendar_completeness",
+        "first_valid_period",
+        "last_valid_period",
+        "valid_span_expected",
+        "valid_span_completeness",
+        "full_history_candidate",
+        "initial_candidate",
+        "change_over_100pct_review",
+        "component_exceeds_parent_review",
+        "negative_source_review",
+        "requires_accounting_review",
+        "candidate_without_accounting_flags"
+      ]
+    },
+    {
+      "module": "WTIGlobalDemand",
+      "path": "C:\\Users\\admin\\Desktop\\WTIGlobalDemand\\src\\collectors\\eia.py",
+      "sha256": "fa9477307482d6d3982124d96be2ee044252a06f5042fd2909f8eb58c11ec7a7",
+      "bytes": 4462,
+      "lines": 50,
+      "sections": []
+    },
+    {
+      "module": "WTIGlobalDemand",
+      "path": "C:\\Users\\admin\\Desktop\\WTIGlobalDemand\\src\\analysis\\derived.py",
+      "sha256": "5aeda10e394472bd0ff15824395b724c31188db5e290d60599ca051a46da5630",
+      "bytes": 2138,
+      "lines": 30,
+      "sections": []
+    }
+  ],
+  "absent_optional_files": [
+    "C:\\Users\\admin\\Desktop\\WTIGlobalDemand\\notes\\handoff.md"
+  ]
+}

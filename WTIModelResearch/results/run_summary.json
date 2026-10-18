@@ -1,0 +1,8 @@
+{
+  "completed_at": "2026-10-11T03:19:06.518800+00:00",
+  "offline": true,
+  "source_integrity_checked": false,
+  "predictions_sha256": "088e378c8e751655b38e3083c824c98f64e223b36cc8a5e5688a097089f433e9",
+  "metrics_sha256": "9f9e3bf15e9ea78810b3b3ea35c3370ac41363d48d220e2303259f267ca9ec7a",
+  "evaluation_rows": 1638
+}

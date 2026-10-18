@@ -1,0 +1,26 @@
+{
+  "completed_at": "2026-10-11T18:49:29.600880+00:00",
+  "actual_full_offline_rebuild_and_model_rerun": true,
+  "numeric_csv_files_compared": 17,
+  "changed_numeric_files": [],
+  "network_blocked": true,
+  "sha256": {
+    "data/processed/features/all_source_context_and_features.csv": "412e7664b3566e9454777c1372175ff96d2071dc578117ba5b97f7e16d196931",
+    "data/processed/features/feature_quality_flags.csv": "4b0b8c15bcf424643d431cf493a3c09ce3b120f82e3c07a39e90044feee0e349",
+    "data/processed/features/monthly_model_matrix.csv": "8b4e3e8f0ba051bd7c49af45f8173e70cc60f42b30f000ac878a47cbda3ca33d",
+    "data/processed/features/steo_observation_audit.csv": "4f28f8701247eb6fbf07f7813a7601b7e7563f4103afde4fc429901cad66ba7d",
+    "results/feature_experiments/tables/compression.csv": "2be7c3d20039249b60c8ed039b0c275907e96fec3b96b65cbfc6b9a926fb4b11",
+    "results/feature_experiments/tables/consecutive_level_change_diagnostics.csv": "19b10173285dc995e803840e3df0e5be53fdf80b6e16f2185072c09bed466c07",
+    "results/feature_experiments/tables/engineered_feature_manifest.csv": "38d4a8835306168c0abdbcd5b5cb5cfad98ec3c76f86661317e86931a98c8684",
+    "results/feature_experiments/tables/error_autocorrelation.csv": "9e623751c60365d7537dcad37a0cd21a048c9d6322180d2fc8afb61e510b9d9c",
+    "results/feature_experiments/tables/group_removal.csv": "c88bb45fa0eab35f44c2dc1b6d1252fe2343d4b829ce164eebfbc662360b1c8e",
+    "results/feature_experiments/tables/large_moves.csv": "6220c1a9bd36625b32cb9c4e9e0be4a584e77ab7c5a7f613c8c1cfae8283d54b",
+    "results/feature_experiments/tables/metrics.csv": "7f1a85569b676b26731a74af23bace4d1ffa31b27ffdbd05f852cf2fc794eed2",
+    "results/feature_experiments/tables/paired_monthly_comparisons.csv": "e20777588de6a1bec338f2455c8e870f979ad94af9361b5938f2d33a944b6554",
+    "results/feature_experiments/tables/predictions.csv": "b5fbdbf26974dfe8ec91f98ac4a9c5f65da3c9cb0e80a03d795bfb93272841e6",
+    "results/feature_experiments/tables/regime_metrics.csv": "0b7fe3627b312c2bbe939777d298d6384257c775c8e0e66aeae6ee68001709f7",
+    "results/feature_experiments/tables/signed_error_runs.csv": "502e1cd37cb7465d552da24e057812cf4406220103a8ff1841fea964c338c73d",
+    "results/feature_experiments/tables/target_comparison.csv": "2c3f6023083fee32647d71423e0496895f9c0d67f2a3f5b1034eaf32aab28dd4",
+    "results/feature_experiments/tables/tuning_validation_only.csv": "07ec6b31de64d081b6d22e8324136433a84e41652d3f0ec6428f32970a4e749f"
+  }
+}

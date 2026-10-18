@@ -1,0 +1,352 @@
+{
+  "label": "HINDSIGHT / ORACLE diagnostic audit; validation 2016–2022 only for development",
+  "recorded_before_fitting_at": "2026-10-11T17:41:09.234333+00:00",
+  "original_frozen_sha256": "b577a758f6e929d9ca88c323ae492d81d18846f85e246d3c85de880424d09bdf",
+  "seed": 1729,
+  "validation_years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+  ],
+  "error_sign": "actual minus predicted; positive underprediction",
+  "baseline_difference_sign": "model absolute error minus baseline absolute error; positive model worse",
+  "group_removal_sign": "removed-group error minus full-model error; positive removal worse",
+  "price_bin_edges": [
+    40,
+    70
+  ],
+  "price_bin_convention": "fixed: <=40, (40,70], >70 dollars/barrel",
+  "change_bin_edges": [
+    -5,
+    -0.01,
+    0.01,
+    5
+  ],
+  "change_bin_convention": "fixed: <=-5, (-5,-.01), ties abs(change)<=.01, (.01,5), >=5 dollars/barrel",
+  "win_tie_tolerance_dollars": 0.01,
+  "direction_tie_tolerance_dollars": 0.01,
+  "rolling_window_calendar_months": 6,
+  "error_lags": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "run_policy": "reset at missing calendar month, January model refit, or neutral error <=.01; no joining across years",
+  "lag_policy": "Pearson error(t),error(t-lag), exact calendar pairs; primary within same refit year, pooled-boundary version sensitivity; descriptive, no formal significance tests",
+  "lead_lag_offsets": [
+    -2,
+    -1,
+    0,
+    1,
+    2
+  ],
+  "lead_lag_policy": "descriptive predicted(t) versus actual(t+offset), exact calendar pairs within same refit year; no shifted MAE or improvement claim",
+  "worst_months_per_experiment": 10,
+  "worst_ranking": "maximum absolute validation error across core XGBoost/Ridge; unique months, A and B separately; joint data inspection deduplicates overlap",
+  "novelty": "training median/scaling only; RMS standardized Euclidean nearest-neighbor distance; percentile relative to training leave-one-out nearest distances",
+  "learning_curve": {
+    "feature_set": "core",
+    "families": [
+      "xgb",
+      "ridge"
+    ],
+    "experiments": [
+      "A",
+      "B"
+    ],
+    "training_calendar_months": [
+      120,
+      180,
+      "expanding"
+    ],
+    "evaluation_years": [
+      2018,
+      2019,
+      2020,
+      2021,
+      2022
+    ],
+    "settings": "original selected parameters; common 60 validation months; training-only coverage/imputation/scaling refitted"
+  },
+  "group_protocol": "original fixed-setting expanded XGBoost group removals; reuse saved MAE and reconstruct missing RMSE/yearly/prediction detail; also combined international removal",
+  "no_final_candidate_evaluation": true,
+  "no_early_stopping": true,
+  "no_new_datasets": true,
+  "complexity_specs": [
+    {
+      "experiment": "A",
+      "feature_set": "core",
+      "features": [
+        "supply_USA",
+        "supply_USA_change",
+        "supply_CAN",
+        "supply_CAN_change",
+        "supply_SAU",
+        "supply_SAU_change",
+        "supply_RUS",
+        "supply_RUS_change",
+        "supply_IRQ",
+        "supply_ARE",
+        "supply_BRA",
+        "supply_NOR",
+        "demand_us_total_petroleum",
+        "demand_us_total_petroleum_yoy",
+        "demand_us_finished_motor_gasoline",
+        "demand_us_distillate_fuel_oil",
+        "demand_us_kerosene_type_jet_fuel",
+        "refinery_us_crude_inputs_refiner_blender",
+        "refinery_us_gross_inputs",
+        "refinery_us_utilization",
+        "refinery_us_operable_capacity",
+        "stocks_us_commercial",
+        "stocks_us_commercial_change",
+        "stocks_cushing",
+        "stocks_cushing_change",
+        "season_sin",
+        "season_cos"
+      ],
+      "candidates": {
+        "existing": {
+          "max_depth": 2,
+          "n_estimators": 300,
+          "min_child_weight": 24,
+          "reg_lambda": 30,
+          "reg_alpha": 2
+        },
+        "less_restrictive": {
+          "max_depth": 3,
+          "n_estimators": 300,
+          "min_child_weight": 12,
+          "reg_lambda": 15,
+          "reg_alpha": 1
+        },
+        "simpler": {
+          "max_depth": 1,
+          "n_estimators": 180,
+          "min_child_weight": 36,
+          "reg_lambda": 50,
+          "reg_alpha": 4
+        }
+      },
+      "learning_rate": 0.03,
+      "subsample": 1.0,
+      "colsample_bytree": 1.0,
+      "tree_method": "hist",
+      "n_jobs": 2
+    },
+    {
+      "experiment": "A",
+      "feature_set": "international",
+      "features": [
+        "supply_USA",
+        "supply_USA_change",
+        "supply_CAN",
+        "supply_CAN_change",
+        "supply_SAU",
+        "supply_SAU_change",
+        "supply_RUS",
+        "supply_RUS_change",
+        "supply_IRQ",
+        "supply_ARE",
+        "supply_BRA",
+        "supply_NOR",
+        "demand_us_total_petroleum",
+        "demand_us_total_petroleum_yoy",
+        "demand_us_finished_motor_gasoline",
+        "demand_us_distillate_fuel_oil",
+        "demand_us_kerosene_type_jet_fuel",
+        "refinery_us_crude_inputs_refiner_blender",
+        "refinery_us_gross_inputs",
+        "refinery_us_utilization",
+        "refinery_us_operable_capacity",
+        "stocks_us_commercial",
+        "stocks_us_commercial_change",
+        "stocks_cushing",
+        "stocks_cushing_change",
+        "season_sin",
+        "season_cos",
+        "intl_demand_JP",
+        "intl_demand_KR",
+        "intl_demand_DE",
+        "intl_demand_CN",
+        "intl_demand_IN",
+        "intl_demand_GB",
+        "intl_stocks_JP",
+        "intl_stocks_KR",
+        "intl_stocks_DE"
+      ],
+      "candidates": {
+        "existing": {
+          "max_depth": 2,
+          "n_estimators": 300,
+          "min_child_weight": 24,
+          "reg_lambda": 30,
+          "reg_alpha": 2
+        },
+        "less_restrictive": {
+          "max_depth": 3,
+          "n_estimators": 300,
+          "min_child_weight": 12,
+          "reg_lambda": 15,
+          "reg_alpha": 1
+        },
+        "simpler": {
+          "max_depth": 1,
+          "n_estimators": 180,
+          "min_child_weight": 36,
+          "reg_lambda": 50,
+          "reg_alpha": 4
+        }
+      },
+      "learning_rate": 0.03,
+      "subsample": 1.0,
+      "colsample_bytree": 1.0,
+      "tree_method": "hist",
+      "n_jobs": 2
+    },
+    {
+      "experiment": "B",
+      "feature_set": "core",
+      "features": [
+        "supply_USA",
+        "supply_USA_change",
+        "supply_CAN",
+        "supply_CAN_change",
+        "supply_SAU",
+        "supply_SAU_change",
+        "supply_RUS",
+        "supply_RUS_change",
+        "supply_IRQ",
+        "supply_ARE",
+        "supply_BRA",
+        "supply_NOR",
+        "demand_us_total_petroleum",
+        "demand_us_total_petroleum_yoy",
+        "demand_us_finished_motor_gasoline",
+        "demand_us_distillate_fuel_oil",
+        "demand_us_kerosene_type_jet_fuel",
+        "refinery_us_crude_inputs_refiner_blender",
+        "refinery_us_gross_inputs",
+        "refinery_us_utilization",
+        "refinery_us_operable_capacity",
+        "stocks_us_commercial",
+        "stocks_us_commercial_change",
+        "stocks_cushing",
+        "stocks_cushing_change",
+        "season_sin",
+        "season_cos",
+        "price_lag1",
+        "price_change_lag1",
+        "price_change_lag2"
+      ],
+      "candidates": {
+        "existing": {
+          "max_depth": 3,
+          "n_estimators": 180,
+          "min_child_weight": 24,
+          "reg_lambda": 30,
+          "reg_alpha": 2
+        },
+        "less_restrictive": {
+          "max_depth": 4,
+          "n_estimators": 300,
+          "min_child_weight": 12,
+          "reg_lambda": 15,
+          "reg_alpha": 1
+        },
+        "simpler": {
+          "max_depth": 1,
+          "n_estimators": 180,
+          "min_child_weight": 36,
+          "reg_lambda": 50,
+          "reg_alpha": 4
+        }
+      },
+      "learning_rate": 0.03,
+      "subsample": 1.0,
+      "colsample_bytree": 1.0,
+      "tree_method": "hist",
+      "n_jobs": 2
+    },
+    {
+      "experiment": "B",
+      "feature_set": "international",
+      "features": [
+        "supply_USA",
+        "supply_USA_change",
+        "supply_CAN",
+        "supply_CAN_change",
+        "supply_SAU",
+        "supply_SAU_change",
+        "supply_RUS",
+        "supply_RUS_change",
+        "supply_IRQ",
+        "supply_ARE",
+        "supply_BRA",
+        "supply_NOR",
+        "demand_us_total_petroleum",
+        "demand_us_total_petroleum_yoy",
+        "demand_us_finished_motor_gasoline",
+        "demand_us_distillate_fuel_oil",
+        "demand_us_kerosene_type_jet_fuel",
+        "refinery_us_crude_inputs_refiner_blender",
+        "refinery_us_gross_inputs",
+        "refinery_us_utilization",
+        "refinery_us_operable_capacity",
+        "stocks_us_commercial",
+        "stocks_us_commercial_change",
+        "stocks_cushing",
+        "stocks_cushing_change",
+        "season_sin",
+        "season_cos",
+        "intl_demand_JP",
+        "intl_demand_KR",
+        "intl_demand_DE",
+        "intl_demand_CN",
+        "intl_demand_IN",
+        "intl_demand_GB",
+        "intl_stocks_JP",
+        "intl_stocks_KR",
+        "intl_stocks_DE",
+        "price_lag1",
+        "price_change_lag1",
+        "price_change_lag2"
+      ],
+      "candidates": {
+        "existing": {
+          "max_depth": 3,
+          "n_estimators": 180,
+          "min_child_weight": 24,
+          "reg_lambda": 30,
+          "reg_alpha": 2
+        },
+        "less_restrictive": {
+          "max_depth": 4,
+          "n_estimators": 300,
+          "min_child_weight": 12,
+          "reg_lambda": 15,
+          "reg_alpha": 1
+        },
+        "simpler": {
+          "max_depth": 1,
+          "n_estimators": 180,
+          "min_child_weight": 36,
+          "reg_lambda": 50,
+          "reg_alpha": 4
+        }
+      },
+      "learning_rate": 0.03,
+      "subsample": 1.0,
+      "colsample_bytree": 1.0,
+      "tree_method": "hist",
+      "n_jobs": 2
+    }
+  ]
+}

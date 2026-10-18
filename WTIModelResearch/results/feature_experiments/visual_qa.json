@@ -1,0 +1,32 @@
+{
+  "checked_at": "2026-10-11T18:51:44.738227+00:00",
+  "figures_inspected": [
+    "change_paths",
+    "feature_comparisons",
+    "feature_histories",
+    "group_by_year",
+    "group_removal",
+    "large_move_errors",
+    "price_paths",
+    "price_scatter",
+    "signed_rolling_errors",
+    "yearly_errors"
+  ],
+  "png_count": 10,
+  "svg_count": 10,
+  "inspection": "All10 saved plots through3 contact sheets, revised change path and feature histories inspected individually at full size",
+  "checks": [
+    "No visible clipping",
+    "Titles, labels and legends readable",
+    "Units and counts displayed",
+    "Original and selected XGBoost shown separately for A/B",
+    "Annual refits shown; missing coverage kept blank",
+    "Equal price-scatter axes and identity lines",
+    "Major/minor gridlines"
+  ],
+  "revisions": [
+    "A change path uses consecutive estimated levels rather than previous actual anchor",
+    "All feature-history panels share full calendar axis to expose shorter coverage"
+  ],
+  "remaining_issues": []
+}

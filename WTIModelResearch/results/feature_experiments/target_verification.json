@@ -1,0 +1,42 @@
+{
+  "canonical": "Official EIA RWTC monthly unweighted average of daily closing spot prices",
+  "original_daily_rows": 9517,
+  "daily_representations_identical": true,
+  "negative_daily_values": [
+    {
+      "date": "2020-04-20",
+      "price": -36.98
+    }
+  ],
+  "recovered_months": [
+    "2000-07",
+    "2000-10",
+    "2003-02",
+    "2003-03",
+    "2003-04",
+    "2003-05",
+    "2003-06",
+    "2003-07",
+    "2003-08",
+    "2003-09",
+    "2003-10",
+    "2003-11",
+    "2003-12",
+    "2004-01",
+    "2004-02",
+    "2004-03",
+    "2004-04",
+    "2004-05",
+    "2005-12",
+    "2011-04",
+    "2011-05",
+    "2011-06",
+    "2011-07",
+    "2015-01"
+  ],
+  "changed_months_over_0_011": 89,
+  "max_absolute_difference": 1.6724999999999994,
+  "no_price_interpolation": true,
+  "no_target_imputation": true,
+  "unresolved": "The two daily downloads share reporting holes. Published monthly averages cannot be reproduced in affected months from those incomplete downloads; exact upstream cause unverified. Same documented averaging convention rules out assuming a volume-weighted methodological explanation."
+}

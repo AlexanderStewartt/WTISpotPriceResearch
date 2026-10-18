@@ -1,0 +1,10 @@
+{
+  "start": "2000-01",
+  "end": "2026-06",
+  "calendar_rows": 318,
+  "eligible_A": 294,
+  "eligible_B": 288,
+  "core_candidates": 27,
+  "international_candidates": 9,
+  "anchor_policy": "minimum latest numeric month across selected core level series; international sparse features never restrict row calendar"
+}

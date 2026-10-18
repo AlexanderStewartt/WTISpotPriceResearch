@@ -1,0 +1,21 @@
+# Documentation registry; collectors verify official index links at runtime.
+eia:
+  history: https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx
+  xls_template: https://www.eia.gov/dnav/pet/hist_xls/{series}{frequency}.xls
+  weekly: [WRPUPUS2, WGFUPUS2, WDIUPUS2, WKJUPUS2]
+  monthly: [MTTUPUS2, MGFUPUS2, MDIUPUS2, MKJUPUS2]
+  unit: thousand_barrels/day
+jodi:
+  index: https://www.jodidata.org/oil/database/data-downloads.aspx
+  flow: TOTDEMO
+  products: [TOTPRODS, GASOLINE, GASDIES, JETKERO, KEROSENE]
+  retained_units: [KBD, KTONS]
+fhwa:
+  index: https://www.fhwa.dot.gov/policyinformation/travel_monitoring/tvt.cfm
+  workbook_sheet: SAVMT
+  fields: [OBS_DATE, VMT, VMT_D11]
+bts:
+  index: https://www.transtats.bts.gov/fuel.asp
+  form_endpoint: https://www.transtats.bts.gov/fuel.asp?20=E
+  service: all
+  scope: reporting_US_carriers_above_20_million_annual_revenue

@@ -1,0 +1,26 @@
+source,field,value,rows
+supply,status,observed,2544
+inventory_us,missingness_flag,not supplied,3387
+inventory_us,methodology_change_flag,not supplied,3386
+inventory_us,methodology_change_flag,lease_stocks_excluded_2005,1
+inventory_intl,source_assessment_code,1,885
+inventory_intl,source_quality_status,reasonable_comparability,885
+inventory_intl,missingness_flag,not supplied,885
+inventory_intl,methodology_change_flag,not supplied,885
+inventory_intl,validation_flag,not supplied,885
+refinery,missingness_flag,False,2284
+refinery,methodology_change_flag,unassessed,2284
+demand_us,status_code,not supplied,3460
+demand_us,quality_code,not supplied,3460
+demand_us,missingness_flag,not supplied,3460
+demand_us,methodology_change_flag,False,3459
+demand_us,methodology_change_flag,True,1
+demand_intl,status_code,not supplied,1742
+demand_intl,status_code,not_reported,28
+demand_intl,quality_code,1,1224
+demand_intl,quality_code,3,434
+demand_intl,quality_code,2,112
+demand_intl,missingness_flag,not supplied,1742
+demand_intl,missingness_flag,not_reported,28
+demand_intl,methodology_change_flag,False,1764
+demand_intl,methodology_change_flag,True,6

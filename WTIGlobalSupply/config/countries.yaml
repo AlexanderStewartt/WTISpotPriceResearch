@@ -1,0 +1,7 @@
+# Stable ISO country identifiers; this is a research queue, not verified EIA coverage.
+verified_local_collection: [USA, CAN]
+international_validation_first: [USA, CAN]
+major_opec_plus_candidates: [SAU, RUS, IRQ, ARE, KWT, IRN, KAZ, DZA, OMN, NGA, LBY, VEN]
+other_producer_candidates: [BRA, CHN, NOR, MEX, AGO, AZE, COL, GBR, QAT, IDN]
+# Membership is time-dependent. These queue groups must not be used as historical
+# OPEC/OPEC+ aggregate membership definitions.

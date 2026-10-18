@@ -1,0 +1,114 @@
+purpose: Diagnostic extraction-geography assignment of every positive producer in
+  saved run, not OPEC membership and not automatic continent inference. EIA seven
+  published region IDs; exact numerical regional identities tested. Nonproducing/unmapped
+  entities remain reported, not assumed zero. No canonical values changed.
+members:
+  AFRC:
+  - AGO
+  - CIV
+  - CMR
+  - COD
+  - COG
+  - DZA
+  - EGY
+  - GAB
+  - GHA
+  - GNQ
+  - LBY
+  - MAR
+  - MRT
+  - NER
+  - NGA
+  - SDN
+  - SEN
+  - SSD
+  - TCD
+  - TUN
+  - ZAF
+  ASOC:
+  - AUS
+  - BGD
+  - BRN
+  - CHN
+  - IDN
+  - IND
+  - JPN
+  - MMR
+  - MNG
+  - MYS
+  - NZL
+  - PAK
+  - PHL
+  - PNG
+  - THA
+  - TLS
+  - TWN
+  - VNM
+  CSAM:
+  - ARG
+  - BLZ
+  - BOL
+  - BRA
+  - BRB
+  - CHL
+  - COL
+  - CUB
+  - ECU
+  - GTM
+  - GUY
+  - PER
+  - SUR
+  - TTO
+  - VEN
+  EURA:
+  - AZE
+  - BLR
+  - GEO
+  - KAZ
+  - KGZ
+  - RUS
+  - TJK
+  - TKM
+  - UKR
+  - UZB
+  EURO:
+  - ALB
+  - AUT
+  - BGR
+  - CZE
+  - DEU
+  - DNK
+  - ESP
+  - FRA
+  - GBR
+  - GRC
+  - HRV
+  - HUN
+  - ITA
+  - LTU
+  - NLD
+  - NOR
+  - POL
+  - ROU
+  - SCG
+  - SRB
+  - SVK
+  - SVN
+  - TUR
+  MIDE:
+  - ARE
+  - BHR
+  - IRN
+  - IRQ
+  - ISR
+  - JOR
+  - KWT
+  - OMN
+  - QAT
+  - SAU
+  - SYR
+  - YEM
+  NOAM:
+  - CAN
+  - MEX
+  - USA

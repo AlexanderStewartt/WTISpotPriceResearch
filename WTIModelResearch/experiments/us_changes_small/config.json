@@ -1,0 +1,203 @@
+{
+  "label": "Hindsight/oracle B; no tuning; all predefined models evaluated",
+  "start": "2000-01",
+  "end": "2026-06",
+  "validation_years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+  ],
+  "exploratory_years": [
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "variants": {
+    "raw": [
+      "us_crude_production_change_mbd",
+      "us_products_supplied_change_mbd",
+      "us_refinery_crude_change_mbd",
+      "us_commercial_crude_stock_change_mb",
+      "us_gasoline_stock_change_mb",
+      "us_distillate_stock_change_mb"
+    ],
+    "adjusted": [
+      "us_crude_production_change_mbd_seasonal_adjusted",
+      "us_products_supplied_change_mbd_seasonal_adjusted",
+      "us_refinery_crude_change_mbd_seasonal_adjusted",
+      "us_commercial_crude_stock_change_mb_seasonal_adjusted",
+      "us_gasoline_stock_change_mb_seasonal_adjusted",
+      "us_distillate_stock_change_mb_seasonal_adjusted"
+    ],
+    "both": [
+      "us_crude_production_change_mbd",
+      "us_products_supplied_change_mbd",
+      "us_refinery_crude_change_mbd",
+      "us_commercial_crude_stock_change_mb",
+      "us_gasoline_stock_change_mb",
+      "us_distillate_stock_change_mb",
+      "us_crude_production_change_mbd_seasonal_adjusted",
+      "us_products_supplied_change_mbd_seasonal_adjusted",
+      "us_refinery_crude_change_mbd_seasonal_adjusted",
+      "us_commercial_crude_stock_change_mb_seasonal_adjusted",
+      "us_gasoline_stock_change_mb_seasonal_adjusted",
+      "us_distillate_stock_change_mb_seasonal_adjusted"
+    ],
+    "raw_history": [
+      "us_crude_production_change_mbd",
+      "us_products_supplied_change_mbd",
+      "us_refinery_crude_change_mbd",
+      "us_commercial_crude_stock_change_mb",
+      "us_gasoline_stock_change_mb",
+      "us_distillate_stock_change_mb",
+      "price_lag1",
+      "price_change_lag1",
+      "price_change_lag2"
+    ],
+    "adjusted_history": [
+      "us_crude_production_change_mbd_seasonal_adjusted",
+      "us_products_supplied_change_mbd_seasonal_adjusted",
+      "us_refinery_crude_change_mbd_seasonal_adjusted",
+      "us_commercial_crude_stock_change_mb_seasonal_adjusted",
+      "us_gasoline_stock_change_mb_seasonal_adjusted",
+      "us_distillate_stock_change_mb_seasonal_adjusted",
+      "price_lag1",
+      "price_change_lag1",
+      "price_change_lag2"
+    ],
+    "both_history": [
+      "us_crude_production_change_mbd",
+      "us_products_supplied_change_mbd",
+      "us_refinery_crude_change_mbd",
+      "us_commercial_crude_stock_change_mb",
+      "us_gasoline_stock_change_mb",
+      "us_distillate_stock_change_mb",
+      "us_crude_production_change_mbd_seasonal_adjusted",
+      "us_products_supplied_change_mbd_seasonal_adjusted",
+      "us_refinery_crude_change_mbd_seasonal_adjusted",
+      "us_commercial_crude_stock_change_mb_seasonal_adjusted",
+      "us_gasoline_stock_change_mb_seasonal_adjusted",
+      "us_distillate_stock_change_mb_seasonal_adjusted",
+      "price_lag1",
+      "price_change_lag1",
+      "price_change_lag2"
+    ],
+    "price_only": [
+      "price_lag1",
+      "price_change_lag1",
+      "price_change_lag2"
+    ],
+    "original_core": [
+      "supply_USA",
+      "supply_USA_change",
+      "supply_CAN",
+      "supply_CAN_change",
+      "supply_SAU",
+      "supply_SAU_change",
+      "supply_RUS",
+      "supply_RUS_change",
+      "supply_IRQ",
+      "supply_ARE",
+      "supply_BRA",
+      "supply_NOR",
+      "demand_us_total_petroleum",
+      "demand_us_total_petroleum_yoy",
+      "demand_us_finished_motor_gasoline",
+      "demand_us_distillate_fuel_oil",
+      "demand_us_kerosene_type_jet_fuel",
+      "refinery_us_crude_inputs_refiner_blender",
+      "refinery_us_gross_inputs",
+      "refinery_us_utilization",
+      "refinery_us_operable_capacity",
+      "stocks_us_commercial",
+      "stocks_us_commercial_change",
+      "stocks_cushing",
+      "stocks_cushing_change",
+      "season_sin",
+      "season_cos",
+      "price_lag1",
+      "price_change_lag1",
+      "price_change_lag2"
+    ]
+  },
+  "raw_features": [
+    "us_crude_production_change_mbd",
+    "us_products_supplied_change_mbd",
+    "us_refinery_crude_change_mbd",
+    "us_commercial_crude_stock_change_mb",
+    "us_gasoline_stock_change_mb",
+    "us_distillate_stock_change_mb"
+  ],
+  "adjusted_features": [
+    "us_crude_production_change_mbd_seasonal_adjusted",
+    "us_products_supplied_change_mbd_seasonal_adjusted",
+    "us_refinery_crude_change_mbd_seasonal_adjusted",
+    "us_commercial_crude_stock_change_mb_seasonal_adjusted",
+    "us_gasoline_stock_change_mb_seasonal_adjusted",
+    "us_distillate_stock_change_mb_seasonal_adjusted"
+  ],
+  "price_history": [
+    "price_lag1",
+    "price_change_lag1",
+    "price_change_lag2"
+  ],
+  "price_history_definitions": [
+    "price(t-1)",
+    "price(t-1)-price(t-2)",
+    "price(t-2)-price(t-3)"
+  ],
+  "target": "official monthly WTI(t)-official monthly WTI(t-1)",
+  "reconstruction": "previous actual monthly WTI+predicted dollar change",
+  "seed": 1729,
+  "xgb_common": {
+    "learning_rate": 0.03,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0,
+    "objective": "reg:squarederror",
+    "tree_method": "hist",
+    "n_jobs": 2
+  },
+  "coverage_min": 0.65,
+  "minimum_numeric_train_months": 96,
+  "frozen_parameters": {
+    "core": {
+      "xgb": {
+        "max_depth": 3,
+        "n_estimators": 180,
+        "min_child_weight": 24,
+        "reg_lambda": 30,
+        "reg_alpha": 2
+      },
+      "ridge": {
+        "alpha": 100
+      }
+    },
+    "price_only": {
+      "xgb": {
+        "max_depth": 2,
+        "n_estimators": 180,
+        "min_child_weight": 12,
+        "reg_lambda": 20,
+        "reg_alpha": 1
+      },
+      "ridge": {
+        "alpha": 100
+      }
+    }
+  },
+  "primary_anchor_is_model_predictor": false,
+  "seasonal_lookback_years": 5,
+  "seasonal_minimum": 3,
+  "neutral_tolerance": 0.01,
+  "large_move_threshold": 5,
+  "signed_error": "actual minus predicted",
+  "paired_difference": "model error minus comparator error; negative improves",
+  "selection": "One lowest validation-MAE compact configuration per family among six predefined configurations; deterministic order breaks ties; used only for charts, every result retained",
+  "final_pristine": false,
+  "hyperparameter_tuning": false
+}

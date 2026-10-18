@@ -1,0 +1,178 @@
+[
+  {
+    "feature": "us_crude_production_change_mbd",
+    "source_series": "INTL.57-1-USA-TBPD.M",
+    "unit": "million barrels/day",
+    "formula": "level(t)-level(t-1)",
+    "methodology_boundaries": [],
+    "seasonal_rule": "",
+    "source_context_start": "2000-01",
+    "first_numeric": "2000-02",
+    "last_numeric": "2026-06",
+    "initial_train_numeric": 191,
+    "validation_numeric": 84,
+    "exploratory_numeric": 42
+  },
+  {
+    "feature": "us_crude_production_change_mbd_seasonal_adjusted",
+    "source_series": "INTL.57-1-USA-TBPD.M",
+    "unit": "million barrels/day",
+    "formula": "raw_change(t)-mean(raw_change(t-12*k),k=1..5)",
+    "methodology_boundaries": [],
+    "seasonal_rule": "Previous5 same-calendar-month changes; at least3 compatible numeric values; never target/current/future",
+    "source_context_start": "2000-01",
+    "first_numeric": "2003-02",
+    "last_numeric": "2026-06",
+    "initial_train_numeric": 155,
+    "validation_numeric": 84,
+    "exploratory_numeric": 42
+  },
+  {
+    "feature": "us_products_supplied_change_mbd",
+    "source_series": "MTTUPUS2",
+    "unit": "million barrels/day",
+    "formula": "level(t)-level(t-1)",
+    "methodology_boundaries": [
+      "2021-01"
+    ],
+    "seasonal_rule": "",
+    "source_context_start": "1963-01",
+    "first_numeric": "2000-01",
+    "last_numeric": "2026-06",
+    "initial_train_numeric": 192,
+    "validation_numeric": 83,
+    "exploratory_numeric": 42
+  },
+  {
+    "feature": "us_products_supplied_change_mbd_seasonal_adjusted",
+    "source_series": "MTTUPUS2",
+    "unit": "million barrels/day",
+    "formula": "raw_change(t)-mean(raw_change(t-12*k),k=1..5)",
+    "methodology_boundaries": [
+      "2021-01"
+    ],
+    "seasonal_rule": "Previous5 same-calendar-month changes; at least3 compatible numeric values; never target/current/future",
+    "source_context_start": "1963-01",
+    "first_numeric": "2000-01",
+    "last_numeric": "2026-06",
+    "initial_train_numeric": 192,
+    "validation_numeric": 60,
+    "exploratory_numeric": 29
+  },
+  {
+    "feature": "us_refinery_crude_change_mbd",
+    "source_series": "PET.MCRRIUS2.M",
+    "unit": "million barrels/day",
+    "formula": "level(t)-level(t-1)",
+    "methodology_boundaries": [],
+    "seasonal_rule": "",
+    "source_context_start": "1961-01",
+    "first_numeric": "2000-01",
+    "last_numeric": "2026-06",
+    "initial_train_numeric": 192,
+    "validation_numeric": 84,
+    "exploratory_numeric": 42
+  },
+  {
+    "feature": "us_refinery_crude_change_mbd_seasonal_adjusted",
+    "source_series": "PET.MCRRIUS2.M",
+    "unit": "million barrels/day",
+    "formula": "raw_change(t)-mean(raw_change(t-12*k),k=1..5)",
+    "methodology_boundaries": [],
+    "seasonal_rule": "Previous5 same-calendar-month changes; at least3 compatible numeric values; never target/current/future",
+    "source_context_start": "1961-01",
+    "first_numeric": "2000-01",
+    "last_numeric": "2026-06",
+    "initial_train_numeric": 192,
+    "validation_numeric": 84,
+    "exploratory_numeric": 42
+  },
+  {
+    "feature": "us_commercial_crude_stock_change_mb",
+    "source_series": "MCESTUS1 from2005; WCESTUS1 latest-in-month weekly before2005",
+    "unit": "million barrels",
+    "formula": "level(t)-level(t-1)",
+    "methodology_boundaries": [
+      "2005-01"
+    ],
+    "seasonal_rule": "",
+    "source_context_start": "1945-01",
+    "first_numeric": "2000-01",
+    "last_numeric": "2026-06",
+    "initial_train_numeric": 191,
+    "validation_numeric": 84,
+    "exploratory_numeric": 42
+  },
+  {
+    "feature": "us_commercial_crude_stock_change_mb_seasonal_adjusted",
+    "source_series": "MCESTUS1 from2005; WCESTUS1 latest-in-month weekly before2005",
+    "unit": "million barrels",
+    "formula": "raw_change(t)-mean(raw_change(t-12*k),k=1..5)",
+    "methodology_boundaries": [
+      "2005-01"
+    ],
+    "seasonal_rule": "Previous5 same-calendar-month changes; at least3 compatible numeric values; never target/current/future",
+    "source_context_start": "1945-01",
+    "first_numeric": "2000-01",
+    "last_numeric": "2026-06",
+    "initial_train_numeric": 155,
+    "validation_numeric": 84,
+    "exploratory_numeric": 42
+  },
+  {
+    "feature": "us_gasoline_stock_change_mb",
+    "source_series": "MGTSTUS1",
+    "unit": "million barrels",
+    "formula": "level(t)-level(t-1)",
+    "methodology_boundaries": [],
+    "seasonal_rule": "",
+    "source_context_start": "1945-01",
+    "first_numeric": "2000-01",
+    "last_numeric": "2026-06",
+    "initial_train_numeric": 192,
+    "validation_numeric": 84,
+    "exploratory_numeric": 42
+  },
+  {
+    "feature": "us_gasoline_stock_change_mb_seasonal_adjusted",
+    "source_series": "MGTSTUS1",
+    "unit": "million barrels",
+    "formula": "raw_change(t)-mean(raw_change(t-12*k),k=1..5)",
+    "methodology_boundaries": [],
+    "seasonal_rule": "Previous5 same-calendar-month changes; at least3 compatible numeric values; never target/current/future",
+    "source_context_start": "1945-01",
+    "first_numeric": "2000-01",
+    "last_numeric": "2026-06",
+    "initial_train_numeric": 192,
+    "validation_numeric": 84,
+    "exploratory_numeric": 42
+  },
+  {
+    "feature": "us_distillate_stock_change_mb",
+    "source_series": "MDISTUS1",
+    "unit": "million barrels",
+    "formula": "level(t)-level(t-1)",
+    "methodology_boundaries": [],
+    "seasonal_rule": "",
+    "source_context_start": "1945-01",
+    "first_numeric": "2000-01",
+    "last_numeric": "2026-06",
+    "initial_train_numeric": 192,
+    "validation_numeric": 84,
+    "exploratory_numeric": 42
+  },
+  {
+    "feature": "us_distillate_stock_change_mb_seasonal_adjusted",
+    "source_series": "MDISTUS1",
+    "unit": "million barrels",
+    "formula": "raw_change(t)-mean(raw_change(t-12*k),k=1..5)",
+    "methodology_boundaries": [],
+    "seasonal_rule": "Previous5 same-calendar-month changes; at least3 compatible numeric values; never target/current/future",
+    "source_context_start": "1945-01",
+    "first_numeric": "2000-01",
+    "last_numeric": "2026-06",
+    "initial_train_numeric": 192,
+    "validation_numeric": 84,
+    "exploratory_numeric": 42
+  }
+]

@@ -1,0 +1,61 @@
+source,series_id,geography_id,geography_name,measurement,frequency,original_unit,rows,valid,start,end,valid_fraction,expected_periods,missing_periods,calendar_completeness,first_valid_period,last_valid_period,valid_span_expected,valid_span_completeness,full_history_candidate,initial_candidate
+jodi,GASDIES.TOTDEMO.KBD,CA,Canada,gas_diesel_oil,M,KBD,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,GASDIES.TOTDEMO.KBD,CN,China,gas_diesel_oil,M,KBD,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,GASDIES.TOTDEMO.KBD,DE,Germany,gas_diesel_oil,M,KBD,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,GASDIES.TOTDEMO.KBD,IN,India,gas_diesel_oil,M,KBD,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,GASDIES.TOTDEMO.KBD,JP,Japan,gas_diesel_oil,M,KBD,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,GASDIES.TOTDEMO.KBD,US,United States,gas_diesel_oil,M,KBD,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,GASDIES.TOTDEMO.KTONS,CA,Canada,gas_diesel_oil,M,KTONS,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,GASDIES.TOTDEMO.KTONS,CN,China,gas_diesel_oil,M,KTONS,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,GASDIES.TOTDEMO.KTONS,DE,Germany,gas_diesel_oil,M,KTONS,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,GASDIES.TOTDEMO.KTONS,IN,India,gas_diesel_oil,M,KTONS,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,GASDIES.TOTDEMO.KTONS,JP,Japan,gas_diesel_oil,M,KTONS,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,GASDIES.TOTDEMO.KTONS,US,United States,gas_diesel_oil,M,KTONS,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,GASOLINE.TOTDEMO.KBD,CA,Canada,motor_and_aviation_gasoline,M,KBD,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,GASOLINE.TOTDEMO.KBD,CN,China,motor_and_aviation_gasoline,M,KBD,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,GASOLINE.TOTDEMO.KBD,DE,Germany,motor_and_aviation_gasoline,M,KBD,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,GASOLINE.TOTDEMO.KBD,IN,India,motor_and_aviation_gasoline,M,KBD,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,GASOLINE.TOTDEMO.KBD,JP,Japan,motor_and_aviation_gasoline,M,KBD,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,GASOLINE.TOTDEMO.KBD,US,United States,motor_and_aviation_gasoline,M,KBD,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,GASOLINE.TOTDEMO.KTONS,CA,Canada,motor_and_aviation_gasoline,M,KTONS,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,GASOLINE.TOTDEMO.KTONS,CN,China,motor_and_aviation_gasoline,M,KTONS,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,GASOLINE.TOTDEMO.KTONS,DE,Germany,motor_and_aviation_gasoline,M,KTONS,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,GASOLINE.TOTDEMO.KTONS,IN,India,motor_and_aviation_gasoline,M,KTONS,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,GASOLINE.TOTDEMO.KTONS,JP,Japan,motor_and_aviation_gasoline,M,KTONS,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,GASOLINE.TOTDEMO.KTONS,US,United States,motor_and_aviation_gasoline,M,KTONS,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,JETKERO.TOTDEMO.KBD,CA,Canada,kerosene_type_jet_fuel,M,KBD,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,JETKERO.TOTDEMO.KBD,CN,China,kerosene_type_jet_fuel,M,KBD,12,0,2025-01,2025-12,0.0,12,0,0.0,,,0,,False,False
+jodi,JETKERO.TOTDEMO.KBD,DE,Germany,kerosene_type_jet_fuel,M,KBD,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,JETKERO.TOTDEMO.KBD,IN,India,kerosene_type_jet_fuel,M,KBD,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,JETKERO.TOTDEMO.KBD,JP,Japan,kerosene_type_jet_fuel,M,KBD,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,JETKERO.TOTDEMO.KBD,US,United States,kerosene_type_jet_fuel,M,KBD,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,JETKERO.TOTDEMO.KTONS,CA,Canada,kerosene_type_jet_fuel,M,KTONS,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,JETKERO.TOTDEMO.KTONS,CN,China,kerosene_type_jet_fuel,M,KTONS,12,0,2025-01,2025-12,0.0,12,0,0.0,,,0,,False,False
+jodi,JETKERO.TOTDEMO.KTONS,DE,Germany,kerosene_type_jet_fuel,M,KTONS,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,JETKERO.TOTDEMO.KTONS,IN,India,kerosene_type_jet_fuel,M,KTONS,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,JETKERO.TOTDEMO.KTONS,JP,Japan,kerosene_type_jet_fuel,M,KTONS,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,JETKERO.TOTDEMO.KTONS,US,United States,kerosene_type_jet_fuel,M,KTONS,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,KEROSENE.TOTDEMO.KBD,CA,Canada,total_kerosenes,M,KBD,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,KEROSENE.TOTDEMO.KBD,CN,China,total_kerosenes,M,KBD,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,KEROSENE.TOTDEMO.KBD,DE,Germany,total_kerosenes,M,KBD,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,KEROSENE.TOTDEMO.KBD,IN,India,total_kerosenes,M,KBD,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,KEROSENE.TOTDEMO.KBD,JP,Japan,total_kerosenes,M,KBD,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,KEROSENE.TOTDEMO.KBD,US,United States,total_kerosenes,M,KBD,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,KEROSENE.TOTDEMO.KTONS,CA,Canada,total_kerosenes,M,KTONS,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,KEROSENE.TOTDEMO.KTONS,CN,China,total_kerosenes,M,KTONS,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,KEROSENE.TOTDEMO.KTONS,DE,Germany,total_kerosenes,M,KTONS,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,KEROSENE.TOTDEMO.KTONS,IN,India,total_kerosenes,M,KTONS,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,KEROSENE.TOTDEMO.KTONS,JP,Japan,total_kerosenes,M,KTONS,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,KEROSENE.TOTDEMO.KTONS,US,United States,total_kerosenes,M,KTONS,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,TOTPRODS.TOTDEMO.KBD,CA,Canada,total_oil_products_including_direct_use,M,KBD,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,TOTPRODS.TOTDEMO.KBD,CN,China,total_oil_products_including_direct_use,M,KBD,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,TOTPRODS.TOTDEMO.KBD,DE,Germany,total_oil_products_including_direct_use,M,KBD,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,TOTPRODS.TOTDEMO.KBD,IN,India,total_oil_products_including_direct_use,M,KBD,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,TOTPRODS.TOTDEMO.KBD,JP,Japan,total_oil_products_including_direct_use,M,KBD,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,TOTPRODS.TOTDEMO.KBD,US,United States,total_oil_products_including_direct_use,M,KBD,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,TOTPRODS.TOTDEMO.KTONS,CA,Canada,total_oil_products_including_direct_use,M,KTONS,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,TOTPRODS.TOTDEMO.KTONS,CN,China,total_oil_products_including_direct_use,M,KTONS,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,TOTPRODS.TOTDEMO.KTONS,DE,Germany,total_oil_products_including_direct_use,M,KTONS,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,TOTPRODS.TOTDEMO.KTONS,IN,India,total_oil_products_including_direct_use,M,KTONS,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,TOTPRODS.TOTDEMO.KTONS,JP,Japan,total_oil_products_including_direct_use,M,KTONS,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False
+jodi,TOTPRODS.TOTDEMO.KTONS,US,United States,total_oil_products_including_direct_use,M,KTONS,12,12,2025-01,2025-12,1.0,12,0,1.0,2025-01,2025-12,12,1.0,False,False

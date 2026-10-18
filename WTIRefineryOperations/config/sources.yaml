@@ -1,0 +1,992 @@
+source: EIA
+series:
+- geographic_id: US
+  geographic_name: U.S.
+  geographic_level: national
+  measurement: crude_inputs
+  definition: Refiner net input of crude oil; includes crude fed to distillation and
+    other refinery processing units; excludes other feedstocks.
+  frequency: weekly
+  series_id: PET.WCRRIUS2.W
+  sourcekey: WCRRIUS2
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/WCRRIUS2w.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_wiup_dcu_nus_w.htm
+  metadata_raw: data/raw/20261010T184525_4351612cd12f.html
+  metadata_sha256: 0ee819bf92494628e0156e0e27625aa2222ab10d5659bd9bb2b20f1e20a47142
+  capacity_basis: ''
+  vintage_class: latest_history
+- geographic_id: US
+  geographic_name: U.S.
+  geographic_level: national
+  measurement: gross_inputs
+  definition: Gross input to atmospheric crude oil distillation units, including crude
+    and other eligible liquid feedstocks.
+  frequency: weekly
+  series_id: PET.WGIRIUS2.W
+  sourcekey: WGIRIUS2
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/WGIRIUS2w.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_wiup_dcu_nus_w.htm
+  metadata_raw: data/raw/20261010T184525_4351612cd12f.html
+  metadata_sha256: 0ee819bf92494628e0156e0e27625aa2222ab10d5659bd9bb2b20f1e20a47142
+  capacity_basis: ''
+  vintage_class: latest_history
+- geographic_id: US
+  geographic_name: U.S.
+  geographic_level: national
+  measurement: operable_capacity
+  definition: Operating plus qualifying idle atmospheric crude oil distillation capacity,
+    calendar-day basis.
+  frequency: weekly
+  series_id: PET.WOCLEUS2.W
+  sourcekey: WOCLEUS2
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/WOCLEUS2w.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_wiup_dcu_nus_w.htm
+  metadata_raw: data/raw/20261010T184525_4351612cd12f.html
+  metadata_sha256: 0ee819bf92494628e0156e0e27625aa2222ab10d5659bd9bb2b20f1e20a47142
+  capacity_basis: calendar_day
+  vintage_class: latest_history
+- geographic_id: US
+  geographic_name: U.S.
+  geographic_level: national
+  measurement: utilization
+  definition: Published gross atmospheric distillation input divided by applicable
+    operable calendar-day capacity, in percent.
+  frequency: weekly
+  series_id: PET.WPULEUS3.W
+  sourcekey: WPULEUS3
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/WPULEUS3w.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_wiup_dcu_nus_w.htm
+  metadata_raw: data/raw/20261010T184525_4351612cd12f.html
+  metadata_sha256: 0ee819bf92494628e0156e0e27625aa2222ab10d5659bd9bb2b20f1e20a47142
+  capacity_basis: ''
+  vintage_class: latest_history
+- geographic_id: US
+  geographic_name: U.S.
+  geographic_level: national
+  measurement: gross_inputs
+  definition: Gross input to atmospheric crude oil distillation units, including crude
+    and other eligible liquid feedstocks.
+  frequency: monthly
+  series_id: PET.MGIRIUS2.M
+  sourcekey: MGIRIUS2
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/MGIRIUS2m.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_unc_dcu_nus_m.htm
+  metadata_raw: data/raw/20261010T184525_a540beb3c357.html
+  metadata_sha256: 48772993a5337c26a9dad98c11bc15d26918e99129d88e112d246981d73e1366
+  capacity_basis: ''
+  vintage_class: latest_history
+- geographic_id: US
+  geographic_name: U.S.
+  geographic_level: national
+  measurement: operable_capacity
+  definition: Operating plus qualifying idle atmospheric crude oil distillation capacity,
+    calendar-day basis.
+  frequency: monthly
+  series_id: PET.MOCLEUS2.M
+  sourcekey: MOCLEUS2
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/MOCLEUS2m.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_unc_dcu_nus_m.htm
+  metadata_raw: data/raw/20261010T184525_a540beb3c357.html
+  metadata_sha256: 48772993a5337c26a9dad98c11bc15d26918e99129d88e112d246981d73e1366
+  capacity_basis: calendar_day
+  vintage_class: latest_history
+- geographic_id: US
+  geographic_name: U.S.
+  geographic_level: national
+  measurement: utilization
+  definition: Published gross atmospheric distillation input divided by applicable
+    operable calendar-day capacity, in percent.
+  frequency: monthly
+  series_id: PET.MOPUEUS2.M
+  sourcekey: MOPUEUS2
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/MOPUEUS2m.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_unc_dcu_nus_m.htm
+  metadata_raw: data/raw/20261010T184525_a540beb3c357.html
+  metadata_sha256: 48772993a5337c26a9dad98c11bc15d26918e99129d88e112d246981d73e1366
+  capacity_basis: ''
+  vintage_class: latest_history
+- geographic_id: US
+  geographic_name: U.S.
+  geographic_level: national
+  measurement: crude_inputs
+  definition: Refiner net input of crude oil; includes crude fed to distillation and
+    other refinery processing units; excludes other feedstocks.
+  frequency: monthly
+  series_id: PET.MCRRO_NUS_1.M
+  sourcekey: MCRRO_NUS_1
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/MCRRO_NUS_1m.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_inpt2_dc_nus_mbbl_m.htm
+  metadata_raw: data/raw/20261010T184618_83f042bfabb6.html
+  metadata_sha256: 4cb19de9efb3c946459c9d969d59f6150c7b78abe7e715af9e35ea6877d85f21
+  capacity_basis: ''
+  vintage_class: latest_history
+- geographic_id: US
+  geographic_name: U.S.
+  geographic_level: national
+  measurement: crude_inputs_refiner_blender
+  definition: Refinery and blender net input of crude oil; separate reporting population
+    from refiner-only inputs.
+  frequency: monthly
+  series_id: PET.MCRRIUS2.M
+  sourcekey: MCRRIUS2
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/MCRRIUS2m.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_inpt_dc_nus_mbblpd_m.htm
+  metadata_raw: data/raw/20261010T184810_ec330e8bc23b.html
+  metadata_sha256: 2f66acba74d62e15282bd3d4dff18d828611b54c05358862702a676f28f3c684
+  capacity_basis: ''
+  vintage_class: latest_history
+- geographic_id: US
+  geographic_name: U.S.
+  geographic_level: national
+  measurement: operable_capacity
+  definition: Operating plus qualifying idle atmospheric crude oil distillation capacity,
+    calendar-day basis.
+  frequency: annual
+  series_id: PET.8_NA_8D0_NUS_4.A
+  sourcekey: 8_NA_8D0_NUS_4
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/8_NA_8D0_NUS_4a.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_cap1_dcu_nus_a.htm
+  metadata_raw: data/raw/20261010T184526_bed49abbb348.html
+  metadata_sha256: 3bd8bbe54373cf1c7c9d408fcc34308a1162b2f68534b2980131f92ac536def5
+  capacity_basis: calendar_day
+  vintage_class: latest_history
+- geographic_id: US
+  geographic_name: U.S.
+  geographic_level: national
+  measurement: operable_capacity_stream
+  definition: Operating plus qualifying idle atmospheric crude oil distillation capacity,
+    stream-day basis.
+  frequency: annual
+  series_id: PET.8_NA_8D0_NUS_5.A
+  sourcekey: 8_NA_8D0_NUS_5
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/8_NA_8D0_NUS_5a.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_cap1_dcu_nus_a.htm
+  metadata_raw: data/raw/20261010T184526_bed49abbb348.html
+  metadata_sha256: 3bd8bbe54373cf1c7c9d408fcc34308a1162b2f68534b2980131f92ac536def5
+  capacity_basis: stream_day
+  vintage_class: latest_history
+- geographic_id: PADD1
+  geographic_name: East Coast
+  geographic_level: PADD
+  measurement: crude_inputs
+  definition: Refiner net input of crude oil; includes crude fed to distillation and
+    other refinery processing units; excludes other feedstocks.
+  frequency: weekly
+  series_id: PET.WCRRIP12.W
+  sourcekey: WCRRIP12
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/WCRRIP12w.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_wiup_dcu_r10_w.htm
+  metadata_raw: data/raw/20261010T184526_f68c292118e9.html
+  metadata_sha256: f9b9e2a5c41055b1ac8f959333e1fc9ef857e20f592fe99f6597f0011fded366
+  capacity_basis: ''
+  vintage_class: latest_history
+- geographic_id: PADD1
+  geographic_name: East Coast
+  geographic_level: PADD
+  measurement: gross_inputs
+  definition: Gross input to atmospheric crude oil distillation units, including crude
+    and other eligible liquid feedstocks.
+  frequency: weekly
+  series_id: PET.WGIRIP12.W
+  sourcekey: WGIRIP12
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/WGIRIP12w.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_wiup_dcu_r10_w.htm
+  metadata_raw: data/raw/20261010T184526_f68c292118e9.html
+  metadata_sha256: f9b9e2a5c41055b1ac8f959333e1fc9ef857e20f592fe99f6597f0011fded366
+  capacity_basis: ''
+  vintage_class: latest_history
+- geographic_id: PADD1
+  geographic_name: East Coast
+  geographic_level: PADD
+  measurement: operable_capacity
+  definition: Operating plus qualifying idle atmospheric crude oil distillation capacity,
+    calendar-day basis.
+  frequency: weekly
+  series_id: PET.W_NA_YRL_R10_MBBLD.W
+  sourcekey: W_NA_YRL_R10_MBBLD
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/W_NA_YRL_R10_MBBLDw.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_wiup_dcu_r10_w.htm
+  metadata_raw: data/raw/20261010T184526_f68c292118e9.html
+  metadata_sha256: f9b9e2a5c41055b1ac8f959333e1fc9ef857e20f592fe99f6597f0011fded366
+  capacity_basis: calendar_day
+  vintage_class: latest_history
+- geographic_id: PADD1
+  geographic_name: East Coast
+  geographic_level: PADD
+  measurement: utilization
+  definition: Published gross atmospheric distillation input divided by applicable
+    operable calendar-day capacity, in percent.
+  frequency: weekly
+  series_id: PET.W_NA_YUP_R10_PER.W
+  sourcekey: W_NA_YUP_R10_PER
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/W_NA_YUP_R10_PERw.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_wiup_dcu_r10_w.htm
+  metadata_raw: data/raw/20261010T184526_f68c292118e9.html
+  metadata_sha256: f9b9e2a5c41055b1ac8f959333e1fc9ef857e20f592fe99f6597f0011fded366
+  capacity_basis: ''
+  vintage_class: latest_history
+- geographic_id: PADD1
+  geographic_name: East Coast
+  geographic_level: PADD
+  measurement: gross_inputs
+  definition: Gross input to atmospheric crude oil distillation units, including crude
+    and other eligible liquid feedstocks.
+  frequency: monthly
+  series_id: PET.MGIRIP12.M
+  sourcekey: MGIRIP12
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/MGIRIP12m.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_unc_dcu_r10_m.htm
+  metadata_raw: data/raw/20261010T184527_b1823cf6718f.html
+  metadata_sha256: 19e5c011ce18e93db0398dcc9c52b1d1cb844c642e80d35406630fe5b74ccf8a
+  capacity_basis: ''
+  vintage_class: latest_history
+- geographic_id: PADD1
+  geographic_name: East Coast
+  geographic_level: PADD
+  measurement: operable_capacity
+  definition: Operating plus qualifying idle atmospheric crude oil distillation capacity,
+    calendar-day basis.
+  frequency: monthly
+  series_id: PET.MOCLEP12.M
+  sourcekey: MOCLEP12
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/MOCLEP12m.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_unc_dcu_r10_m.htm
+  metadata_raw: data/raw/20261010T184527_b1823cf6718f.html
+  metadata_sha256: 19e5c011ce18e93db0398dcc9c52b1d1cb844c642e80d35406630fe5b74ccf8a
+  capacity_basis: calendar_day
+  vintage_class: latest_history
+- geographic_id: PADD1
+  geographic_name: East Coast
+  geographic_level: PADD
+  measurement: utilization
+  definition: Published gross atmospheric distillation input divided by applicable
+    operable calendar-day capacity, in percent.
+  frequency: monthly
+  series_id: PET.MOPUEP12.M
+  sourcekey: MOPUEP12
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/MOPUEP12m.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_unc_dcu_r10_m.htm
+  metadata_raw: data/raw/20261010T184527_b1823cf6718f.html
+  metadata_sha256: 19e5c011ce18e93db0398dcc9c52b1d1cb844c642e80d35406630fe5b74ccf8a
+  capacity_basis: ''
+  vintage_class: latest_history
+- geographic_id: PADD1
+  geographic_name: East Coast
+  geographic_level: PADD
+  measurement: crude_inputs
+  definition: Refiner net input of crude oil; includes crude fed to distillation and
+    other refinery processing units; excludes other feedstocks.
+  frequency: monthly
+  series_id: PET.MCRRO_R10_1.M
+  sourcekey: MCRRO_R10_1
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/MCRRO_R10_1m.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_inpt2_dc_r10_mbbl_m.htm
+  metadata_raw: data/raw/20261010T184618_a367e3780d0b.html
+  metadata_sha256: a1b8805afb69dcdcab51edfaa240cf66ca786db7128f3a9395d30956ffe524b5
+  capacity_basis: ''
+  vintage_class: latest_history
+- geographic_id: PADD1
+  geographic_name: East Coast
+  geographic_level: PADD
+  measurement: crude_inputs_refiner_blender
+  definition: Refinery and blender net input of crude oil; separate reporting population
+    from refiner-only inputs.
+  frequency: monthly
+  series_id: PET.MCRRIP12.M
+  sourcekey: MCRRIP12
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/MCRRIP12m.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_inpt_dc_r10_mbblpd_m.htm
+  metadata_raw: data/raw/20261010T184811_b4f942833214.html
+  metadata_sha256: a1a5539e56ca01abbb04da361ff5fb11c554cc05e60919a1f382490c527ae120
+  capacity_basis: ''
+  vintage_class: latest_history
+- geographic_id: PADD1
+  geographic_name: East Coast
+  geographic_level: PADD
+  measurement: operable_capacity
+  definition: Operating plus qualifying idle atmospheric crude oil distillation capacity,
+    calendar-day basis.
+  frequency: annual
+  series_id: PET.8_NA_8D0_R10_4.A
+  sourcekey: 8_NA_8D0_R10_4
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/8_NA_8D0_R10_4a.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_cap1_dcu_r10_a.htm
+  metadata_raw: data/raw/20261010T184527_9c97bde606cc.html
+  metadata_sha256: a486ec953b2d987dfb69b34d5964a162e94ce2d2b835cb7cf454697706fb6215
+  capacity_basis: calendar_day
+  vintage_class: latest_history
+- geographic_id: PADD1
+  geographic_name: East Coast
+  geographic_level: PADD
+  measurement: operable_capacity_stream
+  definition: Operating plus qualifying idle atmospheric crude oil distillation capacity,
+    stream-day basis.
+  frequency: annual
+  series_id: PET.8_NA_8D0_R10_5.A
+  sourcekey: 8_NA_8D0_R10_5
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/8_NA_8D0_R10_5a.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_cap1_dcu_r10_a.htm
+  metadata_raw: data/raw/20261010T184527_9c97bde606cc.html
+  metadata_sha256: a486ec953b2d987dfb69b34d5964a162e94ce2d2b835cb7cf454697706fb6215
+  capacity_basis: stream_day
+  vintage_class: latest_history
+- geographic_id: PADD2
+  geographic_name: Midwest
+  geographic_level: PADD
+  measurement: crude_inputs
+  definition: Refiner net input of crude oil; includes crude fed to distillation and
+    other refinery processing units; excludes other feedstocks.
+  frequency: weekly
+  series_id: PET.WCRRIP22.W
+  sourcekey: WCRRIP22
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/WCRRIP22w.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_wiup_dcu_r20_w.htm
+  metadata_raw: data/raw/20261010T184528_0d5e3ef73c5f.html
+  metadata_sha256: 70a73945dd2d818f42ea5cefc1064ff680bf658bd4b4acbf19599690b1594996
+  capacity_basis: ''
+  vintage_class: latest_history
+- geographic_id: PADD2
+  geographic_name: Midwest
+  geographic_level: PADD
+  measurement: gross_inputs
+  definition: Gross input to atmospheric crude oil distillation units, including crude
+    and other eligible liquid feedstocks.
+  frequency: weekly
+  series_id: PET.WGIRIP22.W
+  sourcekey: WGIRIP22
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/WGIRIP22w.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_wiup_dcu_r20_w.htm
+  metadata_raw: data/raw/20261010T184528_0d5e3ef73c5f.html
+  metadata_sha256: 70a73945dd2d818f42ea5cefc1064ff680bf658bd4b4acbf19599690b1594996
+  capacity_basis: ''
+  vintage_class: latest_history
+- geographic_id: PADD2
+  geographic_name: Midwest
+  geographic_level: PADD
+  measurement: operable_capacity
+  definition: Operating plus qualifying idle atmospheric crude oil distillation capacity,
+    calendar-day basis.
+  frequency: weekly
+  series_id: PET.W_NA_YRL_R20_MBBLD.W
+  sourcekey: W_NA_YRL_R20_MBBLD
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/W_NA_YRL_R20_MBBLDw.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_wiup_dcu_r20_w.htm
+  metadata_raw: data/raw/20261010T184528_0d5e3ef73c5f.html
+  metadata_sha256: 70a73945dd2d818f42ea5cefc1064ff680bf658bd4b4acbf19599690b1594996
+  capacity_basis: calendar_day
+  vintage_class: latest_history
+- geographic_id: PADD2
+  geographic_name: Midwest
+  geographic_level: PADD
+  measurement: utilization
+  definition: Published gross atmospheric distillation input divided by applicable
+    operable calendar-day capacity, in percent.
+  frequency: weekly
+  series_id: PET.W_NA_YUP_R20_PER.W
+  sourcekey: W_NA_YUP_R20_PER
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/W_NA_YUP_R20_PERw.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_wiup_dcu_r20_w.htm
+  metadata_raw: data/raw/20261010T184528_0d5e3ef73c5f.html
+  metadata_sha256: 70a73945dd2d818f42ea5cefc1064ff680bf658bd4b4acbf19599690b1594996
+  capacity_basis: ''
+  vintage_class: latest_history
+- geographic_id: PADD2
+  geographic_name: Midwest
+  geographic_level: PADD
+  measurement: gross_inputs
+  definition: Gross input to atmospheric crude oil distillation units, including crude
+    and other eligible liquid feedstocks.
+  frequency: monthly
+  series_id: PET.MGIRIP22.M
+  sourcekey: MGIRIP22
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/MGIRIP22m.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_unc_dcu_r20_m.htm
+  metadata_raw: data/raw/20261010T184529_6869a35782f0.html
+  metadata_sha256: 026a64e70a3d238f5643e4bcbcd0f9f5812950f3baf96bf839edb0433dcaf799
+  capacity_basis: ''
+  vintage_class: latest_history
+- geographic_id: PADD2
+  geographic_name: Midwest
+  geographic_level: PADD
+  measurement: operable_capacity
+  definition: Operating plus qualifying idle atmospheric crude oil distillation capacity,
+    calendar-day basis.
+  frequency: monthly
+  series_id: PET.MOCLEP22.M
+  sourcekey: MOCLEP22
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/MOCLEP22m.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_unc_dcu_r20_m.htm
+  metadata_raw: data/raw/20261010T184529_6869a35782f0.html
+  metadata_sha256: 026a64e70a3d238f5643e4bcbcd0f9f5812950f3baf96bf839edb0433dcaf799
+  capacity_basis: calendar_day
+  vintage_class: latest_history
+- geographic_id: PADD2
+  geographic_name: Midwest
+  geographic_level: PADD
+  measurement: utilization
+  definition: Published gross atmospheric distillation input divided by applicable
+    operable calendar-day capacity, in percent.
+  frequency: monthly
+  series_id: PET.MOPUEP22.M
+  sourcekey: MOPUEP22
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/MOPUEP22m.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_unc_dcu_r20_m.htm
+  metadata_raw: data/raw/20261010T184529_6869a35782f0.html
+  metadata_sha256: 026a64e70a3d238f5643e4bcbcd0f9f5812950f3baf96bf839edb0433dcaf799
+  capacity_basis: ''
+  vintage_class: latest_history
+- geographic_id: PADD2
+  geographic_name: Midwest
+  geographic_level: PADD
+  measurement: crude_inputs
+  definition: Refiner net input of crude oil; includes crude fed to distillation and
+    other refinery processing units; excludes other feedstocks.
+  frequency: monthly
+  series_id: PET.MCRRO_R20_1.M
+  sourcekey: MCRRO_R20_1
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/MCRRO_R20_1m.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_inpt2_dc_r20_mbbl_m.htm
+  metadata_raw: data/raw/20261010T184619_0e199cf4c652.html
+  metadata_sha256: 9e2edfe440c078834bc58d6f992ecd166c373e8711536a31ac5903b9d005886b
+  capacity_basis: ''
+  vintage_class: latest_history
+- geographic_id: PADD2
+  geographic_name: Midwest
+  geographic_level: PADD
+  measurement: crude_inputs_refiner_blender
+  definition: Refinery and blender net input of crude oil; separate reporting population
+    from refiner-only inputs.
+  frequency: monthly
+  series_id: PET.MCRRIP22.M
+  sourcekey: MCRRIP22
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/MCRRIP22m.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_inpt_dc_r20_mbblpd_m.htm
+  metadata_raw: data/raw/20261010T184811_57821c3f064a.html
+  metadata_sha256: 246ea90546c31654a0aa60f7ef90c10e654cfb8fd428b359894375b9400bbf41
+  capacity_basis: ''
+  vintage_class: latest_history
+- geographic_id: PADD2
+  geographic_name: Midwest
+  geographic_level: PADD
+  measurement: operable_capacity
+  definition: Operating plus qualifying idle atmospheric crude oil distillation capacity,
+    calendar-day basis.
+  frequency: annual
+  series_id: PET.8_NA_8D0_R20_4.A
+  sourcekey: 8_NA_8D0_R20_4
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/8_NA_8D0_R20_4a.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_cap1_dcu_r20_a.htm
+  metadata_raw: data/raw/20261010T184530_731f7400257d.html
+  metadata_sha256: 99f69035bf8c9bae23dc143cf22222db27a5b76aab74502019bf4bca8c9523f8
+  capacity_basis: calendar_day
+  vintage_class: latest_history
+- geographic_id: PADD2
+  geographic_name: Midwest
+  geographic_level: PADD
+  measurement: operable_capacity_stream
+  definition: Operating plus qualifying idle atmospheric crude oil distillation capacity,
+    stream-day basis.
+  frequency: annual
+  series_id: PET.8_NA_8D0_R20_5.A
+  sourcekey: 8_NA_8D0_R20_5
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/8_NA_8D0_R20_5a.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_cap1_dcu_r20_a.htm
+  metadata_raw: data/raw/20261010T184530_731f7400257d.html
+  metadata_sha256: 99f69035bf8c9bae23dc143cf22222db27a5b76aab74502019bf4bca8c9523f8
+  capacity_basis: stream_day
+  vintage_class: latest_history
+- geographic_id: PADD3
+  geographic_name: Gulf Coast
+  geographic_level: PADD
+  measurement: crude_inputs
+  definition: Refiner net input of crude oil; includes crude fed to distillation and
+    other refinery processing units; excludes other feedstocks.
+  frequency: weekly
+  series_id: PET.WCRRIP32.W
+  sourcekey: WCRRIP32
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/WCRRIP32w.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_wiup_dcu_r30_w.htm
+  metadata_raw: data/raw/20261010T184531_679580ef6542.html
+  metadata_sha256: 10ff493c36a3b7663753857efbdaef118d498d2497086c721285a69150064775
+  capacity_basis: ''
+  vintage_class: latest_history
+- geographic_id: PADD3
+  geographic_name: Gulf Coast
+  geographic_level: PADD
+  measurement: gross_inputs
+  definition: Gross input to atmospheric crude oil distillation units, including crude
+    and other eligible liquid feedstocks.
+  frequency: weekly
+  series_id: PET.WGIRIP32.W
+  sourcekey: WGIRIP32
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/WGIRIP32w.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_wiup_dcu_r30_w.htm
+  metadata_raw: data/raw/20261010T184531_679580ef6542.html
+  metadata_sha256: 10ff493c36a3b7663753857efbdaef118d498d2497086c721285a69150064775
+  capacity_basis: ''
+  vintage_class: latest_history
+- geographic_id: PADD3
+  geographic_name: Gulf Coast
+  geographic_level: PADD
+  measurement: operable_capacity
+  definition: Operating plus qualifying idle atmospheric crude oil distillation capacity,
+    calendar-day basis.
+  frequency: weekly
+  series_id: PET.W_NA_YRL_R30_MBBLD.W
+  sourcekey: W_NA_YRL_R30_MBBLD
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/W_NA_YRL_R30_MBBLDw.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_wiup_dcu_r30_w.htm
+  metadata_raw: data/raw/20261010T184531_679580ef6542.html
+  metadata_sha256: 10ff493c36a3b7663753857efbdaef118d498d2497086c721285a69150064775
+  capacity_basis: calendar_day
+  vintage_class: latest_history
+- geographic_id: PADD3
+  geographic_name: Gulf Coast
+  geographic_level: PADD
+  measurement: utilization
+  definition: Published gross atmospheric distillation input divided by applicable
+    operable calendar-day capacity, in percent.
+  frequency: weekly
+  series_id: PET.W_NA_YUP_R30_PER.W
+  sourcekey: W_NA_YUP_R30_PER
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/W_NA_YUP_R30_PERw.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_wiup_dcu_r30_w.htm
+  metadata_raw: data/raw/20261010T184531_679580ef6542.html
+  metadata_sha256: 10ff493c36a3b7663753857efbdaef118d498d2497086c721285a69150064775
+  capacity_basis: ''
+  vintage_class: latest_history
+- geographic_id: PADD3
+  geographic_name: Gulf Coast
+  geographic_level: PADD
+  measurement: gross_inputs
+  definition: Gross input to atmospheric crude oil distillation units, including crude
+    and other eligible liquid feedstocks.
+  frequency: monthly
+  series_id: PET.MGIRIP32.M
+  sourcekey: MGIRIP32
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/MGIRIP32m.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_unc_dcu_r30_m.htm
+  metadata_raw: data/raw/20261010T184532_5b34b8ce4321.html
+  metadata_sha256: c600ca211b35b58c269bade21c645eda9f23a9c8c4c30910979fa1bdbf098d84
+  capacity_basis: ''
+  vintage_class: latest_history
+- geographic_id: PADD3
+  geographic_name: Gulf Coast
+  geographic_level: PADD
+  measurement: operable_capacity
+  definition: Operating plus qualifying idle atmospheric crude oil distillation capacity,
+    calendar-day basis.
+  frequency: monthly
+  series_id: PET.MOCLEP32.M
+  sourcekey: MOCLEP32
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/MOCLEP32m.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_unc_dcu_r30_m.htm
+  metadata_raw: data/raw/20261010T184532_5b34b8ce4321.html
+  metadata_sha256: c600ca211b35b58c269bade21c645eda9f23a9c8c4c30910979fa1bdbf098d84
+  capacity_basis: calendar_day
+  vintage_class: latest_history
+- geographic_id: PADD3
+  geographic_name: Gulf Coast
+  geographic_level: PADD
+  measurement: utilization
+  definition: Published gross atmospheric distillation input divided by applicable
+    operable calendar-day capacity, in percent.
+  frequency: monthly
+  series_id: PET.MOPUEP32.M
+  sourcekey: MOPUEP32
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/MOPUEP32m.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_unc_dcu_r30_m.htm
+  metadata_raw: data/raw/20261010T184532_5b34b8ce4321.html
+  metadata_sha256: c600ca211b35b58c269bade21c645eda9f23a9c8c4c30910979fa1bdbf098d84
+  capacity_basis: ''
+  vintage_class: latest_history
+- geographic_id: PADD3
+  geographic_name: Gulf Coast
+  geographic_level: PADD
+  measurement: crude_inputs
+  definition: Refiner net input of crude oil; includes crude fed to distillation and
+    other refinery processing units; excludes other feedstocks.
+  frequency: monthly
+  series_id: PET.MCRRO_R30_1.M
+  sourcekey: MCRRO_R30_1
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/MCRRO_R30_1m.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_inpt2_dc_r30_mbbl_m.htm
+  metadata_raw: data/raw/20261010T184619_fbdf3387cb05.html
+  metadata_sha256: 159d13e20ede444a2e5a75aebea4bef2acc97204872209d91d79187b2cc7f06c
+  capacity_basis: ''
+  vintage_class: latest_history
+- geographic_id: PADD3
+  geographic_name: Gulf Coast
+  geographic_level: PADD
+  measurement: crude_inputs_refiner_blender
+  definition: Refinery and blender net input of crude oil; separate reporting population
+    from refiner-only inputs.
+  frequency: monthly
+  series_id: PET.MCRRIP32.M
+  sourcekey: MCRRIP32
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/MCRRIP32m.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_inpt_dc_r30_mbblpd_m.htm
+  metadata_raw: data/raw/20261010T184811_0dc731e9ea48.html
+  metadata_sha256: 85649d49a6b20e9e76dfe3c38106c6ff81b7dd36b38d288321df2f79c2f64401
+  capacity_basis: ''
+  vintage_class: latest_history
+- geographic_id: PADD3
+  geographic_name: Gulf Coast
+  geographic_level: PADD
+  measurement: operable_capacity
+  definition: Operating plus qualifying idle atmospheric crude oil distillation capacity,
+    calendar-day basis.
+  frequency: annual
+  series_id: PET.8_NA_8D0_R30_4.A
+  sourcekey: 8_NA_8D0_R30_4
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/8_NA_8D0_R30_4a.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_cap1_dcu_r30_a.htm
+  metadata_raw: data/raw/20261010T184533_e6a172cce465.html
+  metadata_sha256: 6ed80fc72136094695624a8e3a29dc704ee593fc704f773ea3f18775f4c2f1ba
+  capacity_basis: calendar_day
+  vintage_class: latest_history
+- geographic_id: PADD3
+  geographic_name: Gulf Coast
+  geographic_level: PADD
+  measurement: operable_capacity_stream
+  definition: Operating plus qualifying idle atmospheric crude oil distillation capacity,
+    stream-day basis.
+  frequency: annual
+  series_id: PET.8_NA_8D0_R30_5.A
+  sourcekey: 8_NA_8D0_R30_5
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/8_NA_8D0_R30_5a.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_cap1_dcu_r30_a.htm
+  metadata_raw: data/raw/20261010T184533_e6a172cce465.html
+  metadata_sha256: 6ed80fc72136094695624a8e3a29dc704ee593fc704f773ea3f18775f4c2f1ba
+  capacity_basis: stream_day
+  vintage_class: latest_history
+- geographic_id: PADD4
+  geographic_name: Rocky Mountain
+  geographic_level: PADD
+  measurement: crude_inputs
+  definition: Refiner net input of crude oil; includes crude fed to distillation and
+    other refinery processing units; excludes other feedstocks.
+  frequency: weekly
+  series_id: PET.WCRRIP42.W
+  sourcekey: WCRRIP42
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/WCRRIP42w.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_wiup_dcu_r40_w.htm
+  metadata_raw: data/raw/20261010T184534_d847a0581be7.html
+  metadata_sha256: abf23015f99c38a0e1b36f43d7e0ed30ac5bfbdbdc76e22e960c6cfff6876da2
+  capacity_basis: ''
+  vintage_class: latest_history
+- geographic_id: PADD4
+  geographic_name: Rocky Mountain
+  geographic_level: PADD
+  measurement: gross_inputs
+  definition: Gross input to atmospheric crude oil distillation units, including crude
+    and other eligible liquid feedstocks.
+  frequency: weekly
+  series_id: PET.WGIRIP42.W
+  sourcekey: WGIRIP42
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/WGIRIP42w.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_wiup_dcu_r40_w.htm
+  metadata_raw: data/raw/20261010T184534_d847a0581be7.html
+  metadata_sha256: abf23015f99c38a0e1b36f43d7e0ed30ac5bfbdbdc76e22e960c6cfff6876da2
+  capacity_basis: ''
+  vintage_class: latest_history
+- geographic_id: PADD4
+  geographic_name: Rocky Mountain
+  geographic_level: PADD
+  measurement: operable_capacity
+  definition: Operating plus qualifying idle atmospheric crude oil distillation capacity,
+    calendar-day basis.
+  frequency: weekly
+  series_id: PET.W_NA_YRL_R40_MBBLD.W
+  sourcekey: W_NA_YRL_R40_MBBLD
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/W_NA_YRL_R40_MBBLDw.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_wiup_dcu_r40_w.htm
+  metadata_raw: data/raw/20261010T184534_d847a0581be7.html
+  metadata_sha256: abf23015f99c38a0e1b36f43d7e0ed30ac5bfbdbdc76e22e960c6cfff6876da2
+  capacity_basis: calendar_day
+  vintage_class: latest_history
+- geographic_id: PADD4
+  geographic_name: Rocky Mountain
+  geographic_level: PADD
+  measurement: utilization
+  definition: Published gross atmospheric distillation input divided by applicable
+    operable calendar-day capacity, in percent.
+  frequency: weekly
+  series_id: PET.W_NA_YUP_R40_PER.W
+  sourcekey: W_NA_YUP_R40_PER
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/W_NA_YUP_R40_PERw.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_wiup_dcu_r40_w.htm
+  metadata_raw: data/raw/20261010T184534_d847a0581be7.html
+  metadata_sha256: abf23015f99c38a0e1b36f43d7e0ed30ac5bfbdbdc76e22e960c6cfff6876da2
+  capacity_basis: ''
+  vintage_class: latest_history
+- geographic_id: PADD4
+  geographic_name: Rocky Mountain
+  geographic_level: PADD
+  measurement: gross_inputs
+  definition: Gross input to atmospheric crude oil distillation units, including crude
+    and other eligible liquid feedstocks.
+  frequency: monthly
+  series_id: PET.MGIRIP42.M
+  sourcekey: MGIRIP42
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/MGIRIP42m.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_unc_dcu_r40_m.htm
+  metadata_raw: data/raw/20261010T184535_5cf243b3983a.html
+  metadata_sha256: 9aa3066ee297bc983cbf034776a15bebe09ecb8ae2233875dbf08e84b7b428dc
+  capacity_basis: ''
+  vintage_class: latest_history
+- geographic_id: PADD4
+  geographic_name: Rocky Mountain
+  geographic_level: PADD
+  measurement: operable_capacity
+  definition: Operating plus qualifying idle atmospheric crude oil distillation capacity,
+    calendar-day basis.
+  frequency: monthly
+  series_id: PET.MOCLEP42.M
+  sourcekey: MOCLEP42
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/MOCLEP42m.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_unc_dcu_r40_m.htm
+  metadata_raw: data/raw/20261010T184535_5cf243b3983a.html
+  metadata_sha256: 9aa3066ee297bc983cbf034776a15bebe09ecb8ae2233875dbf08e84b7b428dc
+  capacity_basis: calendar_day
+  vintage_class: latest_history
+- geographic_id: PADD4
+  geographic_name: Rocky Mountain
+  geographic_level: PADD
+  measurement: utilization
+  definition: Published gross atmospheric distillation input divided by applicable
+    operable calendar-day capacity, in percent.
+  frequency: monthly
+  series_id: PET.MOPUEP42.M
+  sourcekey: MOPUEP42
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/MOPUEP42m.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_unc_dcu_r40_m.htm
+  metadata_raw: data/raw/20261010T184535_5cf243b3983a.html
+  metadata_sha256: 9aa3066ee297bc983cbf034776a15bebe09ecb8ae2233875dbf08e84b7b428dc
+  capacity_basis: ''
+  vintage_class: latest_history
+- geographic_id: PADD4
+  geographic_name: Rocky Mountain
+  geographic_level: PADD
+  measurement: crude_inputs
+  definition: Refiner net input of crude oil; includes crude fed to distillation and
+    other refinery processing units; excludes other feedstocks.
+  frequency: monthly
+  series_id: PET.MCRRO_R40_1.M
+  sourcekey: MCRRO_R40_1
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/MCRRO_R40_1m.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_inpt2_dc_r40_mbbl_m.htm
+  metadata_raw: data/raw/20261010T184619_3b37aa00b618.html
+  metadata_sha256: 5eab23eda7925489f96cfdd5fc48d56ffac1e1823ad4642f6b621f782ffa416e
+  capacity_basis: ''
+  vintage_class: latest_history
+- geographic_id: PADD4
+  geographic_name: Rocky Mountain
+  geographic_level: PADD
+  measurement: crude_inputs_refiner_blender
+  definition: Refinery and blender net input of crude oil; separate reporting population
+    from refiner-only inputs.
+  frequency: monthly
+  series_id: PET.MCRRIP42.M
+  sourcekey: MCRRIP42
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/MCRRIP42m.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_inpt_dc_r40_mbblpd_m.htm
+  metadata_raw: data/raw/20261010T184812_6ea090ad2813.html
+  metadata_sha256: 2217d27260d674e58b1937e4470fc6e2f9d4df3a7766cc4bd5558e238d0a3924
+  capacity_basis: ''
+  vintage_class: latest_history
+- geographic_id: PADD4
+  geographic_name: Rocky Mountain
+  geographic_level: PADD
+  measurement: operable_capacity
+  definition: Operating plus qualifying idle atmospheric crude oil distillation capacity,
+    calendar-day basis.
+  frequency: annual
+  series_id: PET.8_NA_8D0_R40_4.A
+  sourcekey: 8_NA_8D0_R40_4
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/8_NA_8D0_R40_4a.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_cap1_dcu_r40_a.htm
+  metadata_raw: data/raw/20261010T184536_9d3f8b2a50fa.html
+  metadata_sha256: 5a314cc9f7a3c0d20c98ea0ddb51ee24b36bc36df8fe4fd9a18971f657de2f06
+  capacity_basis: calendar_day
+  vintage_class: latest_history
+- geographic_id: PADD4
+  geographic_name: Rocky Mountain
+  geographic_level: PADD
+  measurement: operable_capacity_stream
+  definition: Operating plus qualifying idle atmospheric crude oil distillation capacity,
+    stream-day basis.
+  frequency: annual
+  series_id: PET.8_NA_8D0_R40_5.A
+  sourcekey: 8_NA_8D0_R40_5
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/8_NA_8D0_R40_5a.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_cap1_dcu_r40_a.htm
+  metadata_raw: data/raw/20261010T184536_9d3f8b2a50fa.html
+  metadata_sha256: 5a314cc9f7a3c0d20c98ea0ddb51ee24b36bc36df8fe4fd9a18971f657de2f06
+  capacity_basis: stream_day
+  vintage_class: latest_history
+- geographic_id: PADD5
+  geographic_name: West Coast
+  geographic_level: PADD
+  measurement: crude_inputs
+  definition: Refiner net input of crude oil; includes crude fed to distillation and
+    other refinery processing units; excludes other feedstocks.
+  frequency: weekly
+  series_id: PET.WCRRIP52.W
+  sourcekey: WCRRIP52
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/WCRRIP52w.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_wiup_dcu_r50_w.htm
+  metadata_raw: data/raw/20261010T184537_2d6b19b6a86f.html
+  metadata_sha256: c3b2a82dbe7ba8cf0c68fec131854a98abf0c166659b700a69c91cbef0278a94
+  capacity_basis: ''
+  vintage_class: latest_history
+- geographic_id: PADD5
+  geographic_name: West Coast
+  geographic_level: PADD
+  measurement: gross_inputs
+  definition: Gross input to atmospheric crude oil distillation units, including crude
+    and other eligible liquid feedstocks.
+  frequency: weekly
+  series_id: PET.WGIRIP52.W
+  sourcekey: WGIRIP52
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/WGIRIP52w.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_wiup_dcu_r50_w.htm
+  metadata_raw: data/raw/20261010T184537_2d6b19b6a86f.html
+  metadata_sha256: c3b2a82dbe7ba8cf0c68fec131854a98abf0c166659b700a69c91cbef0278a94
+  capacity_basis: ''
+  vintage_class: latest_history
+- geographic_id: PADD5
+  geographic_name: West Coast
+  geographic_level: PADD
+  measurement: operable_capacity
+  definition: Operating plus qualifying idle atmospheric crude oil distillation capacity,
+    calendar-day basis.
+  frequency: weekly
+  series_id: PET.W_NA_YRL_R50_MBBLD.W
+  sourcekey: W_NA_YRL_R50_MBBLD
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/W_NA_YRL_R50_MBBLDw.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_wiup_dcu_r50_w.htm
+  metadata_raw: data/raw/20261010T184537_2d6b19b6a86f.html
+  metadata_sha256: c3b2a82dbe7ba8cf0c68fec131854a98abf0c166659b700a69c91cbef0278a94
+  capacity_basis: calendar_day
+  vintage_class: latest_history
+- geographic_id: PADD5
+  geographic_name: West Coast
+  geographic_level: PADD
+  measurement: utilization
+  definition: Published gross atmospheric distillation input divided by applicable
+    operable calendar-day capacity, in percent.
+  frequency: weekly
+  series_id: PET.W_NA_YUP_R50_PER.W
+  sourcekey: W_NA_YUP_R50_PER
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/W_NA_YUP_R50_PERw.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_wiup_dcu_r50_w.htm
+  metadata_raw: data/raw/20261010T184537_2d6b19b6a86f.html
+  metadata_sha256: c3b2a82dbe7ba8cf0c68fec131854a98abf0c166659b700a69c91cbef0278a94
+  capacity_basis: ''
+  vintage_class: latest_history
+- geographic_id: PADD5
+  geographic_name: West Coast
+  geographic_level: PADD
+  measurement: gross_inputs
+  definition: Gross input to atmospheric crude oil distillation units, including crude
+    and other eligible liquid feedstocks.
+  frequency: monthly
+  series_id: PET.MGIRIP52.M
+  sourcekey: MGIRIP52
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/MGIRIP52m.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_unc_dcu_r50_m.htm
+  metadata_raw: data/raw/20261010T184538_256f666d97d9.html
+  metadata_sha256: c46305cfef9b82b7beee4329a61816367f87d11089a5c16f2bd6e76f61131010
+  capacity_basis: ''
+  vintage_class: latest_history
+- geographic_id: PADD5
+  geographic_name: West Coast
+  geographic_level: PADD
+  measurement: operable_capacity
+  definition: Operating plus qualifying idle atmospheric crude oil distillation capacity,
+    calendar-day basis.
+  frequency: monthly
+  series_id: PET.MOCLEP52.M
+  sourcekey: MOCLEP52
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/MOCLEP52m.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_unc_dcu_r50_m.htm
+  metadata_raw: data/raw/20261010T184538_256f666d97d9.html
+  metadata_sha256: c46305cfef9b82b7beee4329a61816367f87d11089a5c16f2bd6e76f61131010
+  capacity_basis: calendar_day
+  vintage_class: latest_history
+- geographic_id: PADD5
+  geographic_name: West Coast
+  geographic_level: PADD
+  measurement: utilization
+  definition: Published gross atmospheric distillation input divided by applicable
+    operable calendar-day capacity, in percent.
+  frequency: monthly
+  series_id: PET.MOPUEP52.M
+  sourcekey: MOPUEP52
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/MOPUEP52m.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_unc_dcu_r50_m.htm
+  metadata_raw: data/raw/20261010T184538_256f666d97d9.html
+  metadata_sha256: c46305cfef9b82b7beee4329a61816367f87d11089a5c16f2bd6e76f61131010
+  capacity_basis: ''
+  vintage_class: latest_history
+- geographic_id: PADD5
+  geographic_name: West Coast
+  geographic_level: PADD
+  measurement: crude_inputs
+  definition: Refiner net input of crude oil; includes crude fed to distillation and
+    other refinery processing units; excludes other feedstocks.
+  frequency: monthly
+  series_id: PET.MCRRO_R50_1.M
+  sourcekey: MCRRO_R50_1
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/MCRRO_R50_1m.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_inpt2_dc_r50_mbbl_m.htm
+  metadata_raw: data/raw/20261010T184619_1fa3c1c5b706.html
+  metadata_sha256: eeec4aa836c488fff5210b12c43a3d26fe423fcf76bcd61bfa76cf5c7db17dc8
+  capacity_basis: ''
+  vintage_class: latest_history
+- geographic_id: PADD5
+  geographic_name: West Coast
+  geographic_level: PADD
+  measurement: crude_inputs_refiner_blender
+  definition: Refinery and blender net input of crude oil; separate reporting population
+    from refiner-only inputs.
+  frequency: monthly
+  series_id: PET.MCRRIP52.M
+  sourcekey: MCRRIP52
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/MCRRIP52m.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_inpt_dc_r50_mbblpd_m.htm
+  metadata_raw: data/raw/20261010T184812_a56b977a42e6.html
+  metadata_sha256: c7dcbf350a73a22be075eac5f59dd7a742515975e81219f0c9d5a6243148c1b9
+  capacity_basis: ''
+  vintage_class: latest_history
+- geographic_id: PADD5
+  geographic_name: West Coast
+  geographic_level: PADD
+  measurement: operable_capacity
+  definition: Operating plus qualifying idle atmospheric crude oil distillation capacity,
+    calendar-day basis.
+  frequency: annual
+  series_id: PET.8_NA_8D0_R50_4.A
+  sourcekey: 8_NA_8D0_R50_4
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/8_NA_8D0_R50_4a.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_cap1_dcu_r50_a.htm
+  metadata_raw: data/raw/20261010T184540_f72a39510284.html
+  metadata_sha256: 2efc1fda30547c94b5400ef7abcf63201ebdb37849c4678eca6df6c486e0b0fd
+  capacity_basis: calendar_day
+  vintage_class: latest_history
+- geographic_id: PADD5
+  geographic_name: West Coast
+  geographic_level: PADD
+  measurement: operable_capacity_stream
+  definition: Operating plus qualifying idle atmospheric crude oil distillation capacity,
+    stream-day basis.
+  frequency: annual
+  series_id: PET.8_NA_8D0_R50_5.A
+  sourcekey: 8_NA_8D0_R50_5
+  download_url: https://www.eia.gov/dnav/pet/hist_xls/8_NA_8D0_R50_5a.xls
+  metadata_url: https://www.eia.gov/dnav/pet/pet_pnp_cap1_dcu_r50_a.htm
+  metadata_raw: data/raw/20261010T184540_f72a39510284.html
+  metadata_sha256: 2efc1fda30547c94b5400ef7abcf63201ebdb37849c4678eca6df6c486e0b0fd
+  capacity_basis: stream_day
+  vintage_class: latest_history

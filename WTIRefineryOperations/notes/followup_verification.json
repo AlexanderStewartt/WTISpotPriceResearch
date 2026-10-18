@@ -1,0 +1,42 @@
+{
+  "network_disabled_rebuild": true,
+  "identical_output_hashes": true,
+  "original_core_unchanged": true,
+  "rebuilt_files": 8,
+  "raw_manifest_entries": 2322,
+  "raw_checksum_mismatches": 0,
+  "tests_passed": 24,
+  "archive": {
+    "reports": 1021,
+    "observations": 81384,
+    "errors": [],
+    "missing_values": 450,
+    "regional_comparisons": 10128,
+    "regional_flags": 0,
+    "utilization_comparisons": 20121,
+    "utilization_flags_above_025pp": 10
+  },
+  "jodi": {
+    "rows": 13704,
+    "countries": 118,
+    "sampled_years": [
+      "2002",
+      "2025",
+      "2026"
+    ],
+    "intake_rows": 12216,
+    "conversion_factor_rows": 1488,
+    "missing_or_uninterpreted_tokens": 6372,
+    "volume_rate_comparisons": 972,
+    "volume_rate_flags_above_000001_mbpd": 0,
+    "max_volume_rate_difference_mbpd": 1.1290322565749022e-07,
+    "historical_release_dates_verified": 0
+  },
+  "availability_demo": {
+    "prediction_date": "2025-02-01",
+    "reports": 930,
+    "observations": 73008,
+    "latest_release": "2025-01-31",
+    "all_strictly_before_prediction_date": true
+  }
+}

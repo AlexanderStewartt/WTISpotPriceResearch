@@ -1,0 +1,1 @@
+﻿{"description":"Synthetic API pagination pages, never live observations","pages":[{"response":{"total":"3","data":[{"period":"2020-01-03","value":"1"},{"period":"2020-01-10","value":"2"}]}},{"response":{"total":"3","data":[{"period":"2020-01-17","value":"3"}]}}]}

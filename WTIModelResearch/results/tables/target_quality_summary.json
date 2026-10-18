@@ -1,0 +1,15 @@
+{
+  "daily_xls_rows": 9517,
+  "daily_html_rows": 9517,
+  "daily_representation_discrepancies": 0,
+  "disagreement_months_since_start": 89,
+  "materially_incomplete_months_since_start": 24,
+  "max_absolute_mean_disagreement": 1.6724999999999994,
+  "investigation": "Official XLS and HTML daily observations agree exactly, including historical holes; monthly EIA means differ in 89 months in retrieved window. Root cause of missing daily reports is unresolved. Keep available reported daily mean; no reverse engineering or monthly substitution.",
+  "negative_observations": [
+    {
+      "date": "2020-04-20 00:00:00",
+      "price": -36.98
+    }
+  ]
+}

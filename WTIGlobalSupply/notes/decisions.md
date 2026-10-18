@@ -1,0 +1,72 @@
+# Decisions log
+
+## 2026-10-10 — stage one
+
+- Confirmed `C:\Users\admin\OneDrive\WTIGlobalSupply`. Existing scaffold files were empty and `.vscode/extensions.json` was preserved. Saved user project requirements in AGENTS.md.
+- Reviewed official EIA API v2 and U.S./international datasets first. No EIA_API_KEY available. Used official no-key U.S. XLS to make progress; no third-party dataset, demo credential, paid source or account creation.
+- Inventoried endpoints before bulk downloads, then verified one source before moving to the next: EIA U.S., StatCan historical, StatCan newer, CER.
+- Preserved all downloaded successful response bytes in source subdirectories. Content-addressed cache verifies checksums; raw/API data stays git-ignored because EIA may echo keys. Request manifests omit credentials. Distinct payload vintages remain on disk; processed files are latest-run views.
+- Retained full longest histories: EIA 1920 onward, StatCan 1985 onward, CER 2000 onward. Combined research subset begins January 2000.
+- Selected production only. Excluded imports, exports, refinery inputs and supply/disposition totals. No price model, independent forecast or policy-target dataset produced.
+- Kept old/new StatCan histories separate across January/February 2016 overlap because official metadata declares a methodology/comparability break. No splicing or ratio adjustment.
+- StatCan equivalents include lease and plant condensate plus pentanes plus; keep separate from crude and EIA lease-only definition. CER national total retains its own crude/equivalent definition pending review of calculations.
+- CER dictionary decoding initially failed as UTF-8; inspected and decoded CP1252, while raw bytes remain untouched. Native category case/whitespace inconsistencies are normalized only for identifiers. Select native barrels/day to avoid misspelled alternative unit label.
+- Unit-standardized long format retains source values, source IDs and source definitions. National totals/components and multiple source estimates must not be summed indiscriminately.
+- Original observation publication dates are absent in selected payloads and remain empty. Landing-page dataset release dates, portal modification dates and retrieval timestamps are different concepts.
+- Implemented EIA authenticated U.S./international collector and explicit metadata-validation gate. Live API verification remains incomplete due to missing key. International starts, revisions and country IDs must be checked before expansion; config country groups are research queues, not historical OPEC membership tables.
+
+## Validation
+
+- EIA: 1,279 months, Jan 1920–Jul 2026. StatCan historical: 7 × 374 months, Jan 1985–Feb 2016. Newer: 2 × 127 months, Jan 2016–Jul 2026. CER: 20 × 300 months, Jan 2000–Dec 2024. Total 10,151 rows / 30 series.
+- All selected months unique/continuous, values nonnegative and nonmissing. Referenced raw SHA256 checks pass. Repeated collectors use cache; retrieval timestamps retained. Historical crude components reconcile within independent rounding; CER provincial components reconcile with national total within 1 barrel/day (actual maximum about 0.499).
+- Independent native-volume conversion check covers every selected StatCan month, including leap-year February.
+- Three transport tests pass: pagination/facet response shape, truncation rejection, timeout/retry bounds and cache/credential-safe manifests. EIA authenticated live behavior is explicitly not tested.
+- Chart PNG visually reviewed: readable separate definition panels and major/minor grids, Canadian methodology marker, no clipping. PNG and SVG saved. Python source compiles.
+
+## Continuation order
+
+1. User sets EIA_API_KEY securely using README steps. Validate U.S. API against official XLS; inspect/prepare international facet config and collect U.S./Canada only.
+2. Record exact international monthly starts/ends, definitions and any revision dates. Investigate discrepancies and missing months, then expand major producer coverage under one EIA definition. Do not presume 2000 coverage for every country or splice dissolved-country predecessors.
+3. Inspect current CER XLS first worksheet and reconcile its categories with archived CSV before extending CER into 2025–2026. Current StatCan Canada coverage already reaches July 2026.
+4. Build separate OPEC MOMR secondary/direct production-vintage datasets and separately sourced policy event/target histories; review archives, report membership and original publication dates. Do not substitute forecast tables or target allocations for actual estimates.
+
+## 2026-10-10 — global country-panel stage
+
+- Read AGENTS and source/dictionary/decisions documents; workspace confirmed. Checked key existence without exposing values: process/user/machine environments all missing, no local .env. No alternate credential or national-source research used.
+- User expanded historical production scope to all producing countries. Priorities include Guyana; they are collection priorities, not WTI influence ranks. World/regional/OPEC aggregates never enter country panel.
+- Implemented one-command EIA global mode with authenticated metadata verification, USA/CAN preflight, unrestricted country bulk/paginated collection and current-run snapshots. Monthly crude including lease condensate, production and TBPD are mandatory; no liquids substitutes. Global YAML is executable configuration rather than a descriptive manifest.
+- Countries/geographic territories identified by exact ISO3 IDs via pycountry. Retired/non-ISO/unrecognized codes retained separately and flagged for review; explicit overrides need notes and unique stable IDs. This prevents silent country/group mixing or predecessor/successor double counting. All API rows are preserved and accounted for even when geographic classification is unresolved.
+- Canonical global panel in million barrels/day is separate from original multi-source first-stage data. Existing U.S./Canada data remains comparison-only. Calendar gaps are explicit nulls; full no-series geographies are coverage entries rather than invented observations. Source nulls/zeros retain distinct meanings.
+- World comparison uses exactly matching EIA product/activity/unit and common months. Country sum labeled collected-country sum; published world label explicitly identifies EIA. Residuals/missing/unclassified entities reported. Reconciliation tolerance is diagnostic, not a completeness claim.
+- Large production changes are flagged, never automatically deleted. Publication fields only used when explicitly row-level; supplied release/revision dates stay separate. No publication dates invented.
+- Tests cover complete metadata/preflight/paginated collection and offline replay with synthetic responses, duplicate/wrong-unit/unsorted-page rejection, missing-month/null handling, zero double counting from aggregates, unresolved-entity reporting, numeric/date parsing, integrity tamper rejection, comparisons and chart rendering. Fixture charts are visibly watermarked and confined to ignored logs.
+- Live command attempted and exits with credentials-missing status. No new live global countries/observations collected; no empty or synthetic live dataset/chart emitted. Actual country coverage, API compatibility, publication fields and world reconciliation remain pending a key. Existing first-stage 10,151 observations unchanged.
+- Continue with secure EIA_API_KEY setup and `python -m src.pipeline global --refresh`; review generated priority coverage, entity classifications, unusual changes, U.S./Canada comparisons and world residuals. Additional national sources only if EIA materially lacks a priority-country series. Earlier OPEC targets/policy work is outside this stage.
+
+## 2026-10-10 — credential loading repair and successful live collection
+
+- User reported that a key pasted into .env did not work. Inspection without revealing credentials found only .env.example, containing a configured key; there was no real .env and no process key. Original collector deliberately read shell variables only. This combination caused the credentials-missing result.
+- Moved credential file content into ignored .env and cleared .env.example. Added project-root python-dotenv parsing (UTF-8 BOM supported, interpolation disabled), with nonempty shell key taking precedence. Example is never a credential fallback. Three credential-loading regression tests pass.
+- Authenticated refresh succeeded after repair. Verified official live product 57, activity 1, TBPD, monthly frequency, U.S./Canada preflight, page completeness and source uniqueness. Canonical data and three PNG/SVG chart types saved.
+- Live output: 215 ISO extraction entities with source rows, 101 with positive production; 62,399 source country observations; 68,370 country-panel rows including gaps; Jan 2000–Jun 2026; 6,295 missing numeric panel values. Guyana starts Jan 2004 (48 leading missing months), all other priority histories cover the target span.
+- 6,136 unresolved/historical rows remain separately preserved. Many are regional or duplicate WP country series (e.g. WP14 Canada vs CAN), so do not map by name and add them again. Maximum absolute country/world residual is 0.910354 million barrels/day; incomplete country sum remains explicitly labeled.
+- U.S. comparison differs from existing U.S. XLS by approximately -0.200903 to +0.284774 million barrels/day over 318 overlapping months; retain/report definition/vintage differences rather than silently correcting. Canadian comparison definitions remain incompatible and quantities are not added again.
+- Added safe metadata/preflight/page progress output so long refreshes no longer look idle. No credential printed, logged in safe manifests or left in example. Raw response bytes remain locally ignored as previously required.
+
+
+## 2026-10-10 ? global quality review
+
+- Inspected actual saved outputs and all 76,437 raw production rows/16 pages; preserved baseline outputs and hashes for 105 original raw/national files. No original bytes changed. Native EIA geography types and quality flags are now retained rather than dropped.
+- Reviewed every previously unresolved responsive entity and metadata-only USOH. Eight Region-typed WP country aliases exactly duplicate ISO series; PERG/WP11 are groups. Historical nonexistent entities, offshore initialized placeholders and ambiguous legacy territories remain explicitly excluded. No positive ambiguous territorial values were found. Include 60 EIA:SCG predecessor months through Dec 2005, with no SRB/MNE overlap and no 2003 interpolation. EIA statistical boundaries are explicitly separated from legal boundary dates. Unknown legal validity intervals are not guessed.
+- Offline replay retains original raw/run/query snapshot and overlays current reviewed geographic mappings for cleaning; quality config hashes identify the cleaning revision. Preserve flag-3 null-row provenance. Split ordinary missingness, leading/internal calendar gaps and source statistical lifetime periods, with legal/source-boundary interpretations in row-level diagnostics.
+- Localized all significant historical world residual numerically to North America. Six other regional sums close once the predecessor is included. Seven EIA published regional totals add to world in all months. Maximum remains 0.910354 mb/d Aug 2007; 96 material months remain in 2000-2007. Source-level revision/definition cause not established; do not correct country values to force totals. Regional arithmetic localization is not causal explanation. Missing geographies are not inferred zero just because a sum matches.
+- Investigated Guyana 2000-2003 with bounded official monthly and annual same-definition queries: both zero returned rows. EIA documents first commercial production Dec 2019; 48 early absent monthly observations stay null. Reviewed panel has 62,135 numeric observations, 68,688 rows, 6,553 nulls: 5,946 leading, 37 internal, 570 outside statistical entity applicability. Current ISO entities remain 215/101 positive; one historical predecessor adds a 216th entity/102nd positive history.
+- All 533 changes retained, ranked and summarized by country/calendar/reversal. Major disruptions have official historical context; exact quantities and many lesser flags remain unresolved. No parsing/unit error supported deleting observations. Contextual exports/targets were never substituted for production and no forecast tables ingested.
+- Fixed domestic US API geographic selector RUS -> official NUS. Corrected live collector verified; bounded 319-month current API/XLS comparison is exactly equal. International historical differences remain (max +0.284774/-0.200903 mb/d), consistent with revision-vintage differences but without precise revision lineage. Canadian definitions/methodologies remain incompatible, not adjustment factors.
+- Added focused quality regression tests (predecessor/successor/alias nonoverlap, null provenance, region/lifetime contradictions, domestic selector and immutable replay reclassification), automated diagnostic CSVs and global_quality_summary.json. Existing national checks, transport tests and Python compilation pass; rebuilt offline and visually checked charts with both grid levels. Detailed actual checks are in the quality review.
+- Exploratory country research supported with caveats; complete historical country-global closure and as-of backtests remain unvalidated. Current data are retrieved vintages, not an historical as-of information archive. Proposed shared specification documents future temporal/units/definitions/type/source/publication/missingness/provenance requirements without restructuring or expanding collection scope.
+- Next supply-quality investigation: official EIA clarification or authoritative vintage evidence for North America's Jan 2008 aggregate boundary. No inventory, forecasting, demand or pricing work begun.
+# Archived supply expectations, 2026-10-10
+
+The subsequent user instruction authorizes EIA STEO archived agency forecasts and reported estimates in a separate supply-expectations module. Historical production is unchanged and never receives forecast rows. Detailed decisions, timing and definition limitations are in [supply_expectations/decisions.md](supply_expectations/decisions.md); coverage in [supply_expectations/status.md](supply_expectations/status.md). These are retrieved archived vintages, not guaranteed first-posting information. No inventories, demand, price models or own forecasts were added.
+

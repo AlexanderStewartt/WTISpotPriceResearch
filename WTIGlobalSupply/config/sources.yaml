@@ -1,0 +1,23 @@
+research_start: '2000-01'
+collectors:
+  eia:
+    primary: true
+    api_root: https://api.eia.gov/v2/
+    key_environment_variable: EIA_API_KEY
+    us_series_id: PET.MCRFPUS2.M
+    us_download: https://www.eia.gov/dnav/pet/hist_xls/MCRFPUS2m.xls
+    international_selection: config/eia_international.yaml
+  statcan:
+    tables: ['25100014', '25100063']
+    splice: false
+    geography: Canada
+  cer:
+    download: https://www.cer-rec.gc.ca/open/energy/estimated-monthly-production-of-crude-oil-by-province.csv
+    native_unit_selection: Barrels per day
+transport:
+  connect_timeout_seconds: 10
+  read_timeout_seconds: 60
+  maximum_attempts: 4
+  eia_page_size: 5000
+  cache_policy: reuse until explicit --refresh
+# Descriptive manifest; collector constants implement transport/source settings.

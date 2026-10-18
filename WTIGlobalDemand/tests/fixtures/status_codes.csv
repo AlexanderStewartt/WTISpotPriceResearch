@@ -1,0 +1,6 @@
+token,expected
+-,not_reported
+x,not_applicable
+N/A,not_available
+W,withheld
+0,numeric_zero

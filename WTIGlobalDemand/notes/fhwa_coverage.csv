@@ -1,0 +1,3 @@
+source,series_id,geography_id,geography_name,measurement,frequency,original_unit,rows,valid,start,end,valid_fraction,expected_periods,missing_periods,calendar_completeness,first_valid_period,last_valid_period,valid_span_expected,valid_span_completeness,full_history_candidate,initial_candidate
+fhwa,VMT,US,United States,vehicle_miles_traveled,M,million_vehicle_miles,320,320,2000-01,2026-08,1.0,320,0,1.0,2000-01,2026-08,320,1.0,True,True
+fhwa,VMT_D11,US,United States,vehicle_miles_traveled,M,million_vehicle_miles,320,320,2000-01,2026-08,1.0,320,0,1.0,2000-01,2026-08,320,1.0,True,True
