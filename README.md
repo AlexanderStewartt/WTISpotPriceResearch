@@ -28,11 +28,13 @@ Can an oil agency's forecast or a producer's announced cut improve an estimate o
 
 ## 5. Inspect a projection, then test the model
 
-U.S. production had 334 entries in the direct-contribution ledger. In February and March 2021 the same EIA outlook supplied a December endpoint of **11.3 million barrels/day**. February's observation was below that endpoint and the two projections rose. March's observation was above it and the projected slope reversed. The intermediate values are the experiment's interpolation. EIA supplied the endpoint.
+On April 9, 2014, EIA expected U.S. summer gasoline consumption to average **almost 9 million barrels/day**. The model encoded that as 9.0 and applied its default three-month window to **May, June and July**. The exact window is a modeling assumption. This variable has 142 entries in the direct-contribution ledger across the full experiment.
 
-![Two three-dimensional monthly paths for U.S. crude production, rising in February and declining slightly in March](expectations/us-production-outlook.png)
+![Nine months of observed and projected U.S. gasoline demand, with the April packet's five affected projections highlighted](expectations/gasoline-packet-window.png)
 
-[Chart values and original EIA article](expectations/chart-values.csv)
+Read the chart by the month the projection was made. In April the packet raised the May and June estimates by 45,000 barrels/day relative to carrying April forward. In May it lowered the June and July estimates by 23,000. By June only the July estimate still qualified. The August estimate already followed the flat baseline. The packet's level stayed fixed while its impact changed with each new observation.
+
+[Original EIA outlook](https://www.eia.gov/todayinenergy/detail.php?id=15771) · [Chart values and packet ID](expectations/gasoline-packet-window.csv) · [Linear endpoint example for U.S. crude production](expectations/us-production-outlook.png)
 
 The table reports mean absolute error in **USD per barrel**. Each annual fold trained through the previous December with frozen hyperparameters. All arms estimated the same month's price or price change. “Flat” carries the latest physical value forward. “Direct” adjusts the physical scenarios. “Full” also supplies separate expectation features.
 
