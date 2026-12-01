@@ -1,0 +1,126 @@
+[
+  {
+    "signal_variable": "outlook_supply_USA",
+    "subject_definition": "USA crude including lease condensate; extraction geography monthly daily-average production"
+  },
+  {
+    "signal_variable": "outlook_supply_CAN",
+    "subject_definition": "CAN crude including lease condensate; extraction geography monthly daily-average production"
+  },
+  {
+    "signal_variable": "outlook_supply_SAU",
+    "subject_definition": "SAU crude including lease condensate; extraction geography monthly daily-average production"
+  },
+  {
+    "signal_variable": "outlook_supply_RUS",
+    "subject_definition": "RUS crude including lease condensate; extraction geography monthly daily-average production"
+  },
+  {
+    "signal_variable": "outlook_supply_IRQ",
+    "subject_definition": "IRQ crude including lease condensate; extraction geography monthly daily-average production"
+  },
+  {
+    "signal_variable": "outlook_supply_ARE",
+    "subject_definition": "ARE crude including lease condensate; extraction geography monthly daily-average production"
+  },
+  {
+    "signal_variable": "outlook_supply_BRA",
+    "subject_definition": "BRA crude including lease condensate; extraction geography monthly daily-average production"
+  },
+  {
+    "signal_variable": "outlook_supply_NOR",
+    "subject_definition": "NOR crude including lease condensate; extraction geography monthly daily-average production"
+  },
+  {
+    "signal_variable": "outlook_demand_us_total_petroleum",
+    "subject_definition": "United States only; Disappearance from primary petroleum supply chain; published total includes direct crude use; total_petroleum; never worldwide/global demand."
+  },
+  {
+    "signal_variable": "outlook_demand_us_finished_motor_gasoline",
+    "subject_definition": "Disappearance from primary petroleum supply chain; products supplied; finished_motor_gasoline"
+  },
+  {
+    "signal_variable": "outlook_demand_us_distillate_fuel_oil",
+    "subject_definition": "Disappearance from primary petroleum supply chain; products supplied; distillate_fuel_oil"
+  },
+  {
+    "signal_variable": "outlook_demand_us_kerosene_type_jet_fuel",
+    "subject_definition": "Disappearance from primary petroleum supply chain; products supplied; kerosene_type_jet_fuel"
+  },
+  {
+    "signal_variable": "outlook_refinery_us_crude_inputs_refiner_blender",
+    "subject_definition": "Refinery and blender net input of crude oil; separate reporting population from refiner-only inputs."
+  },
+  {
+    "signal_variable": "outlook_refinery_us_gross_inputs",
+    "subject_definition": "Gross input to atmospheric crude oil distillation units, including crude and other eligible liquid feedstocks."
+  },
+  {
+    "signal_variable": "outlook_refinery_us_utilization",
+    "subject_definition": "Published gross atmospheric distillation input divided by applicable operable calendar-day capacity, in percent."
+  },
+  {
+    "signal_variable": "outlook_refinery_us_operable_capacity",
+    "subject_definition": "Operating plus qualifying idle atmospheric crude oil distillation capacity, calendar-day basis."
+  },
+  {
+    "signal_variable": "outlook_stocks_us_commercial",
+    "subject_definition": "Commercial crude oil excluding SPR; refinery, tank farm, pipeline and in-transit primary stocks; excludes lease stocks from January 2005"
+  },
+  {
+    "signal_variable": "outlook_stocks_cushing",
+    "subject_definition": "Cushing commercial crude oil excluding SPR; component of PADD 2 and U.S. commercial crude stocks"
+  },
+  {
+    "signal_variable": "outlook_intl_demand_JP",
+    "subject_definition": "JODI TOTDEMO; includes refinery fuel and international bunkers; total includes direct crude/NGL/other use; biofuels included where reported; consult country notes; JP total oil demand"
+  },
+  {
+    "signal_variable": "outlook_intl_demand_KR",
+    "subject_definition": "JODI TOTDEMO; includes refinery fuel and international bunkers; total includes direct crude/NGL/other use; biofuels included where reported; consult country notes; KR total oil demand"
+  },
+  {
+    "signal_variable": "outlook_intl_demand_DE",
+    "subject_definition": "JODI TOTDEMO; includes refinery fuel and international bunkers; total includes direct crude/NGL/other use; biofuels included where reported; consult country notes; DE total oil demand"
+  },
+  {
+    "signal_variable": "outlook_intl_demand_CN",
+    "subject_definition": "JODI TOTDEMO; includes refinery fuel and international bunkers; total includes direct crude/NGL/other use; biofuels included where reported; consult country notes; CN total oil demand"
+  },
+  {
+    "signal_variable": "outlook_intl_demand_IN",
+    "subject_definition": "JODI TOTDEMO; includes refinery fuel and international bunkers; total includes direct crude/NGL/other use; biofuels included where reported; consult country notes; IN total oil demand"
+  },
+  {
+    "signal_variable": "outlook_intl_demand_GB",
+    "subject_definition": "JODI TOTDEMO; includes refinery fuel and international bunkers; total includes direct crude/NGL/other use; biofuels included where reported; consult country notes; GB total oil demand"
+  },
+  {
+    "signal_variable": "outlook_intl_stocks_JP",
+    "subject_definition": "JP crude including lease condensate excluding NGL; primary calendar-month closing stocks"
+  },
+  {
+    "signal_variable": "outlook_intl_stocks_KR",
+    "subject_definition": "KR crude including lease condensate excluding NGL; primary calendar-month closing stocks"
+  },
+  {
+    "signal_variable": "outlook_intl_stocks_DE",
+    "subject_definition": "DE crude including lease condensate excluding NGL; primary calendar-month closing stocks"
+  },
+  {
+    "signal_variable": "outlook_global_liquids_balance_mbd",
+    "subject_definition": "world_total_liquids_production-world_total_liquids_consumption"
+  },
+  {
+    "signal_variable": "outlook_opec_spare_capacity_mbd",
+    "subject_definition": "published OPEC total spare crude production capacity"
+  },
+  {
+    "signal_variable": "outlook_wti_price",
+    "subject_definition": "Monthly average Cushing WTI spot price; target, not a contemporaneous predictor."
+  },
+  {
+    "signal_variable": "outlook_demand_global_oil",
+    "subject_definition": "Worldwide oil consumption/demand, preserving the source petroleum or liquids coverage. Not US demand, crude production, or the global supply-demand balance. Preserve any coverage qualification in mapping_notes."
+  }
+]

@@ -1,0 +1,299 @@
+{
+  "type": "object",
+  "properties": {
+    "signals": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "signal_variable": {
+            "type": "string",
+            "enum": [
+              "outlook_supply_USA",
+              "outlook_supply_CAN",
+              "outlook_supply_SAU",
+              "outlook_supply_RUS",
+              "outlook_supply_IRQ",
+              "outlook_supply_ARE",
+              "outlook_supply_BRA",
+              "outlook_supply_NOR",
+              "outlook_demand_us_total_petroleum",
+              "outlook_demand_us_finished_motor_gasoline",
+              "outlook_demand_us_distillate_fuel_oil",
+              "outlook_demand_us_kerosene_type_jet_fuel",
+              "outlook_refinery_us_crude_inputs_refiner_blender",
+              "outlook_refinery_us_gross_inputs",
+              "outlook_refinery_us_utilization",
+              "outlook_refinery_us_operable_capacity",
+              "outlook_stocks_us_commercial",
+              "outlook_stocks_cushing",
+              "outlook_intl_demand_JP",
+              "outlook_intl_demand_KR",
+              "outlook_intl_demand_DE",
+              "outlook_intl_demand_CN",
+              "outlook_intl_demand_IN",
+              "outlook_intl_demand_GB",
+              "outlook_intl_stocks_JP",
+              "outlook_intl_stocks_KR",
+              "outlook_intl_stocks_DE",
+              "outlook_global_liquids_balance_mbd",
+              "outlook_opec_spare_capacity_mbd",
+              "outlook_wti_price",
+              "outlook_demand_global_oil"
+            ]
+          },
+          "information_type": {
+            "type": "string",
+            "enum": [
+              "forecast",
+              "plan",
+              "decision",
+              "assumption",
+              "risk"
+            ]
+          },
+          "quantity_kind": {
+            "type": "string",
+            "enum": [
+              "level",
+              "change",
+              "forecast_revision"
+            ]
+          },
+          "quantity": {
+            "type": "object",
+            "properties": {
+              "number_text": {
+                "type": "string",
+                "minLength": 1
+              },
+              "units_text": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "number_text",
+              "units_text"
+            ],
+            "additionalProperties": false
+          },
+          "upper_quantity": {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "number_text": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "units_text": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "number_text",
+                  "units_text"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "baseline_quantity": {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "number_text": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "units_text": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "number_text",
+                  "units_text"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "direction": {
+            "type": "string",
+            "enum": [
+              "increase",
+              "decrease",
+              "unchanged",
+              "unspecified"
+            ]
+          },
+          "qualification": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "baseline_text": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "baseline_status": {
+            "type": "string",
+            "enum": [
+              "stated",
+              "inferred",
+              "not_stated",
+              "not_applicable"
+            ]
+          },
+          "target_period_text": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "period_basis": {
+            "type": "string",
+            "enum": [
+              "monthly_average",
+              "quarterly_average",
+              "annual_average",
+              "end_period",
+              "date_range",
+              "unspecified"
+            ]
+          },
+          "decision_date_text": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "effective_date_text": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "first_public_date_text": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "historical_reference": {
+            "type": "boolean"
+          },
+          "mapping_status": {
+            "type": "string",
+            "enum": [
+              "exact",
+              "uncertain"
+            ]
+          },
+          "source_reason_text": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "reader_reason_summary": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "forecast_assumptions": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "mapping_notes": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "evidence": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "properties": {
+                "passage_id": {
+                  "type": "integer"
+                },
+                "quote": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "passage_id",
+                "quote"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "signal_variable",
+          "information_type",
+          "quantity_kind",
+          "quantity",
+          "upper_quantity",
+          "baseline_quantity",
+          "direction",
+          "qualification",
+          "baseline_text",
+          "baseline_status",
+          "target_period_text",
+          "period_basis",
+          "decision_date_text",
+          "effective_date_text",
+          "first_public_date_text",
+          "historical_reference",
+          "mapping_status",
+          "source_reason_text",
+          "reader_reason_summary",
+          "forecast_assumptions",
+          "mapping_notes",
+          "evidence"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "omitted": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "historical_recap",
+          "missing_number_or_unit",
+          "definition_mismatch",
+          "vague",
+          "insufficient_context",
+          "out_of_scope"
+        ]
+      }
+    }
+  },
+  "required": [
+    "signals",
+    "omitted"
+  ],
+  "additionalProperties": false
+}

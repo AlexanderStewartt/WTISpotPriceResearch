@@ -1,0 +1,859 @@
+variable,source,definition,unit,selected_in_any_fold
+supply_USA,EIA INTL.57-1-USA-TBPD.M,USA crude including lease condensate; extraction geography monthly daily-average production,million barrels/day,True
+supply_USA_change,EIA INTL.57-1-USA-TBPD.M,USA adjacent monthly production change,million barrels/day,True
+supply_CAN,EIA INTL.57-1-CAN-TBPD.M,CAN crude including lease condensate; extraction geography monthly daily-average production,million barrels/day,True
+supply_CAN_change,EIA INTL.57-1-CAN-TBPD.M,CAN adjacent monthly production change,million barrels/day,True
+supply_SAU,EIA INTL.57-1-SAU-TBPD.M,SAU crude including lease condensate; extraction geography monthly daily-average production,million barrels/day,True
+supply_SAU_change,EIA INTL.57-1-SAU-TBPD.M,SAU adjacent monthly production change,million barrels/day,True
+supply_RUS,EIA INTL.57-1-RUS-TBPD.M,RUS crude including lease condensate; extraction geography monthly daily-average production,million barrels/day,True
+supply_RUS_change,EIA INTL.57-1-RUS-TBPD.M,RUS adjacent monthly production change,million barrels/day,True
+supply_IRQ,EIA INTL.57-1-IRQ-TBPD.M,IRQ crude including lease condensate; extraction geography monthly daily-average production,million barrels/day,True
+supply_ARE,EIA INTL.57-1-ARE-TBPD.M,ARE crude including lease condensate; extraction geography monthly daily-average production,million barrels/day,True
+supply_BRA,EIA INTL.57-1-BRA-TBPD.M,BRA crude including lease condensate; extraction geography monthly daily-average production,million barrels/day,True
+supply_NOR,EIA INTL.57-1-NOR-TBPD.M,NOR crude including lease condensate; extraction geography monthly daily-average production,million barrels/day,True
+demand_us_total_petroleum,EIA MTTUPUS2,Disappearance from primary petroleum supply chain; published total includes direct crude use; total_petroleum,million barrels/day,True
+demand_us_total_petroleum_yoy,EIA MTTUPUS2,Same-calendar-month absolute total petroleum products-supplied change,million barrels/day,True
+demand_us_finished_motor_gasoline,EIA MGFUPUS2,Disappearance from primary petroleum supply chain; products supplied; finished_motor_gasoline,million barrels/day,True
+demand_us_distillate_fuel_oil,EIA MDIUPUS2,Disappearance from primary petroleum supply chain; products supplied; distillate_fuel_oil,million barrels/day,True
+demand_us_kerosene_type_jet_fuel,EIA MKJUPUS2,Disappearance from primary petroleum supply chain; products supplied; kerosene_type_jet_fuel,million barrels/day,True
+refinery_us_crude_inputs_refiner_blender,EIA PET.MCRRIUS2.M,Refinery and blender net input of crude oil; separate reporting population from refiner-only inputs.,million barrels/day,True
+refinery_us_gross_inputs,EIA PET.MGIRIUS2.M,"Gross input to atmospheric crude oil distillation units, including crude and other eligible liquid feedstocks.",million barrels/day,True
+refinery_us_utilization,EIA PET.MOPUEUS2.M,"Published gross atmospheric distillation input divided by applicable operable calendar-day capacity, in percent.",percent,True
+refinery_us_operable_capacity,EIA PET.MOCLEUS2.M,"Operating plus qualifying idle atmospheric crude oil distillation capacity, calendar-day basis.",million barrels/day,True
+stocks_us_commercial,EIA WCESTUS1,"Commercial crude oil excluding SPR; refinery, tank farm, pipeline and in-transit primary stocks; excludes lease stocks from January 2005",million barrels,True
+stocks_us_commercial_change,EIA WCESTUS1,"Change between adjacent in-month stock approximations; positive build, negative draw",million barrels,True
+stocks_cushing,EIA W_EPC0_SAX_YCUOK_MBBL,Cushing commercial crude oil excluding SPR; component of PADD 2 and U.S. commercial crude stocks,million barrels,True
+stocks_cushing_change,EIA W_EPC0_SAX_YCUOK_MBBL,"Change between adjacent in-month stock approximations; positive build, negative draw",million barrels,True
+intl_demand_JP,JODI Oil TOTPRODS.TOTDEMO.KBD,JODI TOTDEMO; includes refinery fuel and international bunkers; total includes direct crude/NGL/other use; biofuels included where reported; consult country notes; JP total oil demand,million barrels/day,True
+intl_demand_KR,JODI Oil TOTPRODS.TOTDEMO.KBD,JODI TOTDEMO; includes refinery fuel and international bunkers; total includes direct crude/NGL/other use; biofuels included where reported; consult country notes; KR total oil demand,million barrels/day,True
+intl_demand_DE,JODI Oil TOTPRODS.TOTDEMO.KBD,JODI TOTDEMO; includes refinery fuel and international bunkers; total includes direct crude/NGL/other use; biofuels included where reported; consult country notes; DE total oil demand,million barrels/day,True
+intl_demand_CN,JODI Oil TOTPRODS.TOTDEMO.KBD,JODI TOTDEMO; includes refinery fuel and international bunkers; total includes direct crude/NGL/other use; biofuels included where reported; consult country notes; CN total oil demand,million barrels/day,True
+intl_demand_IN,JODI Oil TOTPRODS.TOTDEMO.KBD,JODI TOTDEMO; includes refinery fuel and international bunkers; total includes direct crude/NGL/other use; biofuels included where reported; consult country notes; IN total oil demand,million barrels/day,True
+intl_demand_GB,JODI Oil TOTPRODS.TOTDEMO.KBD,JODI TOTDEMO; includes refinery fuel and international bunkers; total includes direct crude/NGL/other use; biofuels included where reported; consult country notes; GB total oil demand,million barrels/day,True
+intl_stocks_JP,JODI Oil JODI-OIL.JP.CRUDEOIL.CLOSTLV.KBBL.M,JP crude including lease condensate excluding NGL; primary calendar-month closing stocks,million barrels,True
+intl_stocks_KR,JODI Oil JODI-OIL.KR.CRUDEOIL.CLOSTLV.KBBL.M,KR crude including lease condensate excluding NGL; primary calendar-month closing stocks,million barrels,True
+intl_stocks_DE,JODI Oil JODI-OIL.DE.CRUDEOIL.CLOSTLV.KBBL.M,DE crude including lease condensate excluding NGL; primary calendar-month closing stocks,million barrels,True
+season_sin,Calendar ,Deterministic month-of-year seasonality,unitless,True
+season_cos,Calendar ,Deterministic month-of-year seasonality,unitless,True
+wti_price,EIA RWTC,Monthly mean of available daily Cushing WTI spot observations,USD/barrel,False
+price_lag1,Official EIA RWTC available-daily monthly means,eligible available-daily monthly mean at t-1,dollars/barrel,True
+price_change,EIA RWTC,Current monthly mean minus prior month,USD/barrel,False
+price_change_lag1,Official EIA RWTC available-daily monthly means,monthly dollar change at t-1: price(t-1) minus price(t-2),dollars/barrel,True
+price_change_lag2,Official EIA RWTC available-daily monthly means,monthly dollar change at t-2: price(t-2) minus price(t-3),dollars/barrel,True
+crude_seasonal_pct,EIA MCESTUS1; before2005 WCESTUS1,100*(current/prior_same_calendar_month_5yr_mean-1),percent,True
+cushing_seasonal_pct,EIA W_EPC0_SAX_YCUOK_MBBL,100*(current/prior_same_calendar_month_5yr_mean-1),percent,True
+gasoline_stocks_seasonal_pct,EIA MGTSTUS1,100*(current/prior_same_calendar_month_5yr_mean-1),percent,True
+distillate_stocks_seasonal_pct,EIA MDISTUS1,100*(current/prior_same_calendar_month_5yr_mean-1),percent,True
+crude_stock_build_mbd,EIA MCESTUS1; before2005 WCESTUS1,(stock(t)-stock(t-1))/calendar_days(t),million barrels/day,True
+demand_total_seasonal_pct,EIA MTTUPUS2,100*(current/prior_same_calendar_month_5yr_mean-1),percent,True
+demand_total_yoy3_pct,EIA MTTUPUS2,"100*(mean(t,t-1,t-2)/mean(t-12,t-13,t-14)-1)",percent,True
+demand_gasoline_yoy3_pct,EIA MGFUPUS2,"100*(mean(t,t-1,t-2)/mean(t-12,t-13,t-14)-1)",percent,True
+demand_distillate_yoy3_pct,EIA MDIUPUS2,"100*(mean(t,t-1,t-2)/mean(t-12,t-13,t-14)-1)",percent,True
+demand_jet_yoy3_pct,EIA MKJUPUS2,"100*(mean(t,t-1,t-2)/mean(t-12,t-13,t-14)-1)",percent,True
+north_america_production_change_mbd,EIA INTL.57-1-USA-TBPD.M;INTL.57-1-CAN-TBPD.M,"sum_group_mean(t,t-1,t-2)-sum_group_mean(t-3,t-4,t-5)",million barrels/day,True
+selected_exporter_production_change_mbd,EIA INTL.57-1-SAU-TBPD.M;INTL.57-1-RUS-TBPD.M;INTL.57-1-IRQ-TBPD.M;INTL.57-1-ARE-TBPD.M;INTL.57-1-KWT-TBPD.M;INTL.57-1-IRN-TBPD.M,"sum_group_mean(t,t-1,t-2)-sum_group_mean(t-3,t-4,t-5)",million barrels/day,True
+refinery_crude_seasonal_pct,EIA PET.MCRRIUS2.M,100*(current/seasonal_mean-1),percent,True
+refinery_utilization_seasonal_pp,EIA PET.MOPUEUS2.M,reported_utilization(t)-seasonal_mean,percentage points,True
+global_liquids_balance_mbd,EIA STEO.PAPR_WORLD.M;STEO.PATC_WORLD.M,world_total_liquids_production-world_total_liquids_consumption,million barrels/day,True
+global_liquids_balance_3m_mbd,EIA STEO.PAPR_WORLD.M;STEO.PATC_WORLD.M,"mean(balance(t),balance(t-1),balance(t-2))",million barrels/day,False
+opec_spare_capacity_mbd,EIA STEO.COPS_OPEC.M,published OPEC total spare crude production capacity,million barrels/day,True
+world_ip_yoy3_pct,CPB inpro_out/ipz_w1_qnmi_sp; world production-weighted SA IP excluding construction;2021=100,100*(mean(IP(t:t-2))/mean(IP(t-12:t-14))-1),percent,False
+broad_dollar_month_change_pct,Federal Reserve/FRED TWEXBGSMTH;goods and services broad nominal;Jan2006=100,100*(monthly_avg_broad_index(t)/monthly_avg_broad_index(t-1)-1),percent,False
+geopolitical_threats_log1p,GPRT;Caldara-Iacoviello current recent index;1985-2019=100,log(1+published_index),log1p index,False
+geopolitical_acts_log1p,GPRA;Caldara-Iacoviello current recent index;1985-2019=100,log(1+published_index),log1p index,False
+demand_global_oil,EIA STEO.PATC_WORLD.M,World petroleum and other liquids consumption,million barrels/day,True
+supply_global_liquids,EIA STEO.PAPR_WORLD.M,World petroleum and other liquids production,million barrels/day,True
+stocks_us_gasoline,EIA MGTSTUS1,U.S. motor gasoline stocks,million barrels,True
+stocks_us_distillate,EIA MDISTUS1,U.S. distillate fuel oil stocks,million barrels,True
+us_commercial_crude_stock_change_mb,EIA MCESTUS1 from2005; WCESTUS1 latest-in-month weekly before2005,level(t)-level(t-1),million barrels,True
+us_commercial_crude_stock_change_mb_seasonal_adjusted,EIA MCESTUS1 from2005; WCESTUS1 latest-in-month weekly before2005,"raw_change(t)-mean(raw_change(t-12*k),k=1..5)",million barrels,True
+us_crude_production_change_mbd,EIA INTL.57-1-USA-TBPD.M,level(t)-level(t-1),million barrels/day,True
+us_crude_production_change_mbd_seasonal_adjusted,EIA INTL.57-1-USA-TBPD.M,"raw_change(t)-mean(raw_change(t-12*k),k=1..5)",million barrels/day,True
+us_distillate_stock_change_mb,EIA MDISTUS1,level(t)-level(t-1),million barrels,True
+us_distillate_stock_change_mb_seasonal_adjusted,EIA MDISTUS1,"raw_change(t)-mean(raw_change(t-12*k),k=1..5)",million barrels,True
+us_gasoline_stock_change_mb,EIA MGTSTUS1,level(t)-level(t-1),million barrels,True
+us_gasoline_stock_change_mb_seasonal_adjusted,EIA MGTSTUS1,"raw_change(t)-mean(raw_change(t-12*k),k=1..5)",million barrels,True
+us_products_supplied_change_mbd,EIA MTTUPUS2,level(t)-level(t-1),million barrels/day,True
+us_products_supplied_change_mbd_seasonal_adjusted,EIA MTTUPUS2,"raw_change(t)-mean(raw_change(t-12*k),k=1..5)",million barrels/day,True
+us_refinery_crude_change_mbd,EIA PET.MCRRIUS2.M,level(t)-level(t-1),million barrels/day,True
+us_refinery_crude_change_mbd_seasonal_adjusted,EIA PET.MCRRIUS2.M,"raw_change(t)-mean(raw_change(t-12*k),k=1..5)",million barrels/day,True
+supply_USA__h1,EIA INTL.57-1-USA-TBPD.M; packet mappings in direct_projection_contributions.csv,1 month forward scenario for supply_USA,million barrels/day,True
+supply_USA__h2,EIA INTL.57-1-USA-TBPD.M; packet mappings in direct_projection_contributions.csv,2 month forward scenario for supply_USA,million barrels/day,True
+supply_CAN__h1,EIA INTL.57-1-CAN-TBPD.M; packet mappings in direct_projection_contributions.csv,1 month forward scenario for supply_CAN,million barrels/day,True
+supply_CAN__h2,EIA INTL.57-1-CAN-TBPD.M; packet mappings in direct_projection_contributions.csv,2 month forward scenario for supply_CAN,million barrels/day,True
+supply_SAU__h1,EIA INTL.57-1-SAU-TBPD.M; packet mappings in direct_projection_contributions.csv,1 month forward scenario for supply_SAU,million barrels/day,True
+supply_SAU__h2,EIA INTL.57-1-SAU-TBPD.M; packet mappings in direct_projection_contributions.csv,2 month forward scenario for supply_SAU,million barrels/day,True
+supply_RUS__h1,EIA INTL.57-1-RUS-TBPD.M; packet mappings in direct_projection_contributions.csv,1 month forward scenario for supply_RUS,million barrels/day,True
+supply_RUS__h2,EIA INTL.57-1-RUS-TBPD.M; packet mappings in direct_projection_contributions.csv,2 month forward scenario for supply_RUS,million barrels/day,True
+supply_IRQ__h1,EIA INTL.57-1-IRQ-TBPD.M; packet mappings in direct_projection_contributions.csv,1 month forward scenario for supply_IRQ,million barrels/day,True
+supply_IRQ__h2,EIA INTL.57-1-IRQ-TBPD.M; packet mappings in direct_projection_contributions.csv,2 month forward scenario for supply_IRQ,million barrels/day,True
+supply_ARE__h1,EIA INTL.57-1-ARE-TBPD.M; packet mappings in direct_projection_contributions.csv,1 month forward scenario for supply_ARE,million barrels/day,True
+supply_ARE__h2,EIA INTL.57-1-ARE-TBPD.M; packet mappings in direct_projection_contributions.csv,2 month forward scenario for supply_ARE,million barrels/day,True
+supply_BRA__h1,EIA INTL.57-1-BRA-TBPD.M; packet mappings in direct_projection_contributions.csv,1 month forward scenario for supply_BRA,million barrels/day,True
+supply_BRA__h2,EIA INTL.57-1-BRA-TBPD.M; packet mappings in direct_projection_contributions.csv,2 month forward scenario for supply_BRA,million barrels/day,True
+supply_NOR__h1,EIA INTL.57-1-NOR-TBPD.M; packet mappings in direct_projection_contributions.csv,1 month forward scenario for supply_NOR,million barrels/day,True
+supply_NOR__h2,EIA INTL.57-1-NOR-TBPD.M; packet mappings in direct_projection_contributions.csv,2 month forward scenario for supply_NOR,million barrels/day,True
+demand_us_total_petroleum__h1,EIA MTTUPUS2; packet mappings in direct_projection_contributions.csv,1 month forward scenario for demand_us_total_petroleum,million barrels/day,True
+demand_us_total_petroleum__h2,EIA MTTUPUS2; packet mappings in direct_projection_contributions.csv,2 month forward scenario for demand_us_total_petroleum,million barrels/day,True
+demand_us_finished_motor_gasoline__h1,EIA MGFUPUS2; packet mappings in direct_projection_contributions.csv,1 month forward scenario for demand_us_finished_motor_gasoline,million barrels/day,True
+demand_us_finished_motor_gasoline__h2,EIA MGFUPUS2; packet mappings in direct_projection_contributions.csv,2 month forward scenario for demand_us_finished_motor_gasoline,million barrels/day,True
+demand_us_distillate_fuel_oil__h1,EIA MDIUPUS2; packet mappings in direct_projection_contributions.csv,1 month forward scenario for demand_us_distillate_fuel_oil,million barrels/day,True
+demand_us_distillate_fuel_oil__h2,EIA MDIUPUS2; packet mappings in direct_projection_contributions.csv,2 month forward scenario for demand_us_distillate_fuel_oil,million barrels/day,True
+demand_us_kerosene_type_jet_fuel__h1,EIA MKJUPUS2; packet mappings in direct_projection_contributions.csv,1 month forward scenario for demand_us_kerosene_type_jet_fuel,million barrels/day,True
+demand_us_kerosene_type_jet_fuel__h2,EIA MKJUPUS2; packet mappings in direct_projection_contributions.csv,2 month forward scenario for demand_us_kerosene_type_jet_fuel,million barrels/day,True
+refinery_us_crude_inputs_refiner_blender__h1,EIA PET.MCRRIUS2.M; packet mappings in direct_projection_contributions.csv,1 month forward scenario for refinery_us_crude_inputs_refiner_blender,million barrels/day,True
+refinery_us_crude_inputs_refiner_blender__h2,EIA PET.MCRRIUS2.M; packet mappings in direct_projection_contributions.csv,2 month forward scenario for refinery_us_crude_inputs_refiner_blender,million barrels/day,True
+refinery_us_gross_inputs__h1,EIA PET.MGIRIUS2.M; packet mappings in direct_projection_contributions.csv,1 month forward scenario for refinery_us_gross_inputs,million barrels/day,True
+refinery_us_gross_inputs__h2,EIA PET.MGIRIUS2.M; packet mappings in direct_projection_contributions.csv,2 month forward scenario for refinery_us_gross_inputs,million barrels/day,True
+refinery_us_utilization__h1,EIA PET.MOPUEUS2.M; packet mappings in direct_projection_contributions.csv,1 month forward scenario for refinery_us_utilization,percent,True
+refinery_us_utilization__h2,EIA PET.MOPUEUS2.M; packet mappings in direct_projection_contributions.csv,2 month forward scenario for refinery_us_utilization,percent,True
+refinery_us_operable_capacity__h1,EIA PET.MOCLEUS2.M; packet mappings in direct_projection_contributions.csv,1 month forward scenario for refinery_us_operable_capacity,million barrels/day,True
+refinery_us_operable_capacity__h2,EIA PET.MOCLEUS2.M; packet mappings in direct_projection_contributions.csv,2 month forward scenario for refinery_us_operable_capacity,million barrels/day,True
+stocks_us_commercial__h1,EIA WCESTUS1; packet mappings in direct_projection_contributions.csv,1 month forward scenario for stocks_us_commercial,million barrels,True
+stocks_us_commercial__h2,EIA WCESTUS1; packet mappings in direct_projection_contributions.csv,2 month forward scenario for stocks_us_commercial,million barrels,True
+intl_demand_JP__h1,JODI Oil TOTPRODS.TOTDEMO.KBD; packet mappings in direct_projection_contributions.csv,1 month forward scenario for intl_demand_JP,million barrels/day,True
+intl_demand_JP__h2,JODI Oil TOTPRODS.TOTDEMO.KBD; packet mappings in direct_projection_contributions.csv,2 month forward scenario for intl_demand_JP,million barrels/day,True
+intl_demand_DE__h1,JODI Oil TOTPRODS.TOTDEMO.KBD; packet mappings in direct_projection_contributions.csv,1 month forward scenario for intl_demand_DE,million barrels/day,True
+intl_demand_DE__h2,JODI Oil TOTPRODS.TOTDEMO.KBD; packet mappings in direct_projection_contributions.csv,2 month forward scenario for intl_demand_DE,million barrels/day,True
+intl_demand_CN__h1,JODI Oil TOTPRODS.TOTDEMO.KBD; packet mappings in direct_projection_contributions.csv,1 month forward scenario for intl_demand_CN,million barrels/day,True
+intl_demand_CN__h2,JODI Oil TOTPRODS.TOTDEMO.KBD; packet mappings in direct_projection_contributions.csv,2 month forward scenario for intl_demand_CN,million barrels/day,True
+intl_demand_IN__h1,JODI Oil TOTPRODS.TOTDEMO.KBD; packet mappings in direct_projection_contributions.csv,1 month forward scenario for intl_demand_IN,million barrels/day,True
+intl_demand_IN__h2,JODI Oil TOTPRODS.TOTDEMO.KBD; packet mappings in direct_projection_contributions.csv,2 month forward scenario for intl_demand_IN,million barrels/day,True
+intl_stocks_JP__h1,JODI Oil JODI-OIL.JP.CRUDEOIL.CLOSTLV.KBBL.M; packet mappings in direct_projection_contributions.csv,1 month forward scenario for intl_stocks_JP,million barrels,True
+intl_stocks_JP__h2,JODI Oil JODI-OIL.JP.CRUDEOIL.CLOSTLV.KBBL.M; packet mappings in direct_projection_contributions.csv,2 month forward scenario for intl_stocks_JP,million barrels,True
+global_liquids_balance_mbd__h1,EIA STEO.PAPR_WORLD.M;STEO.PATC_WORLD.M; packet mappings in direct_projection_contributions.csv,1 month forward scenario for global_liquids_balance_mbd,million barrels/day,True
+global_liquids_balance_mbd__h2,EIA STEO.PAPR_WORLD.M;STEO.PATC_WORLD.M; packet mappings in direct_projection_contributions.csv,2 month forward scenario for global_liquids_balance_mbd,million barrels/day,True
+opec_spare_capacity_mbd__h1,EIA STEO.COPS_OPEC.M; packet mappings in direct_projection_contributions.csv,1 month forward scenario for opec_spare_capacity_mbd,million barrels/day,True
+opec_spare_capacity_mbd__h2,EIA STEO.COPS_OPEC.M; packet mappings in direct_projection_contributions.csv,2 month forward scenario for opec_spare_capacity_mbd,million barrels/day,True
+demand_global_oil__h1,EIA STEO.PATC_WORLD.M; packet mappings in direct_projection_contributions.csv,1 month forward scenario for demand_global_oil,million barrels/day,True
+demand_global_oil__h2,EIA STEO.PATC_WORLD.M; packet mappings in direct_projection_contributions.csv,2 month forward scenario for demand_global_oil,million barrels/day,True
+supply_global_liquids__h1,EIA STEO.PAPR_WORLD.M; packet mappings in direct_projection_contributions.csv,1 month forward scenario for supply_global_liquids,million barrels/day,True
+supply_global_liquids__h2,EIA STEO.PAPR_WORLD.M; packet mappings in direct_projection_contributions.csv,2 month forward scenario for supply_global_liquids,million barrels/day,True
+stocks_us_gasoline__h1,EIA MGTSTUS1; packet mappings in direct_projection_contributions.csv,1 month forward scenario for stocks_us_gasoline,million barrels,True
+stocks_us_gasoline__h2,EIA MGTSTUS1; packet mappings in direct_projection_contributions.csv,2 month forward scenario for stocks_us_gasoline,million barrels,True
+stocks_us_distillate__h1,EIA MDISTUS1; packet mappings in direct_projection_contributions.csv,1 month forward scenario for stocks_us_distillate,million barrels,True
+stocks_us_distillate__h2,EIA MDISTUS1; packet mappings in direct_projection_contributions.csv,2 month forward scenario for stocks_us_distillate,million barrels,True
+packet_ARE_crude_supply_change_million_barrels_day_absolute_h1,"IEA, OPEC, SPA","Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_ARE_crude_supply_change_million_barrels_day_absolute_h1_present,"IEA, OPEC, SPA",Presence indicator for packet_ARE_crude_supply_change_million_barrels_day_absolute_h1,flag,True
+packet_ARE_crude_supply_change_million_barrels_day_absolute_h2,"IEA, OPEC, SPA","Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_ARE_crude_supply_change_million_barrels_day_absolute_h2_present,"IEA, OPEC, SPA",Presence indicator for packet_ARE_crude_supply_change_million_barrels_day_absolute_h2,flag,True
+packet_ARE_crude_supply_direction_direction_h1,OPEC,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_ARE_crude_supply_direction_direction_h1_present,OPEC,Presence indicator for packet_ARE_crude_supply_direction_direction_h1,flag,True
+packet_ARE_crude_supply_direction_direction_h2,Paired horizon (no contribution),"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_ARE_crude_supply_direction_direction_h2_present,Paired horizon (no contribution),Presence indicator for packet_ARE_crude_supply_direction_direction_h2,flag,True
+packet_ARE_crude_supply_level_million_barrels_day_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_ARE_crude_supply_level_million_barrels_day_absolute_h1_present,EIA,Presence indicator for packet_ARE_crude_supply_level_million_barrels_day_absolute_h1,flag,True
+packet_ARE_crude_supply_level_million_barrels_day_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_ARE_crude_supply_level_million_barrels_day_absolute_h2_present,EIA,Presence indicator for packet_ARE_crude_supply_level_million_barrels_day_absolute_h2,flag,True
+packet_ARE_production_capacity_level_million_barrels_day_absolute_h1,SPA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_ARE_production_capacity_level_million_barrels_day_absolute_h1_present,SPA,Presence indicator for packet_ARE_production_capacity_level_million_barrels_day_absolute_h1,flag,True
+packet_ARE_production_capacity_level_million_barrels_day_absolute_h2,SPA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_ARE_production_capacity_level_million_barrels_day_absolute_h2_present,SPA,Presence indicator for packet_ARE_production_capacity_level_million_barrels_day_absolute_h2,flag,True
+packet_BRA_crude_supply_change_million_barrels_day_absolute_h1,"EIA, OPEC","Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_BRA_crude_supply_change_million_barrels_day_absolute_h1_present,"EIA, OPEC",Presence indicator for packet_BRA_crude_supply_change_million_barrels_day_absolute_h1,flag,True
+packet_BRA_crude_supply_change_million_barrels_day_absolute_h2,"EIA, OPEC","Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_BRA_crude_supply_change_million_barrels_day_absolute_h2_present,"EIA, OPEC",Presence indicator for packet_BRA_crude_supply_change_million_barrels_day_absolute_h2,flag,True
+packet_BRA_crude_supply_direction_direction_h1,OPEC,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_BRA_crude_supply_direction_direction_h1_present,OPEC,Presence indicator for packet_BRA_crude_supply_direction_direction_h1,flag,True
+packet_BRA_crude_supply_direction_direction_h2,Paired horizon (no contribution),"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_BRA_crude_supply_direction_direction_h2_present,Paired horizon (no contribution),Presence indicator for packet_BRA_crude_supply_direction_direction_h2,flag,True
+packet_BRA_crude_supply_level_million_barrels_day_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_BRA_crude_supply_level_million_barrels_day_absolute_h1_present,EIA,Presence indicator for packet_BRA_crude_supply_level_million_barrels_day_absolute_h1,flag,True
+packet_BRA_crude_supply_level_million_barrels_day_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_BRA_crude_supply_level_million_barrels_day_absolute_h2_present,EIA,Presence indicator for packet_BRA_crude_supply_level_million_barrels_day_absolute_h2,flag,True
+packet_CAN_crude_supply_change_million_barrels_day_absolute_h1,"EIA, OPEC","Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_CAN_crude_supply_change_million_barrels_day_absolute_h1_present,"EIA, OPEC",Presence indicator for packet_CAN_crude_supply_change_million_barrels_day_absolute_h1,flag,True
+packet_CAN_crude_supply_change_million_barrels_day_absolute_h2,"EIA, OPEC","Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_CAN_crude_supply_change_million_barrels_day_absolute_h2_present,"EIA, OPEC",Presence indicator for packet_CAN_crude_supply_change_million_barrels_day_absolute_h2,flag,True
+packet_CAN_crude_supply_direction_direction_h1,OPEC,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_CAN_crude_supply_direction_direction_h1_present,OPEC,Presence indicator for packet_CAN_crude_supply_direction_direction_h1,flag,True
+packet_CAN_crude_supply_direction_direction_h2,Paired horizon (no contribution),"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_CAN_crude_supply_direction_direction_h2_present,Paired horizon (no contribution),Presence indicator for packet_CAN_crude_supply_direction_direction_h2,flag,True
+packet_CAN_crude_supply_level_million_barrels_day_absolute_h1,IEA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_CAN_crude_supply_level_million_barrels_day_absolute_h1_present,IEA,Presence indicator for packet_CAN_crude_supply_level_million_barrels_day_absolute_h1,flag,True
+packet_CAN_crude_supply_level_million_barrels_day_absolute_h2,IEA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_CAN_crude_supply_level_million_barrels_day_absolute_h2_present,IEA,Presence indicator for packet_CAN_crude_supply_level_million_barrels_day_absolute_h2,flag,True
+packet_CAN_liquids_supply_level_million_barrels_day_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_CAN_liquids_supply_level_million_barrels_day_absolute_h1_present,EIA,Presence indicator for packet_CAN_liquids_supply_level_million_barrels_day_absolute_h1,flag,True
+packet_CAN_liquids_supply_level_million_barrels_day_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_CAN_liquids_supply_level_million_barrels_day_absolute_h2_present,EIA,Presence indicator for packet_CAN_liquids_supply_level_million_barrels_day_absolute_h2,flag,True
+packet_CN_jet_demand_direction_direction_h1,Paired horizon (no contribution),"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_CN_jet_demand_direction_direction_h1_present,Paired horizon (no contribution),Presence indicator for packet_CN_jet_demand_direction_direction_h1,flag,True
+packet_CN_jet_demand_direction_direction_h2,Paired horizon (no contribution),"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_CN_jet_demand_direction_direction_h2_present,Paired horizon (no contribution),Presence indicator for packet_CN_jet_demand_direction_direction_h2,flag,True
+packet_CN_liquids_supply_level_million_barrels_day_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_CN_liquids_supply_level_million_barrels_day_absolute_h1_present,EIA,Presence indicator for packet_CN_liquids_supply_level_million_barrels_day_absolute_h1,flag,True
+packet_CN_liquids_supply_level_million_barrels_day_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_CN_liquids_supply_level_million_barrels_day_absolute_h2_present,EIA,Presence indicator for packet_CN_liquids_supply_level_million_barrels_day_absolute_h2,flag,True
+packet_CN_oil_demand_change_million_barrels_day_absolute_h1,"EIA, IEA","Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_CN_oil_demand_change_million_barrels_day_absolute_h1_present,"EIA, IEA",Presence indicator for packet_CN_oil_demand_change_million_barrels_day_absolute_h1,flag,True
+packet_CN_oil_demand_change_million_barrels_day_absolute_h2,"EIA, IEA","Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_CN_oil_demand_change_million_barrels_day_absolute_h2_present,"EIA, IEA",Presence indicator for packet_CN_oil_demand_change_million_barrels_day_absolute_h2,flag,True
+packet_CN_oil_demand_level_million_barrels_day_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_CN_oil_demand_level_million_barrels_day_absolute_h1_present,EIA,Presence indicator for packet_CN_oil_demand_level_million_barrels_day_absolute_h1,flag,True
+packet_CN_oil_demand_level_million_barrels_day_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_CN_oil_demand_level_million_barrels_day_absolute_h2_present,EIA,Presence indicator for packet_CN_oil_demand_level_million_barrels_day_absolute_h2,flag,True
+packet_FRA_refinery_crude_inputs_level_million_barrels_absolute_h1,SPA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_FRA_refinery_crude_inputs_level_million_barrels_absolute_h1_present,SPA,Presence indicator for packet_FRA_refinery_crude_inputs_level_million_barrels_absolute_h1,flag,True
+packet_FRA_refinery_crude_inputs_level_million_barrels_absolute_h2,SPA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_FRA_refinery_crude_inputs_level_million_barrels_absolute_h2_present,SPA,Presence indicator for packet_FRA_refinery_crude_inputs_level_million_barrels_absolute_h2,flag,True
+packet_IN_oil_demand_change_million_barrels_day_absolute_h1,"EIA, IEA","Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_IN_oil_demand_change_million_barrels_day_absolute_h1_present,"EIA, IEA",Presence indicator for packet_IN_oil_demand_change_million_barrels_day_absolute_h1,flag,True
+packet_IN_oil_demand_change_million_barrels_day_absolute_h2,"EIA, IEA","Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_IN_oil_demand_change_million_barrels_day_absolute_h2_present,"EIA, IEA",Presence indicator for packet_IN_oil_demand_change_million_barrels_day_absolute_h2,flag,True
+packet_IN_oil_demand_level_million_barrels_day_absolute_h1,Paired horizon (no contribution),"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_IN_oil_demand_level_million_barrels_day_absolute_h1_present,Paired horizon (no contribution),Presence indicator for packet_IN_oil_demand_level_million_barrels_day_absolute_h1,flag,True
+packet_IN_oil_demand_level_million_barrels_day_absolute_h2,Paired horizon (no contribution),"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_IN_oil_demand_level_million_barrels_day_absolute_h2_present,Paired horizon (no contribution),Presence indicator for packet_IN_oil_demand_level_million_barrels_day_absolute_h2,flag,True
+packet_IRN_crude_supply_change_million_barrels_day_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_IRN_crude_supply_change_million_barrels_day_absolute_h1_present,EIA,Presence indicator for packet_IRN_crude_supply_change_million_barrels_day_absolute_h1,flag,True
+packet_IRN_crude_supply_change_million_barrels_day_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_IRN_crude_supply_change_million_barrels_day_absolute_h2_present,EIA,Presence indicator for packet_IRN_crude_supply_change_million_barrels_day_absolute_h2,flag,True
+packet_IRN_crude_supply_level_million_barrels_day_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_IRN_crude_supply_level_million_barrels_day_absolute_h1_present,EIA,Presence indicator for packet_IRN_crude_supply_level_million_barrels_day_absolute_h1,flag,True
+packet_IRN_crude_supply_level_million_barrels_day_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_IRN_crude_supply_level_million_barrels_day_absolute_h2_present,EIA,Presence indicator for packet_IRN_crude_supply_level_million_barrels_day_absolute_h2,flag,True
+packet_IRN_oil_demand_direction_direction_h1,IEA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_IRN_oil_demand_direction_direction_h1_present,IEA,Presence indicator for packet_IRN_oil_demand_direction_direction_h1,flag,True
+packet_IRN_oil_demand_direction_direction_h2,IEA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_IRN_oil_demand_direction_direction_h2_present,IEA,Presence indicator for packet_IRN_oil_demand_direction_direction_h2,flag,True
+packet_IRN_production_capacity_change_million_barrels_absolute_h1,IEA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_IRN_production_capacity_change_million_barrels_absolute_h1_present,IEA,Presence indicator for packet_IRN_production_capacity_change_million_barrels_absolute_h1,flag,True
+packet_IRN_production_capacity_change_million_barrels_absolute_h2,IEA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_IRN_production_capacity_change_million_barrels_absolute_h2_present,IEA,Presence indicator for packet_IRN_production_capacity_change_million_barrels_absolute_h2,flag,True
+packet_IRQ_crude_supply_change_million_barrels_day_absolute_h1,OPEC,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_IRQ_crude_supply_change_million_barrels_day_absolute_h1_present,OPEC,Presence indicator for packet_IRQ_crude_supply_change_million_barrels_day_absolute_h1,flag,True
+packet_IRQ_crude_supply_change_million_barrels_day_absolute_h2,OPEC,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_IRQ_crude_supply_change_million_barrels_day_absolute_h2_present,OPEC,Presence indicator for packet_IRQ_crude_supply_change_million_barrels_day_absolute_h2,flag,True
+packet_IRQ_crude_supply_direction_direction_h1,OPEC,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_IRQ_crude_supply_direction_direction_h1_present,OPEC,Presence indicator for packet_IRQ_crude_supply_direction_direction_h1,flag,True
+packet_IRQ_crude_supply_direction_direction_h2,Paired horizon (no contribution),"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_IRQ_crude_supply_direction_direction_h2_present,Paired horizon (no contribution),Presence indicator for packet_IRQ_crude_supply_direction_direction_h2,flag,True
+packet_IRQ_crude_supply_level_million_barrels_day_absolute_h1,SPA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_IRQ_crude_supply_level_million_barrels_day_absolute_h1_present,SPA,Presence indicator for packet_IRQ_crude_supply_level_million_barrels_day_absolute_h1,flag,True
+packet_IRQ_crude_supply_level_million_barrels_day_absolute_h2,Paired horizon (no contribution),"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_IRQ_crude_supply_level_million_barrels_day_absolute_h2_present,Paired horizon (no contribution),Presence indicator for packet_IRQ_crude_supply_level_million_barrels_day_absolute_h2,flag,True
+packet_IRQ_oil_demand_level_million_barrels_day_absolute_h1,OPEC,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_IRQ_oil_demand_level_million_barrels_day_absolute_h1_present,OPEC,Presence indicator for packet_IRQ_oil_demand_level_million_barrels_day_absolute_h1,flag,True
+packet_IRQ_oil_demand_level_million_barrels_day_absolute_h2,OPEC,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_IRQ_oil_demand_level_million_barrels_day_absolute_h2_present,OPEC,Presence indicator for packet_IRQ_oil_demand_level_million_barrels_day_absolute_h2,flag,True
+packet_IRQ_production_capacity_change_million_barrels_absolute_h1,IEA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_IRQ_production_capacity_change_million_barrels_absolute_h1_present,IEA,Presence indicator for packet_IRQ_production_capacity_change_million_barrels_absolute_h1,flag,True
+packet_IRQ_production_capacity_change_million_barrels_absolute_h2,IEA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_IRQ_production_capacity_change_million_barrels_absolute_h2_present,IEA,Presence indicator for packet_IRQ_production_capacity_change_million_barrels_absolute_h2,flag,True
+packet_JP_oil_demand_level_million_barrels_day_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_JP_oil_demand_level_million_barrels_day_absolute_h1_present,EIA,Presence indicator for packet_JP_oil_demand_level_million_barrels_day_absolute_h1,flag,True
+packet_JP_oil_demand_level_million_barrels_day_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_JP_oil_demand_level_million_barrels_day_absolute_h2_present,EIA,Presence indicator for packet_JP_oil_demand_level_million_barrels_day_absolute_h2,flag,True
+packet_JP_oil_imports_level_million_barrels_day_absolute_h1,"EIA, IEA","Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_JP_oil_imports_level_million_barrels_day_absolute_h1_present,"EIA, IEA",Presence indicator for packet_JP_oil_imports_level_million_barrels_day_absolute_h1,flag,True
+packet_JP_oil_imports_level_million_barrels_day_absolute_h2,"EIA, IEA","Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_JP_oil_imports_level_million_barrels_day_absolute_h2_present,"EIA, IEA",Presence indicator for packet_JP_oil_imports_level_million_barrels_day_absolute_h2,flag,True
+packet_KWT_crude_supply_change_million_barrels_absolute_h1,SPA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_KWT_crude_supply_change_million_barrels_absolute_h1_present,SPA,Presence indicator for packet_KWT_crude_supply_change_million_barrels_absolute_h1,flag,True
+packet_KWT_crude_supply_change_million_barrels_absolute_h2,Paired horizon (no contribution),"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_KWT_crude_supply_change_million_barrels_absolute_h2_present,Paired horizon (no contribution),Presence indicator for packet_KWT_crude_supply_change_million_barrels_absolute_h2,flag,True
+packet_LBY_production_capacity_level_million_barrels_day_absolute_h1,IEA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_LBY_production_capacity_level_million_barrels_day_absolute_h1_present,IEA,Presence indicator for packet_LBY_production_capacity_level_million_barrels_day_absolute_h1,flag,True
+packet_LBY_production_capacity_level_million_barrels_day_absolute_h2,IEA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_LBY_production_capacity_level_million_barrels_day_absolute_h2_present,IEA,Presence indicator for packet_LBY_production_capacity_level_million_barrels_day_absolute_h2,flag,True
+packet_MEX_crude_supply_change_million_barrels_day_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_MEX_crude_supply_change_million_barrels_day_absolute_h1_present,EIA,Presence indicator for packet_MEX_crude_supply_change_million_barrels_day_absolute_h1,flag,True
+packet_MEX_crude_supply_change_million_barrels_day_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_MEX_crude_supply_change_million_barrels_day_absolute_h2_present,EIA,Presence indicator for packet_MEX_crude_supply_change_million_barrels_day_absolute_h2,flag,True
+packet_MEX_crude_supply_level_million_barrels_day_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_MEX_crude_supply_level_million_barrels_day_absolute_h1_present,EIA,Presence indicator for packet_MEX_crude_supply_level_million_barrels_day_absolute_h1,flag,True
+packet_MEX_crude_supply_level_million_barrels_day_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_MEX_crude_supply_level_million_barrels_day_absolute_h2_present,EIA,Presence indicator for packet_MEX_crude_supply_level_million_barrels_day_absolute_h2,flag,True
+packet_NOR_crude_supply_change_million_barrels_day_absolute_h1,"EIA, OPEC","Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_NOR_crude_supply_change_million_barrels_day_absolute_h1_present,"EIA, OPEC",Presence indicator for packet_NOR_crude_supply_change_million_barrels_day_absolute_h1,flag,True
+packet_NOR_crude_supply_change_million_barrels_day_absolute_h2,"EIA, OPEC","Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_NOR_crude_supply_change_million_barrels_day_absolute_h2_present,"EIA, OPEC",Presence indicator for packet_NOR_crude_supply_change_million_barrels_day_absolute_h2,flag,True
+packet_NOR_crude_supply_direction_direction_h1,OPEC,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_NOR_crude_supply_direction_direction_h1_present,OPEC,Presence indicator for packet_NOR_crude_supply_direction_direction_h1,flag,True
+packet_NOR_crude_supply_direction_direction_h2,Paired horizon (no contribution),"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_NOR_crude_supply_direction_direction_h2_present,Paired horizon (no contribution),Presence indicator for packet_NOR_crude_supply_direction_direction_h2,flag,True
+packet_NOR_crude_supply_level_million_barrels_day_absolute_h1,"EIA, IEA","Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_NOR_crude_supply_level_million_barrels_day_absolute_h1_present,"EIA, IEA",Presence indicator for packet_NOR_crude_supply_level_million_barrels_day_absolute_h1,flag,True
+packet_NOR_crude_supply_level_million_barrels_day_absolute_h2,"EIA, IEA","Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_NOR_crude_supply_level_million_barrels_day_absolute_h2_present,"EIA, IEA",Presence indicator for packet_NOR_crude_supply_level_million_barrels_day_absolute_h2,flag,True
+packet_OMN_refinery_capacity_level_million_barrels_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_OMN_refinery_capacity_level_million_barrels_absolute_h1_present,EIA,Presence indicator for packet_OMN_refinery_capacity_level_million_barrels_absolute_h1,flag,True
+packet_OMN_refinery_capacity_level_million_barrels_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_OMN_refinery_capacity_level_million_barrels_absolute_h2_present,EIA,Presence indicator for packet_OMN_refinery_capacity_level_million_barrels_absolute_h2,flag,True
+packet_OMN_refinery_capacity_level_million_barrels_day_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_OMN_refinery_capacity_level_million_barrels_day_absolute_h1_present,EIA,Presence indicator for packet_OMN_refinery_capacity_level_million_barrels_day_absolute_h1,flag,True
+packet_OMN_refinery_capacity_level_million_barrels_day_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_OMN_refinery_capacity_level_million_barrels_day_absolute_h2_present,EIA,Presence indicator for packet_OMN_refinery_capacity_level_million_barrels_day_absolute_h2,flag,True
+packet_RUS_crude_supply_change_million_barrels_day_absolute_h1,"EIA, OPEC","Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_RUS_crude_supply_change_million_barrels_day_absolute_h1_present,"EIA, OPEC",Presence indicator for packet_RUS_crude_supply_change_million_barrels_day_absolute_h1,flag,True
+packet_RUS_crude_supply_change_million_barrels_day_absolute_h2,"EIA, OPEC","Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_RUS_crude_supply_change_million_barrels_day_absolute_h2_present,"EIA, OPEC",Presence indicator for packet_RUS_crude_supply_change_million_barrels_day_absolute_h2,flag,True
+packet_RUS_crude_supply_direction_direction_h1,OPEC,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_RUS_crude_supply_direction_direction_h1_present,OPEC,Presence indicator for packet_RUS_crude_supply_direction_direction_h1,flag,True
+packet_RUS_crude_supply_direction_direction_h2,Paired horizon (no contribution),"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_RUS_crude_supply_direction_direction_h2_present,Paired horizon (no contribution),Presence indicator for packet_RUS_crude_supply_direction_direction_h2,flag,True
+packet_RUS_crude_supply_level_million_barrels_day_absolute_h1,"EIA, OPEC","Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_RUS_crude_supply_level_million_barrels_day_absolute_h1_present,"EIA, OPEC",Presence indicator for packet_RUS_crude_supply_level_million_barrels_day_absolute_h1,flag,True
+packet_RUS_crude_supply_level_million_barrels_day_absolute_h2,"EIA, OPEC","Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_RUS_crude_supply_level_million_barrels_day_absolute_h2_present,"EIA, OPEC",Presence indicator for packet_RUS_crude_supply_level_million_barrels_day_absolute_h2,flag,True
+packet_RUS_liquids_supply_level_million_barrels_day_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_RUS_liquids_supply_level_million_barrels_day_absolute_h1_present,EIA,Presence indicator for packet_RUS_liquids_supply_level_million_barrels_day_absolute_h1,flag,True
+packet_RUS_liquids_supply_level_million_barrels_day_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_RUS_liquids_supply_level_million_barrels_day_absolute_h2_present,EIA,Presence indicator for packet_RUS_liquids_supply_level_million_barrels_day_absolute_h2,flag,True
+packet_RUS_production_policy_cut_policy_million_barrels_day_absolute_h1,SPA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_RUS_production_policy_cut_policy_million_barrels_day_absolute_h1_present,SPA,Presence indicator for packet_RUS_production_policy_cut_policy_million_barrels_day_absolute_h1,flag,True
+packet_RUS_production_policy_cut_policy_million_barrels_day_absolute_h2,SPA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_RUS_production_policy_cut_policy_million_barrels_day_absolute_h2_present,SPA,Presence indicator for packet_RUS_production_policy_cut_policy_million_barrels_day_absolute_h2,flag,True
+packet_SAU_crude_supply_change_million_barrels_day_absolute_h1,"EIA, OPEC","Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_SAU_crude_supply_change_million_barrels_day_absolute_h1_present,"EIA, OPEC",Presence indicator for packet_SAU_crude_supply_change_million_barrels_day_absolute_h1,flag,True
+packet_SAU_crude_supply_change_million_barrels_day_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_SAU_crude_supply_change_million_barrels_day_absolute_h2_present,EIA,Presence indicator for packet_SAU_crude_supply_change_million_barrels_day_absolute_h2,flag,True
+packet_SAU_crude_supply_direction_direction_h1,"OPEC, SPA","Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_SAU_crude_supply_direction_direction_h1_present,"OPEC, SPA",Presence indicator for packet_SAU_crude_supply_direction_direction_h1,flag,True
+packet_SAU_crude_supply_direction_direction_h2,SPA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_SAU_crude_supply_direction_direction_h2_present,SPA,Presence indicator for packet_SAU_crude_supply_direction_direction_h2,flag,True
+packet_SAU_crude_supply_level_million_barrels_absolute_h1,SPA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_SAU_crude_supply_level_million_barrels_absolute_h1_present,SPA,Presence indicator for packet_SAU_crude_supply_level_million_barrels_absolute_h1,flag,True
+packet_SAU_crude_supply_level_million_barrels_absolute_h2,SPA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_SAU_crude_supply_level_million_barrels_absolute_h2_present,SPA,Presence indicator for packet_SAU_crude_supply_level_million_barrels_absolute_h2,flag,True
+packet_SAU_crude_supply_level_million_barrels_day_absolute_h1,"EIA, OPEC, SPA","Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_SAU_crude_supply_level_million_barrels_day_absolute_h1_present,"EIA, OPEC, SPA",Presence indicator for packet_SAU_crude_supply_level_million_barrels_day_absolute_h1,flag,True
+packet_SAU_crude_supply_level_million_barrels_day_absolute_h2,"EIA, OPEC, SPA","Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_SAU_crude_supply_level_million_barrels_day_absolute_h2_present,"EIA, OPEC, SPA",Presence indicator for packet_SAU_crude_supply_level_million_barrels_day_absolute_h2,flag,True
+packet_SAU_oil_demand_direction_direction_h1,SPA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_SAU_oil_demand_direction_direction_h1_present,SPA,Presence indicator for packet_SAU_oil_demand_direction_direction_h1,flag,True
+packet_SAU_oil_demand_direction_direction_h2,SPA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_SAU_oil_demand_direction_direction_h2_present,SPA,Presence indicator for packet_SAU_oil_demand_direction_direction_h2,flag,True
+packet_SAU_oil_demand_revision_million_barrels_day_absolute_h1,IEA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_SAU_oil_demand_revision_million_barrels_day_absolute_h1_present,IEA,Presence indicator for packet_SAU_oil_demand_revision_million_barrels_day_absolute_h1,flag,True
+packet_SAU_oil_demand_revision_million_barrels_day_absolute_h2,IEA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_SAU_oil_demand_revision_million_barrels_day_absolute_h2_present,IEA,Presence indicator for packet_SAU_oil_demand_revision_million_barrels_day_absolute_h2,flag,True
+packet_SAU_production_capacity_change_million_barrels_day_absolute_h1,SPA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_SAU_production_capacity_change_million_barrels_day_absolute_h1_present,SPA,Presence indicator for packet_SAU_production_capacity_change_million_barrels_day_absolute_h1,flag,True
+packet_SAU_production_capacity_change_million_barrels_day_absolute_h2,SPA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_SAU_production_capacity_change_million_barrels_day_absolute_h2_present,SPA,Presence indicator for packet_SAU_production_capacity_change_million_barrels_day_absolute_h2,flag,True
+packet_SAU_production_capacity_direction_direction_h1,SPA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_SAU_production_capacity_direction_direction_h1_present,SPA,Presence indicator for packet_SAU_production_capacity_direction_direction_h1,flag,True
+packet_SAU_production_capacity_direction_direction_h2,SPA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_SAU_production_capacity_direction_direction_h2_present,SPA,Presence indicator for packet_SAU_production_capacity_direction_direction_h2,flag,True
+packet_SAU_production_capacity_level_million_barrels_day_absolute_h1,SPA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_SAU_production_capacity_level_million_barrels_day_absolute_h1_present,SPA,Presence indicator for packet_SAU_production_capacity_level_million_barrels_day_absolute_h1,flag,True
+packet_SAU_production_capacity_level_million_barrels_day_absolute_h2,SPA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_SAU_production_capacity_level_million_barrels_day_absolute_h2_present,SPA,Presence indicator for packet_SAU_production_capacity_level_million_barrels_day_absolute_h2,flag,True
+packet_SAU_production_policy_cut_direction_direction_h1,SPA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_SAU_production_policy_cut_direction_direction_h1_present,SPA,Presence indicator for packet_SAU_production_policy_cut_direction_direction_h1,flag,True
+packet_SAU_production_policy_cut_direction_direction_h2,SPA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_SAU_production_policy_cut_direction_direction_h2_present,SPA,Presence indicator for packet_SAU_production_policy_cut_direction_direction_h2,flag,True
+packet_SAU_production_policy_cut_policy_million_barrels_absolute_h1,SPA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_SAU_production_policy_cut_policy_million_barrels_absolute_h1_present,SPA,Presence indicator for packet_SAU_production_policy_cut_policy_million_barrels_absolute_h1,flag,True
+packet_SAU_production_policy_cut_policy_million_barrels_absolute_h2,Paired horizon (no contribution),"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_SAU_production_policy_cut_policy_million_barrels_absolute_h2_present,Paired horizon (no contribution),Presence indicator for packet_SAU_production_policy_cut_policy_million_barrels_absolute_h2,flag,True
+packet_SAU_production_policy_cut_policy_million_barrels_day_absolute_h1,"OPEC, SPA","Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_SAU_production_policy_cut_policy_million_barrels_day_absolute_h1_present,"OPEC, SPA",Presence indicator for packet_SAU_production_policy_cut_policy_million_barrels_day_absolute_h1,flag,True
+packet_SAU_production_policy_cut_policy_million_barrels_day_absolute_h2,SPA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_SAU_production_policy_cut_policy_million_barrels_day_absolute_h2_present,SPA,Presence indicator for packet_SAU_production_policy_cut_policy_million_barrels_day_absolute_h2,flag,True
+packet_SAU_refinery_crude_inputs_level_million_barrels_day_absolute_h1,SPA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_SAU_refinery_crude_inputs_level_million_barrels_day_absolute_h1_present,SPA,Presence indicator for packet_SAU_refinery_crude_inputs_level_million_barrels_day_absolute_h1,flag,True
+packet_SAU_refinery_crude_inputs_level_million_barrels_day_absolute_h2,SPA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_SAU_refinery_crude_inputs_level_million_barrels_day_absolute_h2_present,SPA,Presence indicator for packet_SAU_refinery_crude_inputs_level_million_barrels_day_absolute_h2,flag,True
+packet_USA_brent_price_level_dollars_barrel_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_brent_price_level_dollars_barrel_absolute_h1_present,EIA,Presence indicator for packet_USA_brent_price_level_dollars_barrel_absolute_h1,flag,True
+packet_USA_brent_price_level_dollars_barrel_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_brent_price_level_dollars_barrel_absolute_h2_present,EIA,Presence indicator for packet_USA_brent_price_level_dollars_barrel_absolute_h2,flag,True
+packet_USA_crude_stocks_direction_direction_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_crude_stocks_direction_direction_h1_present,EIA,Presence indicator for packet_USA_crude_stocks_direction_direction_h1,flag,True
+packet_USA_crude_stocks_direction_direction_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_crude_stocks_direction_direction_h2_present,EIA,Presence indicator for packet_USA_crude_stocks_direction_direction_h2,flag,True
+packet_USA_crude_stocks_level_percent_relative_percent_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_crude_stocks_level_percent_relative_percent_h1_present,EIA,Presence indicator for packet_USA_crude_stocks_level_percent_relative_percent_h1,flag,True
+packet_USA_crude_stocks_level_percent_relative_percent_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_crude_stocks_level_percent_relative_percent_h2_present,EIA,Presence indicator for packet_USA_crude_stocks_level_percent_relative_percent_h2,flag,True
+packet_USA_crude_supply_change_million_barrels_day_absolute_h1,"EIA, IEA, OPEC","Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_crude_supply_change_million_barrels_day_absolute_h1_present,"EIA, IEA, OPEC",Presence indicator for packet_USA_crude_supply_change_million_barrels_day_absolute_h1,flag,True
+packet_USA_crude_supply_change_million_barrels_day_absolute_h2,"EIA, IEA, OPEC","Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_crude_supply_change_million_barrels_day_absolute_h2_present,"EIA, IEA, OPEC",Presence indicator for packet_USA_crude_supply_change_million_barrels_day_absolute_h2,flag,True
+packet_USA_crude_supply_change_percent_relative_percent_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_crude_supply_change_percent_relative_percent_h1_present,EIA,Presence indicator for packet_USA_crude_supply_change_percent_relative_percent_h1,flag,True
+packet_USA_crude_supply_change_percent_relative_percent_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_crude_supply_change_percent_relative_percent_h2_present,EIA,Presence indicator for packet_USA_crude_supply_change_percent_relative_percent_h2,flag,True
+packet_USA_crude_supply_direction_direction_h1,"EIA, OPEC","Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_crude_supply_direction_direction_h1_present,"EIA, OPEC",Presence indicator for packet_USA_crude_supply_direction_direction_h1,flag,True
+packet_USA_crude_supply_direction_direction_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_crude_supply_direction_direction_h2_present,EIA,Presence indicator for packet_USA_crude_supply_direction_direction_h2,flag,True
+packet_USA_crude_supply_level_million_barrels_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_crude_supply_level_million_barrels_absolute_h1_present,EIA,Presence indicator for packet_USA_crude_supply_level_million_barrels_absolute_h1,flag,True
+packet_USA_crude_supply_level_million_barrels_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_crude_supply_level_million_barrels_absolute_h2_present,EIA,Presence indicator for packet_USA_crude_supply_level_million_barrels_absolute_h2,flag,True
+packet_USA_crude_supply_level_million_barrels_day_absolute_h1,"EIA, IEA","Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_crude_supply_level_million_barrels_day_absolute_h1_present,"EIA, IEA",Presence indicator for packet_USA_crude_supply_level_million_barrels_day_absolute_h1,flag,True
+packet_USA_crude_supply_level_million_barrels_day_absolute_h2,"EIA, IEA","Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_crude_supply_level_million_barrels_day_absolute_h2_present,"EIA, IEA",Presence indicator for packet_USA_crude_supply_level_million_barrels_day_absolute_h2,flag,True
+packet_USA_crude_supply_revision_million_barrels_day_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_crude_supply_revision_million_barrels_day_absolute_h1_present,EIA,Presence indicator for packet_USA_crude_supply_revision_million_barrels_day_absolute_h1,flag,True
+packet_USA_crude_supply_revision_million_barrels_day_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_crude_supply_revision_million_barrels_day_absolute_h2_present,EIA,Presence indicator for packet_USA_crude_supply_revision_million_barrels_day_absolute_h2,flag,True
+packet_USA_crude_supply_revision_percent_relative_percent_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_crude_supply_revision_percent_relative_percent_h1_present,EIA,Presence indicator for packet_USA_crude_supply_revision_percent_relative_percent_h1,flag,True
+packet_USA_crude_supply_revision_percent_relative_percent_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_crude_supply_revision_percent_relative_percent_h2_present,EIA,Presence indicator for packet_USA_crude_supply_revision_percent_relative_percent_h2,flag,True
+packet_USA_distillate_demand_level_million_barrels_day_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_distillate_demand_level_million_barrels_day_absolute_h1_present,EIA,Presence indicator for packet_USA_distillate_demand_level_million_barrels_day_absolute_h1,flag,True
+packet_USA_distillate_demand_level_million_barrels_day_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_distillate_demand_level_million_barrels_day_absolute_h2_present,EIA,Presence indicator for packet_USA_distillate_demand_level_million_barrels_day_absolute_h2,flag,True
+packet_USA_distillate_demand_level_percent_relative_percent_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_distillate_demand_level_percent_relative_percent_h1_present,EIA,Presence indicator for packet_USA_distillate_demand_level_percent_relative_percent_h1,flag,True
+packet_USA_distillate_demand_level_percent_relative_percent_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_distillate_demand_level_percent_relative_percent_h2_present,EIA,Presence indicator for packet_USA_distillate_demand_level_percent_relative_percent_h2,flag,True
+packet_USA_distillate_demand_revision_million_barrels_day_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_distillate_demand_revision_million_barrels_day_absolute_h1_present,EIA,Presence indicator for packet_USA_distillate_demand_revision_million_barrels_day_absolute_h1,flag,True
+packet_USA_distillate_demand_revision_million_barrels_day_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_distillate_demand_revision_million_barrels_day_absolute_h2_present,EIA,Presence indicator for packet_USA_distillate_demand_revision_million_barrels_day_absolute_h2,flag,True
+packet_USA_gasoline_demand_change_million_barrels_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_gasoline_demand_change_million_barrels_absolute_h1_present,EIA,Presence indicator for packet_USA_gasoline_demand_change_million_barrels_absolute_h1,flag,True
+packet_USA_gasoline_demand_change_million_barrels_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_gasoline_demand_change_million_barrels_absolute_h2_present,EIA,Presence indicator for packet_USA_gasoline_demand_change_million_barrels_absolute_h2,flag,True
+packet_USA_gasoline_demand_change_million_barrels_day_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_gasoline_demand_change_million_barrels_day_absolute_h1_present,EIA,Presence indicator for packet_USA_gasoline_demand_change_million_barrels_day_absolute_h1,flag,True
+packet_USA_gasoline_demand_change_million_barrels_day_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_gasoline_demand_change_million_barrels_day_absolute_h2_present,EIA,Presence indicator for packet_USA_gasoline_demand_change_million_barrels_day_absolute_h2,flag,True
+packet_USA_gasoline_demand_change_percent_relative_percent_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_gasoline_demand_change_percent_relative_percent_h1_present,EIA,Presence indicator for packet_USA_gasoline_demand_change_percent_relative_percent_h1,flag,True
+packet_USA_gasoline_demand_change_percent_relative_percent_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_gasoline_demand_change_percent_relative_percent_h2_present,EIA,Presence indicator for packet_USA_gasoline_demand_change_percent_relative_percent_h2,flag,True
+packet_USA_gasoline_demand_direction_direction_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_gasoline_demand_direction_direction_h1_present,EIA,Presence indicator for packet_USA_gasoline_demand_direction_direction_h1,flag,True
+packet_USA_gasoline_demand_direction_direction_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_gasoline_demand_direction_direction_h2_present,EIA,Presence indicator for packet_USA_gasoline_demand_direction_direction_h2,flag,True
+packet_USA_gasoline_demand_level_million_barrels_day_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_gasoline_demand_level_million_barrels_day_absolute_h1_present,EIA,Presence indicator for packet_USA_gasoline_demand_level_million_barrels_day_absolute_h1,flag,True
+packet_USA_gasoline_demand_level_million_barrels_day_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_gasoline_demand_level_million_barrels_day_absolute_h2_present,EIA,Presence indicator for packet_USA_gasoline_demand_level_million_barrels_day_absolute_h2,flag,True
+packet_USA_gasoline_stocks_level_million_barrels_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_gasoline_stocks_level_million_barrels_absolute_h1_present,EIA,Presence indicator for packet_USA_gasoline_stocks_level_million_barrels_absolute_h1,flag,True
+packet_USA_gasoline_stocks_level_million_barrels_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_gasoline_stocks_level_million_barrels_absolute_h2_present,EIA,Presence indicator for packet_USA_gasoline_stocks_level_million_barrels_absolute_h2,flag,True
+packet_USA_growth_share_level_percent_relative_percent_h1,IEA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_growth_share_level_percent_relative_percent_h1_present,IEA,Presence indicator for packet_USA_growth_share_level_percent_relative_percent_h1,flag,True
+packet_USA_growth_share_level_percent_relative_percent_h2,IEA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_growth_share_level_percent_relative_percent_h2_present,IEA,Presence indicator for packet_USA_growth_share_level_percent_relative_percent_h2,flag,True
+packet_USA_liquids_supply_change_million_barrels_day_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_liquids_supply_change_million_barrels_day_absolute_h1_present,EIA,Presence indicator for packet_USA_liquids_supply_change_million_barrels_day_absolute_h1,flag,True
+packet_USA_liquids_supply_change_million_barrels_day_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_liquids_supply_change_million_barrels_day_absolute_h2_present,EIA,Presence indicator for packet_USA_liquids_supply_change_million_barrels_day_absolute_h2,flag,True
+packet_USA_liquids_supply_level_million_barrels_day_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_liquids_supply_level_million_barrels_day_absolute_h1_present,EIA,Presence indicator for packet_USA_liquids_supply_level_million_barrels_day_absolute_h1,flag,True
+packet_USA_liquids_supply_level_million_barrels_day_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_liquids_supply_level_million_barrels_day_absolute_h2_present,EIA,Presence indicator for packet_USA_liquids_supply_level_million_barrels_day_absolute_h2,flag,True
+packet_USA_market_share_level_percent_relative_percent_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_market_share_level_percent_relative_percent_h1_present,EIA,Presence indicator for packet_USA_market_share_level_percent_relative_percent_h1,flag,True
+packet_USA_market_share_level_percent_relative_percent_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_market_share_level_percent_relative_percent_h2_present,EIA,Presence indicator for packet_USA_market_share_level_percent_relative_percent_h2,flag,True
+packet_USA_oil_demand_change_million_barrels_day_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_oil_demand_change_million_barrels_day_absolute_h1_present,EIA,Presence indicator for packet_USA_oil_demand_change_million_barrels_day_absolute_h1,flag,True
+packet_USA_oil_demand_change_million_barrels_day_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_oil_demand_change_million_barrels_day_absolute_h2_present,EIA,Presence indicator for packet_USA_oil_demand_change_million_barrels_day_absolute_h2,flag,True
+packet_USA_oil_demand_level_million_barrels_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_oil_demand_level_million_barrels_absolute_h1_present,EIA,Presence indicator for packet_USA_oil_demand_level_million_barrels_absolute_h1,flag,True
+packet_USA_oil_demand_level_million_barrels_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_oil_demand_level_million_barrels_absolute_h2_present,EIA,Presence indicator for packet_USA_oil_demand_level_million_barrels_absolute_h2,flag,True
+packet_USA_oil_demand_level_million_barrels_day_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_oil_demand_level_million_barrels_day_absolute_h1_present,EIA,Presence indicator for packet_USA_oil_demand_level_million_barrels_day_absolute_h1,flag,True
+packet_USA_oil_demand_level_million_barrels_day_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_oil_demand_level_million_barrels_day_absolute_h2_present,EIA,Presence indicator for packet_USA_oil_demand_level_million_barrels_day_absolute_h2,flag,True
+packet_USA_oil_demand_level_percent_relative_percent_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_oil_demand_level_percent_relative_percent_h1_present,EIA,Presence indicator for packet_USA_oil_demand_level_percent_relative_percent_h1,flag,True
+packet_USA_oil_demand_level_percent_relative_percent_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_oil_demand_level_percent_relative_percent_h2_present,EIA,Presence indicator for packet_USA_oil_demand_level_percent_relative_percent_h2,flag,True
+packet_USA_oil_exports_level_million_barrels_day_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_oil_exports_level_million_barrels_day_absolute_h1_present,EIA,Presence indicator for packet_USA_oil_exports_level_million_barrels_day_absolute_h1,flag,True
+packet_USA_oil_exports_level_million_barrels_day_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_oil_exports_level_million_barrels_day_absolute_h2_present,EIA,Presence indicator for packet_USA_oil_exports_level_million_barrels_day_absolute_h2,flag,True
+packet_USA_oil_imports_level_million_barrels_day_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_oil_imports_level_million_barrels_day_absolute_h1_present,EIA,Presence indicator for packet_USA_oil_imports_level_million_barrels_day_absolute_h1,flag,True
+packet_USA_oil_imports_level_million_barrels_day_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_oil_imports_level_million_barrels_day_absolute_h2_present,EIA,Presence indicator for packet_USA_oil_imports_level_million_barrels_day_absolute_h2,flag,True
+packet_USA_oil_stocks_level_million_barrels_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_oil_stocks_level_million_barrels_absolute_h1_present,EIA,Presence indicator for packet_USA_oil_stocks_level_million_barrels_absolute_h1,flag,True
+packet_USA_oil_stocks_level_million_barrels_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_oil_stocks_level_million_barrels_absolute_h2_present,EIA,Presence indicator for packet_USA_oil_stocks_level_million_barrels_absolute_h2,flag,True
+packet_USA_product_price_direction_direction_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_product_price_direction_direction_h1_present,EIA,Presence indicator for packet_USA_product_price_direction_direction_h1,flag,True
+packet_USA_product_price_direction_direction_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_product_price_direction_direction_h2_present,EIA,Presence indicator for packet_USA_product_price_direction_direction_h2,flag,True
+packet_USA_production_capacity_change_million_barrels_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_production_capacity_change_million_barrels_absolute_h1_present,EIA,Presence indicator for packet_USA_production_capacity_change_million_barrels_absolute_h1,flag,True
+packet_USA_production_capacity_change_million_barrels_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_production_capacity_change_million_barrels_absolute_h2_present,EIA,Presence indicator for packet_USA_production_capacity_change_million_barrels_absolute_h2,flag,True
+packet_USA_production_capacity_change_million_barrels_day_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_production_capacity_change_million_barrels_day_absolute_h1_present,EIA,Presence indicator for packet_USA_production_capacity_change_million_barrels_day_absolute_h1,flag,True
+packet_USA_production_capacity_change_million_barrels_day_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_production_capacity_change_million_barrels_day_absolute_h2_present,EIA,Presence indicator for packet_USA_production_capacity_change_million_barrels_day_absolute_h2,flag,True
+packet_USA_production_capacity_direction_direction_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_production_capacity_direction_direction_h1_present,EIA,Presence indicator for packet_USA_production_capacity_direction_direction_h1,flag,True
+packet_USA_production_capacity_direction_direction_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_production_capacity_direction_direction_h2_present,EIA,Presence indicator for packet_USA_production_capacity_direction_direction_h2,flag,True
+packet_USA_production_capacity_level_million_barrels_day_absolute_h1,IEA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_production_capacity_level_million_barrels_day_absolute_h1_present,IEA,Presence indicator for packet_USA_production_capacity_level_million_barrels_day_absolute_h1,flag,True
+packet_USA_production_capacity_level_million_barrels_day_absolute_h2,IEA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_production_capacity_level_million_barrels_day_absolute_h2_present,IEA,Presence indicator for packet_USA_production_capacity_level_million_barrels_day_absolute_h2,flag,True
+packet_USA_production_policy_cut_policy_million_barrels_day_absolute_h1,OPEC,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_production_policy_cut_policy_million_barrels_day_absolute_h1_present,OPEC,Presence indicator for packet_USA_production_policy_cut_policy_million_barrels_day_absolute_h1,flag,True
+packet_USA_production_policy_cut_policy_million_barrels_day_absolute_h2,Paired horizon (no contribution),"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_production_policy_cut_policy_million_barrels_day_absolute_h2_present,Paired horizon (no contribution),Presence indicator for packet_USA_production_policy_cut_policy_million_barrels_day_absolute_h2,flag,True
+packet_USA_refinery_capacity_change_million_barrels_day_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_refinery_capacity_change_million_barrels_day_absolute_h1_present,EIA,Presence indicator for packet_USA_refinery_capacity_change_million_barrels_day_absolute_h1,flag,True
+packet_USA_refinery_capacity_change_million_barrels_day_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_refinery_capacity_change_million_barrels_day_absolute_h2_present,EIA,Presence indicator for packet_USA_refinery_capacity_change_million_barrels_day_absolute_h2,flag,True
+packet_USA_refinery_crude_inputs_change_million_barrels_day_absolute_h1,IEA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_refinery_crude_inputs_change_million_barrels_day_absolute_h1_present,IEA,Presence indicator for packet_USA_refinery_crude_inputs_change_million_barrels_day_absolute_h1,flag,True
+packet_USA_refinery_crude_inputs_change_million_barrels_day_absolute_h2,IEA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_refinery_crude_inputs_change_million_barrels_day_absolute_h2_present,IEA,Presence indicator for packet_USA_refinery_crude_inputs_change_million_barrels_day_absolute_h2,flag,True
+packet_USA_refinery_crude_inputs_direction_direction_h1,IEA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_refinery_crude_inputs_direction_direction_h1_present,IEA,Presence indicator for packet_USA_refinery_crude_inputs_direction_direction_h1,flag,True
+packet_USA_refinery_crude_inputs_direction_direction_h2,Paired horizon (no contribution),"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_refinery_crude_inputs_direction_direction_h2_present,Paired horizon (no contribution),Presence indicator for packet_USA_refinery_crude_inputs_direction_direction_h2,flag,True
+packet_USA_refinery_crude_inputs_level_million_barrels_day_absolute_h1,"EIA, IEA","Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_refinery_crude_inputs_level_million_barrels_day_absolute_h1_present,"EIA, IEA",Presence indicator for packet_USA_refinery_crude_inputs_level_million_barrels_day_absolute_h1,flag,True
+packet_USA_refinery_crude_inputs_level_million_barrels_day_absolute_h2,"EIA, IEA","Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_refinery_crude_inputs_level_million_barrels_day_absolute_h2_present,"EIA, IEA",Presence indicator for packet_USA_refinery_crude_inputs_level_million_barrels_day_absolute_h2,flag,True
+packet_USA_refinery_crude_inputs_revision_million_barrels_day_absolute_h1,IEA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_refinery_crude_inputs_revision_million_barrels_day_absolute_h1_present,IEA,Presence indicator for packet_USA_refinery_crude_inputs_revision_million_barrels_day_absolute_h1,flag,True
+packet_USA_refinery_crude_inputs_revision_million_barrels_day_absolute_h2,IEA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_refinery_crude_inputs_revision_million_barrels_day_absolute_h2_present,IEA,Presence indicator for packet_USA_refinery_crude_inputs_revision_million_barrels_day_absolute_h2,flag,True
+packet_USA_refinery_gross_inputs_level_million_barrels_day_absolute_h1,IEA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_refinery_gross_inputs_level_million_barrels_day_absolute_h1_present,IEA,Presence indicator for packet_USA_refinery_gross_inputs_level_million_barrels_day_absolute_h1,flag,True
+packet_USA_refinery_gross_inputs_level_million_barrels_day_absolute_h2,IEA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_refinery_gross_inputs_level_million_barrels_day_absolute_h2_present,IEA,Presence indicator for packet_USA_refinery_gross_inputs_level_million_barrels_day_absolute_h2,flag,True
+packet_USA_refinery_utilization_change_million_barrels_day_absolute_h1,IEA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_refinery_utilization_change_million_barrels_day_absolute_h1_present,IEA,Presence indicator for packet_USA_refinery_utilization_change_million_barrels_day_absolute_h1,flag,True
+packet_USA_refinery_utilization_change_million_barrels_day_absolute_h2,IEA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_refinery_utilization_change_million_barrels_day_absolute_h2_present,IEA,Presence indicator for packet_USA_refinery_utilization_change_million_barrels_day_absolute_h2,flag,True
+packet_USA_refinery_utilization_level_million_barrels_day_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_refinery_utilization_level_million_barrels_day_absolute_h1_present,EIA,Presence indicator for packet_USA_refinery_utilization_level_million_barrels_day_absolute_h1,flag,True
+packet_USA_refinery_utilization_level_million_barrels_day_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_refinery_utilization_level_million_barrels_day_absolute_h2_present,EIA,Presence indicator for packet_USA_refinery_utilization_level_million_barrels_day_absolute_h2,flag,True
+packet_USA_refinery_utilization_level_percent_relative_percent_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_refinery_utilization_level_percent_relative_percent_h1_present,EIA,Presence indicator for packet_USA_refinery_utilization_level_percent_relative_percent_h1,flag,True
+packet_USA_refinery_utilization_level_percent_relative_percent_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_refinery_utilization_level_percent_relative_percent_h2_present,EIA,Presence indicator for packet_USA_refinery_utilization_level_percent_relative_percent_h2,flag,True
+packet_USA_wti_price_change_dollars_barrel_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_wti_price_change_dollars_barrel_absolute_h1_present,EIA,Presence indicator for packet_USA_wti_price_change_dollars_barrel_absolute_h1,flag,True
+packet_USA_wti_price_change_dollars_barrel_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_wti_price_change_dollars_barrel_absolute_h2_present,EIA,Presence indicator for packet_USA_wti_price_change_dollars_barrel_absolute_h2,flag,True
+packet_USA_wti_price_direction_direction_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_wti_price_direction_direction_h1_present,EIA,Presence indicator for packet_USA_wti_price_direction_direction_h1,flag,True
+packet_USA_wti_price_direction_direction_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_wti_price_direction_direction_h2_present,EIA,Presence indicator for packet_USA_wti_price_direction_direction_h2,flag,True
+packet_USA_wti_price_level_dollars_barrel_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_wti_price_level_dollars_barrel_absolute_h1_present,EIA,Presence indicator for packet_USA_wti_price_level_dollars_barrel_absolute_h1,flag,True
+packet_USA_wti_price_level_dollars_barrel_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_wti_price_level_dollars_barrel_absolute_h2_present,EIA,Presence indicator for packet_USA_wti_price_level_dollars_barrel_absolute_h2,flag,True
+packet_USA_wti_price_level_percent_relative_percent_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_USA_wti_price_level_percent_relative_percent_h1_present,EIA,Presence indicator for packet_USA_wti_price_level_percent_relative_percent_h1,flag,True
+packet_USA_wti_price_level_percent_relative_percent_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_USA_wti_price_level_percent_relative_percent_h2_present,EIA,Presence indicator for packet_USA_wti_price_level_percent_relative_percent_h2,flag,True
+packet_bakken_crude_supply_change_million_barrels_day_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_bakken_crude_supply_change_million_barrels_day_absolute_h1_present,EIA,Presence indicator for packet_bakken_crude_supply_change_million_barrels_day_absolute_h1,flag,True
+packet_bakken_crude_supply_change_million_barrels_day_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_bakken_crude_supply_change_million_barrels_day_absolute_h2_present,EIA,Presence indicator for packet_bakken_crude_supply_change_million_barrels_day_absolute_h2,flag,True
+packet_bakken_crude_supply_level_million_barrels_day_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_bakken_crude_supply_level_million_barrels_day_absolute_h1_present,EIA,Presence indicator for packet_bakken_crude_supply_level_million_barrels_day_absolute_h1,flag,True
+packet_bakken_crude_supply_level_million_barrels_day_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_bakken_crude_supply_level_million_barrels_day_absolute_h2_present,EIA,Presence indicator for packet_bakken_crude_supply_level_million_barrels_day_absolute_h2,flag,True
+packet_collective_policy_production_policy_cut_policy_million_barrels_absolute_h1,SPA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_collective_policy_production_policy_cut_policy_million_barrels_absolute_h1_present,SPA,Presence indicator for packet_collective_policy_production_policy_cut_policy_million_barrels_absolute_h1,flag,True
+packet_collective_policy_production_policy_cut_policy_million_barrels_absolute_h2,Paired horizon (no contribution),"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_collective_policy_production_policy_cut_policy_million_barrels_absolute_h2_present,Paired horizon (no contribution),Presence indicator for packet_collective_policy_production_policy_cut_policy_million_barrels_absolute_h2,flag,True
+packet_collective_policy_production_policy_cut_policy_million_barrels_day_absolute_h1,"OPEC, SPA","Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_collective_policy_production_policy_cut_policy_million_barrels_day_absolute_h1_present,"OPEC, SPA",Presence indicator for packet_collective_policy_production_policy_cut_policy_million_barrels_day_absolute_h1,flag,True
+packet_collective_policy_production_policy_cut_policy_million_barrels_day_absolute_h2,"OPEC, SPA","Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_collective_policy_production_policy_cut_policy_million_barrels_day_absolute_h2_present,"OPEC, SPA",Presence indicator for packet_collective_policy_production_policy_cut_policy_million_barrels_day_absolute_h2,flag,True
+packet_eagle_ford_crude_supply_change_million_barrels_day_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_eagle_ford_crude_supply_change_million_barrels_day_absolute_h1_present,EIA,Presence indicator for packet_eagle_ford_crude_supply_change_million_barrels_day_absolute_h1,flag,True
+packet_eagle_ford_crude_supply_change_million_barrels_day_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_eagle_ford_crude_supply_change_million_barrels_day_absolute_h2_present,EIA,Presence indicator for packet_eagle_ford_crude_supply_change_million_barrels_day_absolute_h2,flag,True
+packet_eagle_ford_crude_supply_level_million_barrels_day_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_eagle_ford_crude_supply_level_million_barrels_day_absolute_h1_present,EIA,Presence indicator for packet_eagle_ford_crude_supply_level_million_barrels_day_absolute_h1,flag,True
+packet_eagle_ford_crude_supply_level_million_barrels_day_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_eagle_ford_crude_supply_level_million_barrels_day_absolute_h2_present,EIA,Presence indicator for packet_eagle_ford_crude_supply_level_million_barrels_day_absolute_h2,flag,True
+packet_lower48_crude_supply_change_million_barrels_day_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_lower48_crude_supply_change_million_barrels_day_absolute_h1_present,EIA,Presence indicator for packet_lower48_crude_supply_change_million_barrels_day_absolute_h1,flag,True
+packet_lower48_crude_supply_change_million_barrels_day_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_lower48_crude_supply_change_million_barrels_day_absolute_h2_present,EIA,Presence indicator for packet_lower48_crude_supply_change_million_barrels_day_absolute_h2,flag,True
+packet_lower48_crude_supply_direction_direction_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_lower48_crude_supply_direction_direction_h1_present,EIA,Presence indicator for packet_lower48_crude_supply_direction_direction_h1,flag,True
+packet_lower48_crude_supply_direction_direction_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_lower48_crude_supply_direction_direction_h2_present,EIA,Presence indicator for packet_lower48_crude_supply_direction_direction_h2,flag,True
+packet_lower48_crude_supply_level_million_barrels_day_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_lower48_crude_supply_level_million_barrels_day_absolute_h1_present,EIA,Presence indicator for packet_lower48_crude_supply_level_million_barrels_day_absolute_h1,flag,True
+packet_lower48_crude_supply_level_million_barrels_day_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_lower48_crude_supply_level_million_barrels_day_absolute_h2_present,EIA,Presence indicator for packet_lower48_crude_supply_level_million_barrels_day_absolute_h2,flag,True
+packet_non_oecd_oil_demand_change_million_barrels_day_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_non_oecd_oil_demand_change_million_barrels_day_absolute_h1_present,EIA,Presence indicator for packet_non_oecd_oil_demand_change_million_barrels_day_absolute_h1,flag,True
+packet_non_oecd_oil_demand_change_million_barrels_day_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_non_oecd_oil_demand_change_million_barrels_day_absolute_h2_present,EIA,Presence indicator for packet_non_oecd_oil_demand_change_million_barrels_day_absolute_h2,flag,True
+packet_non_opec_call_on_opec_crude_revision_million_barrels_day_absolute_h1,IEA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_non_opec_call_on_opec_crude_revision_million_barrels_day_absolute_h1_present,IEA,Presence indicator for packet_non_opec_call_on_opec_crude_revision_million_barrels_day_absolute_h1,flag,True
+packet_non_opec_call_on_opec_crude_revision_million_barrels_day_absolute_h2,IEA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_non_opec_call_on_opec_crude_revision_million_barrels_day_absolute_h2_present,IEA,Presence indicator for packet_non_opec_call_on_opec_crude_revision_million_barrels_day_absolute_h2,flag,True
+packet_non_opec_crude_supply_change_million_barrels_absolute_h1,OPEC,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_non_opec_crude_supply_change_million_barrels_absolute_h1_present,OPEC,Presence indicator for packet_non_opec_crude_supply_change_million_barrels_absolute_h1,flag,True
+packet_non_opec_crude_supply_change_million_barrels_absolute_h2,OPEC,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_non_opec_crude_supply_change_million_barrels_absolute_h2_present,OPEC,Presence indicator for packet_non_opec_crude_supply_change_million_barrels_absolute_h2,flag,True
+packet_non_opec_crude_supply_change_million_barrels_day_absolute_h1,"EIA, IEA","Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_non_opec_crude_supply_change_million_barrels_day_absolute_h1_present,"EIA, IEA",Presence indicator for packet_non_opec_crude_supply_change_million_barrels_day_absolute_h1,flag,True
+packet_non_opec_crude_supply_change_million_barrels_day_absolute_h2,"EIA, IEA","Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_non_opec_crude_supply_change_million_barrels_day_absolute_h2_present,"EIA, IEA",Presence indicator for packet_non_opec_crude_supply_change_million_barrels_day_absolute_h2,flag,True
+packet_non_opec_crude_supply_level_million_barrels_day_absolute_h1,"IEA, OPEC","Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_non_opec_crude_supply_level_million_barrels_day_absolute_h1_present,"IEA, OPEC",Presence indicator for packet_non_opec_crude_supply_level_million_barrels_day_absolute_h1,flag,True
+packet_non_opec_crude_supply_level_million_barrels_day_absolute_h2,IEA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_non_opec_crude_supply_level_million_barrels_day_absolute_h2_present,IEA,Presence indicator for packet_non_opec_crude_supply_level_million_barrels_day_absolute_h2,flag,True
+packet_non_opec_crude_supply_revision_million_barrels_day_absolute_h1,IEA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_non_opec_crude_supply_revision_million_barrels_day_absolute_h1_present,IEA,Presence indicator for packet_non_opec_crude_supply_revision_million_barrels_day_absolute_h1,flag,True
+packet_non_opec_crude_supply_revision_million_barrels_day_absolute_h2,IEA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_non_opec_crude_supply_revision_million_barrels_day_absolute_h2_present,IEA,Presence indicator for packet_non_opec_crude_supply_revision_million_barrels_day_absolute_h2,flag,True
+packet_non_opec_liquids_supply_change_million_barrels_day_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_non_opec_liquids_supply_change_million_barrels_day_absolute_h1_present,EIA,Presence indicator for packet_non_opec_liquids_supply_change_million_barrels_day_absolute_h1,flag,True
+packet_non_opec_liquids_supply_change_million_barrels_day_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_non_opec_liquids_supply_change_million_barrels_day_absolute_h2_present,EIA,Presence indicator for packet_non_opec_liquids_supply_change_million_barrels_day_absolute_h2,flag,True
+packet_non_opec_oil_demand_change_million_barrels_day_absolute_h1,IEA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_non_opec_oil_demand_change_million_barrels_day_absolute_h1_present,IEA,Presence indicator for packet_non_opec_oil_demand_change_million_barrels_day_absolute_h1,flag,True
+packet_non_opec_oil_demand_change_million_barrels_day_absolute_h2,IEA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_non_opec_oil_demand_change_million_barrels_day_absolute_h2_present,IEA,Presence indicator for packet_non_opec_oil_demand_change_million_barrels_day_absolute_h2,flag,True
+packet_non_opec_spare_capacity_level_million_barrels_day_absolute_h1,IEA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_non_opec_spare_capacity_level_million_barrels_day_absolute_h1_present,IEA,Presence indicator for packet_non_opec_spare_capacity_level_million_barrels_day_absolute_h1,flag,True
+packet_non_opec_spare_capacity_level_million_barrels_day_absolute_h2,IEA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_non_opec_spare_capacity_level_million_barrels_day_absolute_h2_present,IEA,Presence indicator for packet_non_opec_spare_capacity_level_million_barrels_day_absolute_h2,flag,True
+packet_oecd_oil_demand_change_million_barrels_day_absolute_h1,IEA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_oecd_oil_demand_change_million_barrels_day_absolute_h1_present,IEA,Presence indicator for packet_oecd_oil_demand_change_million_barrels_day_absolute_h1,flag,True
+packet_oecd_oil_demand_change_million_barrels_day_absolute_h2,Paired horizon (no contribution),"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_oecd_oil_demand_change_million_barrels_day_absolute_h2_present,Paired horizon (no contribution),Presence indicator for packet_oecd_oil_demand_change_million_barrels_day_absolute_h2,flag,True
+packet_oecd_oil_demand_level_million_barrels_day_absolute_h1,IEA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_oecd_oil_demand_level_million_barrels_day_absolute_h1_present,IEA,Presence indicator for packet_oecd_oil_demand_level_million_barrels_day_absolute_h1,flag,True
+packet_oecd_oil_demand_level_million_barrels_day_absolute_h2,IEA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_oecd_oil_demand_level_million_barrels_day_absolute_h2_present,IEA,Presence indicator for packet_oecd_oil_demand_level_million_barrels_day_absolute_h2,flag,True
+packet_opec_call_on_opec_crude_change_million_barrels_day_absolute_h1,IEA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_opec_call_on_opec_crude_change_million_barrels_day_absolute_h1_present,IEA,Presence indicator for packet_opec_call_on_opec_crude_change_million_barrels_day_absolute_h1,flag,True
+packet_opec_call_on_opec_crude_change_million_barrels_day_absolute_h2,IEA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_opec_call_on_opec_crude_change_million_barrels_day_absolute_h2_present,IEA,Presence indicator for packet_opec_call_on_opec_crude_change_million_barrels_day_absolute_h2,flag,True
+packet_opec_call_on_opec_crude_level_million_barrels_day_absolute_h1,"IEA, OPEC","Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_opec_call_on_opec_crude_level_million_barrels_day_absolute_h1_present,"IEA, OPEC",Presence indicator for packet_opec_call_on_opec_crude_level_million_barrels_day_absolute_h1,flag,True
+packet_opec_call_on_opec_crude_level_million_barrels_day_absolute_h2,"IEA, OPEC","Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_opec_call_on_opec_crude_level_million_barrels_day_absolute_h2_present,"IEA, OPEC",Presence indicator for packet_opec_call_on_opec_crude_level_million_barrels_day_absolute_h2,flag,True
+packet_opec_crude_supply_change_million_barrels_day_absolute_h1,"EIA, IEA, OPEC","Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_opec_crude_supply_change_million_barrels_day_absolute_h1_present,"EIA, IEA, OPEC",Presence indicator for packet_opec_crude_supply_change_million_barrels_day_absolute_h1,flag,True
+packet_opec_crude_supply_change_million_barrels_day_absolute_h2,"EIA, IEA, OPEC","Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_opec_crude_supply_change_million_barrels_day_absolute_h2_present,"EIA, IEA, OPEC",Presence indicator for packet_opec_crude_supply_change_million_barrels_day_absolute_h2,flag,True
+packet_opec_crude_supply_direction_direction_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_opec_crude_supply_direction_direction_h1_present,EIA,Presence indicator for packet_opec_crude_supply_direction_direction_h1,flag,True
+packet_opec_crude_supply_direction_direction_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_opec_crude_supply_direction_direction_h2_present,EIA,Presence indicator for packet_opec_crude_supply_direction_direction_h2,flag,True
+packet_opec_crude_supply_level_million_barrels_day_absolute_h1,"EIA, IEA, OPEC","Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_opec_crude_supply_level_million_barrels_day_absolute_h1_present,"EIA, IEA, OPEC",Presence indicator for packet_opec_crude_supply_level_million_barrels_day_absolute_h1,flag,True
+packet_opec_crude_supply_level_million_barrels_day_absolute_h2,"EIA, IEA, OPEC","Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_opec_crude_supply_level_million_barrels_day_absolute_h2_present,"EIA, IEA, OPEC",Presence indicator for packet_opec_crude_supply_level_million_barrels_day_absolute_h2,flag,True
+packet_opec_crude_supply_revision_million_barrels_day_absolute_h1,IEA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_opec_crude_supply_revision_million_barrels_day_absolute_h1_present,IEA,Presence indicator for packet_opec_crude_supply_revision_million_barrels_day_absolute_h1,flag,True
+packet_opec_crude_supply_revision_million_barrels_day_absolute_h2,IEA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_opec_crude_supply_revision_million_barrels_day_absolute_h2_present,IEA,Presence indicator for packet_opec_crude_supply_revision_million_barrels_day_absolute_h2,flag,True
+packet_opec_liquids_supply_change_million_barrels_day_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_opec_liquids_supply_change_million_barrels_day_absolute_h1_present,EIA,Presence indicator for packet_opec_liquids_supply_change_million_barrels_day_absolute_h1,flag,True
+packet_opec_liquids_supply_change_million_barrels_day_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_opec_liquids_supply_change_million_barrels_day_absolute_h2_present,EIA,Presence indicator for packet_opec_liquids_supply_change_million_barrels_day_absolute_h2,flag,True
+packet_opec_liquids_supply_direction_direction_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_opec_liquids_supply_direction_direction_h1_present,EIA,Presence indicator for packet_opec_liquids_supply_direction_direction_h1,flag,True
+packet_opec_liquids_supply_direction_direction_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_opec_liquids_supply_direction_direction_h2_present,EIA,Presence indicator for packet_opec_liquids_supply_direction_direction_h2,flag,True
+packet_opec_liquids_supply_level_million_barrels_day_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_opec_liquids_supply_level_million_barrels_day_absolute_h1_present,EIA,Presence indicator for packet_opec_liquids_supply_level_million_barrels_day_absolute_h1,flag,True
+packet_opec_liquids_supply_level_million_barrels_day_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_opec_liquids_supply_level_million_barrels_day_absolute_h2_present,EIA,Presence indicator for packet_opec_liquids_supply_level_million_barrels_day_absolute_h2,flag,True
+packet_opec_oil_demand_change_million_barrels_day_absolute_h1,IEA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_opec_oil_demand_change_million_barrels_day_absolute_h1_present,IEA,Presence indicator for packet_opec_oil_demand_change_million_barrels_day_absolute_h1,flag,True
+packet_opec_oil_demand_change_million_barrels_day_absolute_h2,IEA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_opec_oil_demand_change_million_barrels_day_absolute_h2_present,IEA,Presence indicator for packet_opec_oil_demand_change_million_barrels_day_absolute_h2,flag,True
+packet_opec_oil_demand_level_million_barrels_day_absolute_h1,IEA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_opec_oil_demand_level_million_barrels_day_absolute_h1_present,IEA,Presence indicator for packet_opec_oil_demand_level_million_barrels_day_absolute_h1,flag,True
+packet_opec_oil_demand_level_million_barrels_day_absolute_h2,IEA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_opec_oil_demand_level_million_barrels_day_absolute_h2_present,IEA,Presence indicator for packet_opec_oil_demand_level_million_barrels_day_absolute_h2,flag,True
+packet_opec_plus_oil_demand_level_million_barrels_day_absolute_h1,OPEC,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_opec_plus_oil_demand_level_million_barrels_day_absolute_h1_present,OPEC,Presence indicator for packet_opec_plus_oil_demand_level_million_barrels_day_absolute_h1,flag,True
+packet_opec_plus_oil_demand_level_million_barrels_day_absolute_h2,OPEC,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_opec_plus_oil_demand_level_million_barrels_day_absolute_h2_present,OPEC,Presence indicator for packet_opec_plus_oil_demand_level_million_barrels_day_absolute_h2,flag,True
+packet_opec_plus_production_policy_cut_policy_million_barrels_day_absolute_h1,"OPEC, SPA","Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_opec_plus_production_policy_cut_policy_million_barrels_day_absolute_h1_present,"OPEC, SPA",Presence indicator for packet_opec_plus_production_policy_cut_policy_million_barrels_day_absolute_h1,flag,True
+packet_opec_plus_production_policy_cut_policy_million_barrels_day_absolute_h2,"OPEC, SPA","Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_opec_plus_production_policy_cut_policy_million_barrels_day_absolute_h2_present,"OPEC, SPA",Presence indicator for packet_opec_plus_production_policy_cut_policy_million_barrels_day_absolute_h2,flag,True
+packet_opec_production_capacity_change_million_barrels_day_absolute_h1,IEA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_opec_production_capacity_change_million_barrels_day_absolute_h1_present,IEA,Presence indicator for packet_opec_production_capacity_change_million_barrels_day_absolute_h1,flag,True
+packet_opec_production_capacity_change_million_barrels_day_absolute_h2,IEA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_opec_production_capacity_change_million_barrels_day_absolute_h2_present,IEA,Presence indicator for packet_opec_production_capacity_change_million_barrels_day_absolute_h2,flag,True
+packet_opec_production_policy_cut_policy_million_barrels_day_absolute_h1,"EIA, OPEC","Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_opec_production_policy_cut_policy_million_barrels_day_absolute_h1_present,"EIA, OPEC",Presence indicator for packet_opec_production_policy_cut_policy_million_barrels_day_absolute_h1,flag,True
+packet_opec_production_policy_cut_policy_million_barrels_day_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_opec_production_policy_cut_policy_million_barrels_day_absolute_h2_present,EIA,Presence indicator for packet_opec_production_policy_cut_policy_million_barrels_day_absolute_h2,flag,True
+packet_opec_spare_capacity_change_million_barrels_day_absolute_h1,"EIA, IEA","Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_opec_spare_capacity_change_million_barrels_day_absolute_h1_present,"EIA, IEA",Presence indicator for packet_opec_spare_capacity_change_million_barrels_day_absolute_h1,flag,True
+packet_opec_spare_capacity_change_million_barrels_day_absolute_h2,"EIA, IEA","Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_opec_spare_capacity_change_million_barrels_day_absolute_h2_present,"EIA, IEA",Presence indicator for packet_opec_spare_capacity_change_million_barrels_day_absolute_h2,flag,True
+packet_opec_spare_capacity_level_million_barrels_day_absolute_h1,"EIA, IEA","Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_opec_spare_capacity_level_million_barrels_day_absolute_h1_present,"EIA, IEA",Presence indicator for packet_opec_spare_capacity_level_million_barrels_day_absolute_h1,flag,True
+packet_opec_spare_capacity_level_million_barrels_day_absolute_h2,"EIA, IEA","Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_opec_spare_capacity_level_million_barrels_day_absolute_h2_present,"EIA, IEA",Presence indicator for packet_opec_spare_capacity_level_million_barrels_day_absolute_h2,flag,True
+packet_permian_crude_supply_change_million_barrels_day_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_permian_crude_supply_change_million_barrels_day_absolute_h1_present,EIA,Presence indicator for packet_permian_crude_supply_change_million_barrels_day_absolute_h1,flag,True
+packet_permian_crude_supply_change_million_barrels_day_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_permian_crude_supply_change_million_barrels_day_absolute_h2_present,EIA,Presence indicator for packet_permian_crude_supply_change_million_barrels_day_absolute_h2,flag,True
+packet_permian_crude_supply_level_million_barrels_day_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_permian_crude_supply_level_million_barrels_day_absolute_h1_present,EIA,Presence indicator for packet_permian_crude_supply_level_million_barrels_day_absolute_h1,flag,True
+packet_permian_crude_supply_level_million_barrels_day_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_permian_crude_supply_level_million_barrels_day_absolute_h2_present,EIA,Presence indicator for packet_permian_crude_supply_level_million_barrels_day_absolute_h2,flag,True
+packet_shale_regions_crude_supply_change_million_barrels_day_absolute_h1,IEA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_shale_regions_crude_supply_change_million_barrels_day_absolute_h1_present,IEA,Presence indicator for packet_shale_regions_crude_supply_change_million_barrels_day_absolute_h1,flag,True
+packet_shale_regions_crude_supply_change_million_barrels_day_absolute_h2,IEA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_shale_regions_crude_supply_change_million_barrels_day_absolute_h2_present,IEA,Presence indicator for packet_shale_regions_crude_supply_change_million_barrels_day_absolute_h2,flag,True
+packet_shale_regions_crude_supply_direction_direction_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_shale_regions_crude_supply_direction_direction_h1_present,EIA,Presence indicator for packet_shale_regions_crude_supply_direction_direction_h1,flag,True
+packet_shale_regions_crude_supply_direction_direction_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_shale_regions_crude_supply_direction_direction_h2_present,EIA,Presence indicator for packet_shale_regions_crude_supply_direction_direction_h2,flag,True
+packet_shale_regions_crude_supply_level_million_barrels_day_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_shale_regions_crude_supply_level_million_barrels_day_absolute_h1_present,EIA,Presence indicator for packet_shale_regions_crude_supply_level_million_barrels_day_absolute_h1,flag,True
+packet_shale_regions_crude_supply_level_million_barrels_day_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_shale_regions_crude_supply_level_million_barrels_day_absolute_h2_present,EIA,Presence indicator for packet_shale_regions_crude_supply_level_million_barrels_day_absolute_h2,flag,True
+packet_world_avoided_oil_demand_level_million_barrels_day_absolute_h1,IEA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_world_avoided_oil_demand_level_million_barrels_day_absolute_h1_present,IEA,Presence indicator for packet_world_avoided_oil_demand_level_million_barrels_day_absolute_h1,flag,True
+packet_world_avoided_oil_demand_level_million_barrels_day_absolute_h2,IEA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_world_avoided_oil_demand_level_million_barrels_day_absolute_h2_present,IEA,Presence indicator for packet_world_avoided_oil_demand_level_million_barrels_day_absolute_h2,flag,True
+packet_world_brent_price_level_dollars_barrel_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_world_brent_price_level_dollars_barrel_absolute_h1_present,EIA,Presence indicator for packet_world_brent_price_level_dollars_barrel_absolute_h1,flag,True
+packet_world_brent_price_level_dollars_barrel_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_world_brent_price_level_dollars_barrel_absolute_h2_present,EIA,Presence indicator for packet_world_brent_price_level_dollars_barrel_absolute_h2,flag,True
+packet_world_crude_supply_change_million_barrels_day_absolute_h1,EIA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_world_crude_supply_change_million_barrels_day_absolute_h1_present,EIA,Presence indicator for packet_world_crude_supply_change_million_barrels_day_absolute_h1,flag,True
+packet_world_crude_supply_change_million_barrels_day_absolute_h2,EIA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_world_crude_supply_change_million_barrels_day_absolute_h2_present,EIA,Presence indicator for packet_world_crude_supply_change_million_barrels_day_absolute_h2,flag,True
+packet_world_gasoline_demand_revision_million_barrels_day_absolute_h1,IEA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_world_gasoline_demand_revision_million_barrels_day_absolute_h1_present,IEA,Presence indicator for packet_world_gasoline_demand_revision_million_barrels_day_absolute_h1,flag,True
+packet_world_gasoline_demand_revision_million_barrels_day_absolute_h2,IEA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_world_gasoline_demand_revision_million_barrels_day_absolute_h2_present,IEA,Presence indicator for packet_world_gasoline_demand_revision_million_barrels_day_absolute_h2,flag,True
+packet_world_growth_share_level_percent_relative_percent_h1,IEA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_world_growth_share_level_percent_relative_percent_h1_present,IEA,Presence indicator for packet_world_growth_share_level_percent_relative_percent_h1,flag,True
+packet_world_growth_share_level_percent_relative_percent_h2,IEA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_world_growth_share_level_percent_relative_percent_h2_present,IEA,Presence indicator for packet_world_growth_share_level_percent_relative_percent_h2,flag,True
+packet_world_jet_demand_level_million_barrels_day_absolute_h1,IEA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_world_jet_demand_level_million_barrels_day_absolute_h1_present,IEA,Presence indicator for packet_world_jet_demand_level_million_barrels_day_absolute_h1,flag,True
+packet_world_jet_demand_level_million_barrels_day_absolute_h2,IEA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_world_jet_demand_level_million_barrels_day_absolute_h2_present,IEA,Presence indicator for packet_world_jet_demand_level_million_barrels_day_absolute_h2,flag,True
+packet_world_jet_demand_revision_million_barrels_day_absolute_h1,IEA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_world_jet_demand_revision_million_barrels_day_absolute_h1_present,IEA,Presence indicator for packet_world_jet_demand_revision_million_barrels_day_absolute_h1,flag,True
+packet_world_jet_demand_revision_million_barrels_day_absolute_h2,IEA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_world_jet_demand_revision_million_barrels_day_absolute_h2_present,IEA,Presence indicator for packet_world_jet_demand_revision_million_barrels_day_absolute_h2,flag,True
+packet_world_liquids_balance_change_million_barrels_day_absolute_h1,"EIA, IEA","Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_world_liquids_balance_change_million_barrels_day_absolute_h1_present,"EIA, IEA",Presence indicator for packet_world_liquids_balance_change_million_barrels_day_absolute_h1,flag,True
+packet_world_liquids_balance_change_million_barrels_day_absolute_h2,"EIA, IEA","Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_world_liquids_balance_change_million_barrels_day_absolute_h2_present,"EIA, IEA",Presence indicator for packet_world_liquids_balance_change_million_barrels_day_absolute_h2,flag,True
+packet_world_liquids_balance_level_million_barrels_day_absolute_h1,"EIA, IEA","Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_world_liquids_balance_level_million_barrels_day_absolute_h1_present,"EIA, IEA",Presence indicator for packet_world_liquids_balance_level_million_barrels_day_absolute_h1,flag,True
+packet_world_liquids_balance_level_million_barrels_day_absolute_h2,"EIA, IEA","Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_world_liquids_balance_level_million_barrels_day_absolute_h2_present,"EIA, IEA",Presence indicator for packet_world_liquids_balance_level_million_barrels_day_absolute_h2,flag,True
+packet_world_liquids_supply_change_million_barrels_day_absolute_h1,"EIA, IEA","Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_world_liquids_supply_change_million_barrels_day_absolute_h1_present,"EIA, IEA",Presence indicator for packet_world_liquids_supply_change_million_barrels_day_absolute_h1,flag,True
+packet_world_liquids_supply_change_million_barrels_day_absolute_h2,"EIA, IEA","Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_world_liquids_supply_change_million_barrels_day_absolute_h2_present,"EIA, IEA",Presence indicator for packet_world_liquids_supply_change_million_barrels_day_absolute_h2,flag,True
+packet_world_liquids_supply_level_million_barrels_day_absolute_h1,"EIA, IEA, OPEC","Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_world_liquids_supply_level_million_barrels_day_absolute_h1_present,"EIA, IEA, OPEC",Presence indicator for packet_world_liquids_supply_level_million_barrels_day_absolute_h1,flag,True
+packet_world_liquids_supply_level_million_barrels_day_absolute_h2,"EIA, IEA","Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_world_liquids_supply_level_million_barrels_day_absolute_h2_present,"EIA, IEA",Presence indicator for packet_world_liquids_supply_level_million_barrels_day_absolute_h2,flag,True
+packet_world_liquids_supply_revision_million_barrels_day_absolute_h1,IEA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_world_liquids_supply_revision_million_barrels_day_absolute_h1_present,IEA,Presence indicator for packet_world_liquids_supply_revision_million_barrels_day_absolute_h1,flag,True
+packet_world_liquids_supply_revision_million_barrels_day_absolute_h2,IEA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_world_liquids_supply_revision_million_barrels_day_absolute_h2_present,IEA,Presence indicator for packet_world_liquids_supply_revision_million_barrels_day_absolute_h2,flag,True
+packet_world_oil_demand_change_million_barrels_day_absolute_h1,"EIA, IEA, OPEC","Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_world_oil_demand_change_million_barrels_day_absolute_h1_present,"EIA, IEA, OPEC",Presence indicator for packet_world_oil_demand_change_million_barrels_day_absolute_h1,flag,True
+packet_world_oil_demand_change_million_barrels_day_absolute_h2,"EIA, IEA, OPEC","Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_world_oil_demand_change_million_barrels_day_absolute_h2_present,"EIA, IEA, OPEC",Presence indicator for packet_world_oil_demand_change_million_barrels_day_absolute_h2,flag,True
+packet_world_oil_demand_direction_direction_h1,"EIA, IEA","Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_world_oil_demand_direction_direction_h1_present,"EIA, IEA",Presence indicator for packet_world_oil_demand_direction_direction_h1,flag,True
+packet_world_oil_demand_direction_direction_h2,"EIA, IEA","Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_world_oil_demand_direction_direction_h2_present,"EIA, IEA",Presence indicator for packet_world_oil_demand_direction_direction_h2,flag,True
+packet_world_oil_demand_level_million_barrels_absolute_h1,"EIA, IEA, OPEC","Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_world_oil_demand_level_million_barrels_absolute_h1_present,"EIA, IEA, OPEC",Presence indicator for packet_world_oil_demand_level_million_barrels_absolute_h1,flag,True
+packet_world_oil_demand_level_million_barrels_absolute_h2,"EIA, IEA","Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_world_oil_demand_level_million_barrels_absolute_h2_present,"EIA, IEA",Presence indicator for packet_world_oil_demand_level_million_barrels_absolute_h2,flag,True
+packet_world_oil_demand_level_million_barrels_day_absolute_h1,"EIA, IEA, OPEC","Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_world_oil_demand_level_million_barrels_day_absolute_h1_present,"EIA, IEA, OPEC",Presence indicator for packet_world_oil_demand_level_million_barrels_day_absolute_h1,flag,True
+packet_world_oil_demand_level_million_barrels_day_absolute_h2,"EIA, IEA, OPEC","Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_world_oil_demand_level_million_barrels_day_absolute_h2_present,"EIA, IEA, OPEC",Presence indicator for packet_world_oil_demand_level_million_barrels_day_absolute_h2,flag,True
+packet_world_oil_demand_revision_million_barrels_absolute_h1,IEA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_world_oil_demand_revision_million_barrels_absolute_h1_present,IEA,Presence indicator for packet_world_oil_demand_revision_million_barrels_absolute_h1,flag,True
+packet_world_oil_demand_revision_million_barrels_absolute_h2,IEA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_world_oil_demand_revision_million_barrels_absolute_h2_present,IEA,Presence indicator for packet_world_oil_demand_revision_million_barrels_absolute_h2,flag,True
+packet_world_oil_demand_revision_million_barrels_day_absolute_h1,"EIA, IEA","Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_world_oil_demand_revision_million_barrels_day_absolute_h1_present,"EIA, IEA",Presence indicator for packet_world_oil_demand_revision_million_barrels_day_absolute_h1,flag,True
+packet_world_oil_demand_revision_million_barrels_day_absolute_h2,"EIA, IEA","Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_world_oil_demand_revision_million_barrels_day_absolute_h2_present,"EIA, IEA",Presence indicator for packet_world_oil_demand_revision_million_barrels_day_absolute_h2,flag,True
+packet_world_petrochemical_demand_change_million_barrels_absolute_h1,Paired horizon (no contribution),"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_world_petrochemical_demand_change_million_barrels_absolute_h1_present,Paired horizon (no contribution),Presence indicator for packet_world_petrochemical_demand_change_million_barrels_absolute_h1,flag,True
+packet_world_petrochemical_demand_change_million_barrels_absolute_h2,Paired horizon (no contribution),"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_world_petrochemical_demand_change_million_barrels_absolute_h2_present,Paired horizon (no contribution),Presence indicator for packet_world_petrochemical_demand_change_million_barrels_absolute_h2,flag,True
+packet_world_production_capacity_change_million_barrels_day_absolute_h1,IEA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_world_production_capacity_change_million_barrels_day_absolute_h1_present,IEA,Presence indicator for packet_world_production_capacity_change_million_barrels_day_absolute_h1,flag,True
+packet_world_production_capacity_change_million_barrels_day_absolute_h2,IEA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_world_production_capacity_change_million_barrels_day_absolute_h2_present,IEA,Presence indicator for packet_world_production_capacity_change_million_barrels_day_absolute_h2,flag,True
+packet_world_production_capacity_level_million_barrels_day_absolute_h1,"IEA, SPA","Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_world_production_capacity_level_million_barrels_day_absolute_h1_present,"IEA, SPA",Presence indicator for packet_world_production_capacity_level_million_barrels_day_absolute_h1,flag,True
+packet_world_production_capacity_level_million_barrels_day_absolute_h2,"IEA, SPA","Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_world_production_capacity_level_million_barrels_day_absolute_h2_present,"IEA, SPA",Presence indicator for packet_world_production_capacity_level_million_barrels_day_absolute_h2,flag,True
+packet_world_production_policy_cut_direction_direction_h1,SPA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_world_production_policy_cut_direction_direction_h1_present,SPA,Presence indicator for packet_world_production_policy_cut_direction_direction_h1,flag,True
+packet_world_production_policy_cut_direction_direction_h2,SPA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_world_production_policy_cut_direction_direction_h2_present,SPA,Presence indicator for packet_world_production_policy_cut_direction_direction_h2,flag,True
+packet_world_production_policy_cut_policy_million_barrels_absolute_h1,SPA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_world_production_policy_cut_policy_million_barrels_absolute_h1_present,SPA,Presence indicator for packet_world_production_policy_cut_policy_million_barrels_absolute_h1,flag,True
+packet_world_production_policy_cut_policy_million_barrels_absolute_h2,Paired horizon (no contribution),"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_world_production_policy_cut_policy_million_barrels_absolute_h2_present,Paired horizon (no contribution),Presence indicator for packet_world_production_policy_cut_policy_million_barrels_absolute_h2,flag,True
+packet_world_production_policy_cut_policy_million_barrels_day_absolute_h1,"IEA, OPEC, SPA","Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_world_production_policy_cut_policy_million_barrels_day_absolute_h1_present,"IEA, OPEC, SPA",Presence indicator for packet_world_production_policy_cut_policy_million_barrels_day_absolute_h1,flag,True
+packet_world_production_policy_cut_policy_million_barrels_day_absolute_h2,"IEA, OPEC","Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_world_production_policy_cut_policy_million_barrels_day_absolute_h2_present,"IEA, OPEC",Presence indicator for packet_world_production_policy_cut_policy_million_barrels_day_absolute_h2,flag,True
+packet_world_refinery_crude_inputs_change_million_barrels_day_absolute_h1,IEA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_world_refinery_crude_inputs_change_million_barrels_day_absolute_h1_present,IEA,Presence indicator for packet_world_refinery_crude_inputs_change_million_barrels_day_absolute_h1,flag,True
+packet_world_refinery_crude_inputs_change_million_barrels_day_absolute_h2,IEA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_world_refinery_crude_inputs_change_million_barrels_day_absolute_h2_present,IEA,Presence indicator for packet_world_refinery_crude_inputs_change_million_barrels_day_absolute_h2,flag,True
+packet_world_refinery_crude_inputs_direction_direction_h1,IEA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_world_refinery_crude_inputs_direction_direction_h1_present,IEA,Presence indicator for packet_world_refinery_crude_inputs_direction_direction_h1,flag,True
+packet_world_refinery_crude_inputs_direction_direction_h2,IEA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_world_refinery_crude_inputs_direction_direction_h2_present,IEA,Presence indicator for packet_world_refinery_crude_inputs_direction_direction_h2,flag,True
+packet_world_refinery_crude_inputs_level_million_barrels_day_absolute_h1,IEA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_world_refinery_crude_inputs_level_million_barrels_day_absolute_h1_present,IEA,Presence indicator for packet_world_refinery_crude_inputs_level_million_barrels_day_absolute_h1,flag,True
+packet_world_refinery_crude_inputs_level_million_barrels_day_absolute_h2,IEA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_world_refinery_crude_inputs_level_million_barrels_day_absolute_h2_present,IEA,Presence indicator for packet_world_refinery_crude_inputs_level_million_barrels_day_absolute_h2,flag,True
+packet_world_refinery_crude_inputs_revision_million_barrels_day_absolute_h1,IEA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_world_refinery_crude_inputs_revision_million_barrels_day_absolute_h1_present,IEA,Presence indicator for packet_world_refinery_crude_inputs_revision_million_barrels_day_absolute_h1,flag,True
+packet_world_refinery_crude_inputs_revision_million_barrels_day_absolute_h2,Paired horizon (no contribution),"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_world_refinery_crude_inputs_revision_million_barrels_day_absolute_h2_present,Paired horizon (no contribution),Presence indicator for packet_world_refinery_crude_inputs_revision_million_barrels_day_absolute_h2,flag,True
+packet_world_refinery_gross_inputs_change_million_barrels_day_absolute_h1,IEA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_world_refinery_gross_inputs_change_million_barrels_day_absolute_h1_present,IEA,Presence indicator for packet_world_refinery_gross_inputs_change_million_barrels_day_absolute_h1,flag,True
+packet_world_refinery_gross_inputs_change_million_barrels_day_absolute_h2,IEA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_world_refinery_gross_inputs_change_million_barrels_day_absolute_h2_present,IEA,Presence indicator for packet_world_refinery_gross_inputs_change_million_barrels_day_absolute_h2,flag,True
+packet_world_refinery_gross_inputs_level_million_barrels_day_absolute_h1,IEA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_world_refinery_gross_inputs_level_million_barrels_day_absolute_h1_present,IEA,Presence indicator for packet_world_refinery_gross_inputs_level_million_barrels_day_absolute_h1,flag,True
+packet_world_refinery_gross_inputs_level_million_barrels_day_absolute_h2,IEA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_world_refinery_gross_inputs_level_million_barrels_day_absolute_h2_present,IEA,Presence indicator for packet_world_refinery_gross_inputs_level_million_barrels_day_absolute_h2,flag,True
+packet_world_refinery_utilization_change_million_barrels_day_absolute_h1,IEA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_world_refinery_utilization_change_million_barrels_day_absolute_h1_present,IEA,Presence indicator for packet_world_refinery_utilization_change_million_barrels_day_absolute_h1,flag,True
+packet_world_refinery_utilization_change_million_barrels_day_absolute_h2,IEA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_world_refinery_utilization_change_million_barrels_day_absolute_h2_present,IEA,Presence indicator for packet_world_refinery_utilization_change_million_barrels_day_absolute_h2,flag,True
+packet_world_refinery_utilization_level_million_barrels_day_absolute_h1,IEA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_world_refinery_utilization_level_million_barrels_day_absolute_h1_present,IEA,Presence indicator for packet_world_refinery_utilization_level_million_barrels_day_absolute_h1,flag,True
+packet_world_refinery_utilization_level_million_barrels_day_absolute_h2,Paired horizon (no contribution),"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_world_refinery_utilization_level_million_barrels_day_absolute_h2_present,Paired horizon (no contribution),Presence indicator for packet_world_refinery_utilization_level_million_barrels_day_absolute_h2,flag,True
+packet_world_spare_capacity_change_percent_relative_percent_h1,IEA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_world_spare_capacity_change_percent_relative_percent_h1_present,IEA,Presence indicator for packet_world_spare_capacity_change_percent_relative_percent_h1,flag,True
+packet_world_spare_capacity_change_percent_relative_percent_h2,IEA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_world_spare_capacity_change_percent_relative_percent_h2_present,IEA,Presence indicator for packet_world_spare_capacity_change_percent_relative_percent_h2,flag,True
+packet_world_spare_capacity_level_million_barrels_day_absolute_h1,IEA,"Scoped packet expectation, h1",direction or quantity as encoded in feature name,True
+packet_world_spare_capacity_level_million_barrels_day_absolute_h1_present,IEA,Presence indicator for packet_world_spare_capacity_level_million_barrels_day_absolute_h1,flag,True
+packet_world_spare_capacity_level_million_barrels_day_absolute_h2,IEA,"Scoped packet expectation, h2",direction or quantity as encoded in feature name,True
+packet_world_spare_capacity_level_million_barrels_day_absolute_h2_present,IEA,Presence indicator for packet_world_spare_capacity_level_million_barrels_day_absolute_h2,flag,True

@@ -1,0 +1,189 @@
+{
+  "outlook_supply_USA": {
+    "base_factor": "supply_USA",
+    "base_unit": "million barrels/day",
+    "definition": "USA crude including lease condensate; extraction geography monthly daily-average production",
+    "never_overwrite_observations": true
+  },
+  "outlook_supply_CAN": {
+    "base_factor": "supply_CAN",
+    "base_unit": "million barrels/day",
+    "definition": "CAN crude including lease condensate; extraction geography monthly daily-average production",
+    "never_overwrite_observations": true
+  },
+  "outlook_supply_SAU": {
+    "base_factor": "supply_SAU",
+    "base_unit": "million barrels/day",
+    "definition": "SAU crude including lease condensate; extraction geography monthly daily-average production",
+    "never_overwrite_observations": true
+  },
+  "outlook_supply_RUS": {
+    "base_factor": "supply_RUS",
+    "base_unit": "million barrels/day",
+    "definition": "RUS crude including lease condensate; extraction geography monthly daily-average production",
+    "never_overwrite_observations": true
+  },
+  "outlook_supply_IRQ": {
+    "base_factor": "supply_IRQ",
+    "base_unit": "million barrels/day",
+    "definition": "IRQ crude including lease condensate; extraction geography monthly daily-average production",
+    "never_overwrite_observations": true
+  },
+  "outlook_supply_ARE": {
+    "base_factor": "supply_ARE",
+    "base_unit": "million barrels/day",
+    "definition": "ARE crude including lease condensate; extraction geography monthly daily-average production",
+    "never_overwrite_observations": true
+  },
+  "outlook_supply_BRA": {
+    "base_factor": "supply_BRA",
+    "base_unit": "million barrels/day",
+    "definition": "BRA crude including lease condensate; extraction geography monthly daily-average production",
+    "never_overwrite_observations": true
+  },
+  "outlook_supply_NOR": {
+    "base_factor": "supply_NOR",
+    "base_unit": "million barrels/day",
+    "definition": "NOR crude including lease condensate; extraction geography monthly daily-average production",
+    "never_overwrite_observations": true
+  },
+  "outlook_demand_us_total_petroleum": {
+    "base_factor": "demand_us_total_petroleum",
+    "base_unit": "million barrels/day",
+    "definition": "Disappearance from primary petroleum supply chain; published total includes direct crude use; total_petroleum",
+    "never_overwrite_observations": true
+  },
+  "outlook_demand_us_finished_motor_gasoline": {
+    "base_factor": "demand_us_finished_motor_gasoline",
+    "base_unit": "million barrels/day",
+    "definition": "Disappearance from primary petroleum supply chain; products supplied; finished_motor_gasoline",
+    "never_overwrite_observations": true
+  },
+  "outlook_demand_us_distillate_fuel_oil": {
+    "base_factor": "demand_us_distillate_fuel_oil",
+    "base_unit": "million barrels/day",
+    "definition": "Disappearance from primary petroleum supply chain; products supplied; distillate_fuel_oil",
+    "never_overwrite_observations": true
+  },
+  "outlook_demand_us_kerosene_type_jet_fuel": {
+    "base_factor": "demand_us_kerosene_type_jet_fuel",
+    "base_unit": "million barrels/day",
+    "definition": "Disappearance from primary petroleum supply chain; products supplied; kerosene_type_jet_fuel",
+    "never_overwrite_observations": true
+  },
+  "outlook_refinery_us_crude_inputs_refiner_blender": {
+    "base_factor": "refinery_us_crude_inputs_refiner_blender",
+    "base_unit": "million barrels/day",
+    "definition": "Refinery and blender net input of crude oil; separate reporting population from refiner-only inputs.",
+    "never_overwrite_observations": true
+  },
+  "outlook_refinery_us_gross_inputs": {
+    "base_factor": "refinery_us_gross_inputs",
+    "base_unit": "million barrels/day",
+    "definition": "Gross input to atmospheric crude oil distillation units, including crude and other eligible liquid feedstocks.",
+    "never_overwrite_observations": true
+  },
+  "outlook_refinery_us_utilization": {
+    "base_factor": "refinery_us_utilization",
+    "base_unit": "percent",
+    "definition": "Published gross atmospheric distillation input divided by applicable operable calendar-day capacity, in percent.",
+    "never_overwrite_observations": true
+  },
+  "outlook_refinery_us_operable_capacity": {
+    "base_factor": "refinery_us_operable_capacity",
+    "base_unit": "million barrels/day",
+    "definition": "Operating plus qualifying idle atmospheric crude oil distillation capacity, calendar-day basis.",
+    "never_overwrite_observations": true
+  },
+  "outlook_stocks_us_commercial": {
+    "base_factor": "stocks_us_commercial",
+    "base_unit": "million barrels",
+    "definition": "Commercial crude oil excluding SPR; refinery, tank farm, pipeline and in-transit primary stocks; excludes lease stocks from January 2005",
+    "never_overwrite_observations": true
+  },
+  "outlook_stocks_cushing": {
+    "base_factor": "stocks_cushing",
+    "base_unit": "million barrels",
+    "definition": "Cushing commercial crude oil excluding SPR; component of PADD 2 and U.S. commercial crude stocks",
+    "never_overwrite_observations": true
+  },
+  "outlook_intl_demand_JP": {
+    "base_factor": "intl_demand_JP",
+    "base_unit": "million barrels/day",
+    "definition": "JODI TOTDEMO; includes refinery fuel and international bunkers; total includes direct crude/NGL/other use; biofuels included where reported; consult country notes; JP total oil demand",
+    "never_overwrite_observations": true
+  },
+  "outlook_intl_demand_KR": {
+    "base_factor": "intl_demand_KR",
+    "base_unit": "million barrels/day",
+    "definition": "JODI TOTDEMO; includes refinery fuel and international bunkers; total includes direct crude/NGL/other use; biofuels included where reported; consult country notes; KR total oil demand",
+    "never_overwrite_observations": true
+  },
+  "outlook_intl_demand_DE": {
+    "base_factor": "intl_demand_DE",
+    "base_unit": "million barrels/day",
+    "definition": "JODI TOTDEMO; includes refinery fuel and international bunkers; total includes direct crude/NGL/other use; biofuels included where reported; consult country notes; DE total oil demand",
+    "never_overwrite_observations": true
+  },
+  "outlook_intl_demand_CN": {
+    "base_factor": "intl_demand_CN",
+    "base_unit": "million barrels/day",
+    "definition": "JODI TOTDEMO; includes refinery fuel and international bunkers; total includes direct crude/NGL/other use; biofuels included where reported; consult country notes; CN total oil demand",
+    "never_overwrite_observations": true
+  },
+  "outlook_intl_demand_IN": {
+    "base_factor": "intl_demand_IN",
+    "base_unit": "million barrels/day",
+    "definition": "JODI TOTDEMO; includes refinery fuel and international bunkers; total includes direct crude/NGL/other use; biofuels included where reported; consult country notes; IN total oil demand",
+    "never_overwrite_observations": true
+  },
+  "outlook_intl_demand_GB": {
+    "base_factor": "intl_demand_GB",
+    "base_unit": "million barrels/day",
+    "definition": "JODI TOTDEMO; includes refinery fuel and international bunkers; total includes direct crude/NGL/other use; biofuels included where reported; consult country notes; GB total oil demand",
+    "never_overwrite_observations": true
+  },
+  "outlook_intl_stocks_JP": {
+    "base_factor": "intl_stocks_JP",
+    "base_unit": "million barrels",
+    "definition": "JP crude including lease condensate excluding NGL; primary calendar-month closing stocks",
+    "never_overwrite_observations": true
+  },
+  "outlook_intl_stocks_KR": {
+    "base_factor": "intl_stocks_KR",
+    "base_unit": "million barrels",
+    "definition": "KR crude including lease condensate excluding NGL; primary calendar-month closing stocks",
+    "never_overwrite_observations": true
+  },
+  "outlook_intl_stocks_DE": {
+    "base_factor": "intl_stocks_DE",
+    "base_unit": "million barrels",
+    "definition": "DE crude including lease condensate excluding NGL; primary calendar-month closing stocks",
+    "never_overwrite_observations": true
+  },
+  "outlook_global_liquids_balance_mbd": {
+    "base_factor": "global_liquids_balance_mbd",
+    "base_unit": "million barrels/day",
+    "definition": "world_total_liquids_production-world_total_liquids_consumption",
+    "never_overwrite_observations": true
+  },
+  "outlook_opec_spare_capacity_mbd": {
+    "base_factor": "opec_spare_capacity_mbd",
+    "base_unit": "million barrels/day",
+    "definition": "published OPEC total spare crude production capacity",
+    "never_overwrite_observations": true
+  },
+  "outlook_wti_price": {
+    "base_factor": "wti_price",
+    "base_unit": "dollars/barrel",
+    "definition": "Monthly average Cushing WTI spot price; target, not a contemporaneous predictor.",
+    "never_overwrite_observations": true
+  },
+  "outlook_demand_global_oil": {
+    "base_factor": null,
+    "base_unit": null,
+    "definition": "Worldwide oil consumption/demand, preserving the source petroleum or liquids coverage. Not US demand, crude production, or the global supply-demand balance. Preserve any coverage qualification in mapping_notes.",
+    "integration_status": "new_signal_no_existing_observed_factor",
+    "never_overwrite_observations": true
+  }
+}
